@@ -1,0 +1,330 @@
+{
+  "schema": "er-sim.p3-scene/v1",
+  "cup_types": {
+    "mug": {
+      "label": "Porcelain mug (P1 cup, CC0, handled)",
+      "radius": 0.043,
+      "half_height": 0.0303,
+      "mass": 0.22,
+      "friction": 1.5,
+      "handle": true,
+      "handle_local_angle_deg": -90.0,
+      "jaw_close": 0.035,
+      "jaw_min": 0.028,
+      "grasp_z_offset": 0.0206,
+      "visual_stl": "assets/p3/cups/mug/cup_visual.stl",
+      "gltf_url": "/assets/p1/cup_single/cup_single.gltf",
+      "prop_id": "cup_mug",
+      "origin_offset_browser": [
+        0.0,
+        -0.0303,
+        0.0
+      ],
+      "handle_boxes": [
+        [
+          0.0,
+          -0.056,
+          0.0127,
+          0.007,
+          0.006,
+          0.014
+        ],
+        [
+          0.0,
+          -0.05,
+          0.0277,
+          0.01,
+          0.006,
+          0.005
+        ],
+        [
+          0.0,
+          -0.05,
+          -0.0023,
+          0.01,
+          0.006,
+          0.005
+        ]
+      ],
+      "visual_scale": 1.0,
+      "visual_radius": 0.0481
+    },
+    "espresso": {
+      "label": "Espresso cup (CC0 cup scaled 0.80, handled)",
+      "radius": 0.0344,
+      "half_height": 0.02425,
+      "mass": 0.13,
+      "friction": 1.45,
+      "handle": true,
+      "handle_local_angle_deg": -90.0,
+      "jaw_close": 0.028,
+      "jaw_min": 0.022,
+      "grasp_z_offset": 0.016,
+      "visual_stl": "assets/p3/cups/espresso/cup_visual.stl",
+      "gltf_url": "/assets/p3/cups/espresso/cup.gltf",
+      "prop_id": "cup_espresso",
+      "origin_offset_browser": [
+        0.0,
+        -0.02425,
+        0.0
+      ],
+      "handle_boxes": [
+        [
+          0.0,
+          -0.0448,
+          0.0102,
+          0.0056,
+          0.0048,
+          0.0112
+        ],
+        [
+          0.0,
+          -0.0395,
+          0.0222,
+          0.008,
+          0.0048,
+          0.0035
+        ],
+        [
+          0.0,
+          -0.0395,
+          -0.0019,
+          0.008,
+          0.0048,
+          0.0035
+        ]
+      ],
+      "visual_scale": 0.8,
+      "visual_radius": 0.0385
+    },
+    "tumbler": {
+      "label": "Tall tumbler (no handle, CC0 cup-derived, xy 0.80 / z 1.57)",
+      "radius": 0.0385,
+      "half_height": 0.0475,
+      "mass": 0.24,
+      "friction": 1.35,
+      "handle": false,
+      "handle_local_angle_deg": null,
+      "jaw_close": 0.032,
+      "jaw_min": 0.026,
+      "grasp_z_offset": 0.014,
+      "visual_stl": "assets/p3/cups/tumbler/cup_visual.stl",
+      "gltf_url": "/assets/p3/cups/tumbler/cup.glb",
+      "prop_id": "cup_tumbler",
+      "origin_offset_browser": [
+        0.0,
+        -0.0475,
+        0.0
+      ],
+      "handle_boxes": [],
+      "visual_scale": 1.0,
+      "visual_radius": 0.0385
+    }
+  },
+  "default_cup": "mug",
+  "positions_mj": {
+    "S0": [
+      0.5,
+      -0.345
+    ],
+    "S1": [
+      0.46,
+      -0.325
+    ],
+    "S2": [
+      0.455,
+      -0.37
+    ],
+    "S3": [
+      0.5,
+      -0.395
+    ],
+    "S4": [
+      0.435,
+      -0.35
+    ]
+  },
+  "targets_mj": {
+    "T0": [
+      0.6,
+      -0.273,
+      0.881
+    ],
+    "T1": [
+      0.64,
+      -0.305,
+      0.881
+    ],
+    "T2": [
+      0.62,
+      -0.355,
+      0.881
+    ]
+  },
+  "handle_dirs_deg": [
+    -30.0,
+    0.0,
+    30.0
+  ],
+  "obstacle": {
+    "pos_mj": [
+      0.6,
+      -0.505
+    ],
+    "half_mj": [
+      0.035,
+      0.035,
+      0.04
+    ],
+    "color": [
+      0.58,
+      0.16,
+      0.1,
+      1.0
+    ]
+  },
+  "camera": {
+    "name": "p3_rgb",
+    "pos_mj": [
+      0.6,
+      -0.3,
+      1.75
+    ],
+    "fovy": 48.0,
+    "width": 640,
+    "height": 480
+  },
+  "perception": {
+    "roi_cup": {
+      "x": [
+        0.365,
+        0.735
+      ],
+      "y": [
+        -0.49,
+        -0.24
+      ]
+    },
+    "roi_target": {
+      "x": [
+        0.5,
+        1.0
+      ],
+      "y": [
+        -0.55,
+        -0.205
+      ]
+    },
+    "roi_obstacle": {
+      "x": [
+        0.5,
+        0.74
+      ],
+      "y": [
+        -0.6,
+        -0.42
+      ]
+    },
+    "min_cup_pixels": 180,
+    "min_target_pixels": 120,
+    "min_obstacle_pixels": 80,
+    "min_confidence": 0.35,
+    "noise_px": 0.0,
+    "inhand_roi_half": 0.095
+  },
+  "control": {
+    "align_yaw": true,
+    "goal_grasp_offset_xy_mj": [
+      -0.004,
+      0.0
+    ],
+    "pre_offset_mj": [
+      -0.14,
+      0.0,
+      0.042
+    ],
+    "approach_offset_mj": [
+      -0.06,
+      0.0,
+      0.006
+    ],
+    "lift_z": 1.061,
+    "lift_z_obstacle": 1.1,
+    "retreat_z": 1.06,
+    "jaw_open": 0.092,
+    "jaw_close": 0.038,
+    "jaw_min": 0.028,
+    "jaw_tight_step": 0.004,
+    "arm_kp": 600.0,
+    "arm_kv": 60.0,
+    "jaw_kp": 2600.0,
+    "jaw_kv": 40.0,
+    "servo_kp_pos": 1.5,
+    "servo_kp_rot": 1.5,
+    "servo_lambda": 0.06,
+    "servo_fb_max_rad": 0.3,
+    "max_joint_speed_rad_s": 8.0,
+    "place_tol_mm": 14.0,
+    "place_z_extra": 0.001,
+    "place_max_lower_steps": 2,
+    "recovery_workspace": {
+      "x": [
+        0.39,
+        0.7
+      ],
+      "y": [
+        -0.47,
+        -0.255
+      ]
+    },
+    "max_recovery_attempts": 1
+  },
+  "stability": {
+    "arm_vel_tol": 0.012,
+    "adapter_speed_tol": 0.0025,
+    "cup_speed_tol": 0.0015,
+    "hold_s": 0.35,
+    "timeout_s": 9.0
+  },
+  "accept": {
+    "xy_tol_mm": 22.0,
+    "z_tol_mm": 12.0,
+    "speed_tol_mps": 0.05,
+    "min_contacts_grasp": 2
+  },
+  "timestep": 0.001,
+  "substeps": 8,
+  "rate_hz": 60,
+  "table_top_z": 0.877,
+  "p3_1": {
+    "pad_solref_s": 0.003,
+    "cup_solref_s": 0.003,
+    "handle_solref_s": 0.012,
+    "place_verify_tol_mm": 8.0,
+    "place_accept_mm": 20.0,
+    "max_place_corrections": 2,
+    "use_grasp_prior": true,
+    "prior_blend": 0.55,
+    "prior_xy_max_residual_mm": 12.0,
+    "lift_recheck_drift_mm": 8.0,
+    "slip_hold_s": 0.25,
+    "safe_joint_speed_rad_s": 0.55,
+    "safe_move_s": 2.2,
+    "safe_hold_after_open_s": 0.7,
+    "ik_pose_pos_tol_mm": 18.0,
+    "ik_pose_rot_tol_deg": 8.0,
+    "ik_joint_margin_rad": 0.0,
+    "slip_place_frac": 0.8,
+    "grip_drift_tighten_mm": 12.0,
+    "grip_drift_fail_mm": 24.0,
+    "handle_design_limit_deg": 30.0,
+    "support_priority": 0,
+    "support_solref_s": 0.02,
+    "place_failed_offset_m": 0.035,
+    "target_priority": 3,
+    "target_solref_s": 0.012,
+    "cup_table_proxy_solref_s": 0.012,
+    "place_relief_z_m": 0.006,
+    "place_relief_s": 0.35
+  }
+}

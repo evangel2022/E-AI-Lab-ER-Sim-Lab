@@ -1,0 +1,1958 @@
+{
+  "defaults": {
+    "timestep": 0.002,
+    "substeps": 8,
+    "rate_hz": 60,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "floor_size": [
+      24.0,
+      24.0
+    ],
+    "floor_friction": [
+      0.9,
+      0.02,
+      0.001
+    ]
+  },
+  "scenarios": {
+    "home": {
+      "index": "01",
+      "title": "Home Service",
+      "subtitle": "Dining Lab",
+      "kicker": "HOME SERVICE / FIRST TARGET",
+      "description": "Unitree G1 holds a powered stance beside a Poly Haven dining set while a gravity probe falls onto the table and settles under real contact physics.",
+      "primary_robot": "g1",
+      "robots": [
+        {
+          "id": "g1",
+          "display_name": "Unitree G1",
+          "model": "assets/robots/unitree_g1/g1.xml",
+          "prefix": "g1/",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0,
+          "controls": [
+            {
+              "id": "right_shoulder_pitch",
+              "label": "R shoulder pitch",
+              "joint": "right_shoulder_pitch_joint",
+              "min": -1.6,
+              "max": 1.8,
+              "unit": "rad"
+            }
+          ],
+          "wave": true
+        }
+      ],
+      "features": {
+        "wave": true,
+        "lunge": false,
+        "gravity_probe": true
+      },
+      "hdri": "studio_small_03",
+      "background": "#0b0e13",
+      "background_blur": 0.45,
+      "environment_intensity": 0.72,
+      "floor": {
+        "color": "#2a2521",
+        "grid_color": "#6a5745",
+        "grid_opacity": 0.16,
+        "size": [
+          18.0,
+          18.0
+        ]
+      },
+      "environment": [
+        {
+          "instance_id": "home_table",
+          "asset_id": "dining_table",
+          "label": "Dining table",
+          "position": [
+            1.72,
+            0.0,
+            0.0
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "home_chair_left",
+          "asset_id": "dining_chair_02",
+          "label": "Dining chair L",
+          "position": [
+            1.78,
+            0.0,
+            -1.16
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "home_chair_right",
+          "asset_id": "dining_chair_02",
+          "label": "Dining chair R",
+          "position": [
+            1.78,
+            0.0,
+            1.16
+          ],
+          "rotation_y": 180,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "home_tea_set",
+          "asset_id": "tea_set_01",
+          "label": "Tea set / cup",
+          "position": [
+            1.72,
+            0.877,
+            0.04
+          ],
+          "rotation_y": -12,
+          "scale": 0.88
+        },
+        {
+          "instance_id": "home_cabinet",
+          "asset_id": "modern_wooden_cabinet",
+          "label": "Sideboard",
+          "position": [
+            -0.55,
+            0.0,
+            -2.75
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "home_sofa",
+          "asset_id": "Sofa_01",
+          "label": "Sofa",
+          "position": [
+            -2.65,
+            0.0,
+            -1.75
+          ],
+          "rotation_y": 12,
+          "scale": 1.0
+        }
+      ],
+      "auxiliary": [],
+      "physics": {
+        "colliders": [
+          {
+            "name": "home_table_collider",
+            "shape": "box",
+            "pos": [
+              1.72,
+              0.847,
+              0.0
+            ],
+            "half": [
+              1.08,
+              0.03,
+              0.66
+            ],
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.31,
+              0.24,
+              0.18,
+              1
+            ]
+          },
+          {
+            "name": "home_cabinet_collider",
+            "shape": "box",
+            "pos": [
+              -0.55,
+              0.34,
+              -2.75
+            ],
+            "half": [
+              1.22,
+              0.34,
+              0.26
+            ],
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.25,
+              0.2,
+              0.16,
+              1
+            ]
+          },
+          {
+            "name": "home_sofa_collider",
+            "shape": "box",
+            "pos": [
+              -2.65,
+              0.4,
+              -1.75
+            ],
+            "half": [
+              0.78,
+              0.4,
+              0.33
+            ],
+            "rot_y_deg": 12,
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.31,
+              0.28,
+              1
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "probe",
+            "kind": "sphere",
+            "label": "Gravity probe",
+            "radius": 0.055,
+            "mass": 0.12,
+            "position": [
+              1.72,
+              1.52,
+              0.0
+            ],
+            "color": "#ff7a1a",
+            "emissive": "#ff5a00",
+            "emissive_intensity": 0.55,
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "solref": [
+              0.01,
+              0.35
+            ]
+          }
+        ]
+      },
+      "cameras": [
+        {
+          "id": "overview",
+          "label": "Overview",
+          "position": [
+            4.6,
+            2.35,
+            5.55
+          ],
+          "target": [
+            0.55,
+            0.88,
+            0.0
+          ],
+          "fov": 38
+        },
+        {
+          "id": "robot",
+          "label": "Robot",
+          "position": [
+            1.72,
+            1.35,
+            2.75
+          ],
+          "target": [
+            0.02,
+            0.9,
+            0.0
+          ],
+          "fov": 36
+        },
+        {
+          "id": "table",
+          "label": "Table + probe",
+          "position": [
+            0.75,
+            1.55,
+            2.15
+          ],
+          "target": [
+            1.68,
+            0.98,
+            0.02
+          ],
+          "fov": 36
+        },
+        {
+          "id": "side",
+          "label": "Side",
+          "position": [
+            -3.0,
+            1.55,
+            3.15
+          ],
+          "target": [
+            0.55,
+            0.85,
+            0.0
+          ],
+          "fov": 40
+        }
+      ],
+      "attribution": [
+        "Unitree G1 — Menagerie, BSD-3-Clause",
+        "Poly Haven — CC0"
+      ]
+    },
+    "warehouse": {
+      "index": "02",
+      "title": "Warehouse Ops",
+      "subtitle": "Carton Stack",
+      "kicker": "WAREHOUSE LOGISTICS / CARGO DROP",
+      "description": "A stack of three cartons drops onto a staging pallet in a Poly Haven industrial set. G1 keeps station while the boxes settle through real contacts, friction and gravity.",
+      "primary_robot": "g1",
+      "robots": [
+        {
+          "id": "g1",
+          "display_name": "Unitree G1",
+          "model": "assets/robots/unitree_g1/g1.xml",
+          "prefix": "g1/",
+          "position": [
+            -1.15,
+            0.0,
+            0.25
+          ],
+          "yaw_deg": 0.0,
+          "controls": [
+            {
+              "id": "right_shoulder_pitch",
+              "label": "R shoulder pitch",
+              "joint": "right_shoulder_pitch_joint",
+              "min": -1.6,
+              "max": 1.8,
+              "unit": "rad"
+            }
+          ],
+          "wave": true
+        }
+      ],
+      "features": {
+        "wave": true,
+        "lunge": false,
+        "gravity_probe": false
+      },
+      "hdri": "industrial_sunset_02_puresky",
+      "background": "#0b0e13",
+      "background_blur": 0.3,
+      "environment_intensity": 0.65,
+      "floor": {
+        "color": "#23262b",
+        "grid_color": "#5a606a",
+        "grid_opacity": 0.18,
+        "size": [
+          18.0,
+          18.0
+        ]
+      },
+      "environment": [
+        {
+          "instance_id": "wh_shelf",
+          "asset_id": "steel_frame_shelves_01",
+          "label": "Steel rack",
+          "position": [
+            -0.25,
+            0.0,
+            -2.2
+          ],
+          "rotation_y": -12,
+          "scale": 0.1
+        },
+        {
+          "instance_id": "wh_barrel",
+          "asset_id": "Barrel_01",
+          "label": "Steel drum",
+          "position": [
+            2.55,
+            0.0,
+            0.72
+          ],
+          "rotation_y": 15,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "wh_sign",
+          "asset_id": "WetFloorSign_01",
+          "label": "Safety sign",
+          "position": [
+            0.1,
+            0.0,
+            1.55
+          ],
+          "rotation_y": -22,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "wh_crate",
+          "asset_id": "wooden_crate_01",
+          "label": "Wooden crate",
+          "position": [
+            1.15,
+            0.0,
+            -2.35
+          ],
+          "rotation_y": 18,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "wh_tyre",
+          "asset_id": "old_tyre",
+          "label": "Tyre",
+          "position": [
+            1.45,
+            0.0,
+            -2.25
+          ],
+          "rotation_y": 20,
+          "scale": 1.0
+        }
+      ],
+      "auxiliary": [
+        {
+          "instance_id": "wh_pallet",
+          "kind": "pallet",
+          "label": "Staging pallet (auxiliary geometry)",
+          "position": [
+            0.65,
+            0.0,
+            0.85
+          ],
+          "rotation_y": 0,
+          "size": [
+            1.15,
+            0.14,
+            1.0
+          ],
+          "color": "#946c42"
+        }
+      ],
+      "physics": {
+        "colliders": [
+          {
+            "name": "wh_pallet_deck",
+            "shape": "box",
+            "pos": [
+              0.65,
+              0.125,
+              0.85
+            ],
+            "half": [
+              0.575,
+              0.015,
+              0.5
+            ],
+            "friction": [
+              0.75,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.45,
+              0.33,
+              0.2,
+              1
+            ]
+          },
+          {
+            "name": "wh_pallet_block_l",
+            "shape": "box",
+            "pos": [
+              0.18,
+              0.045,
+              0.85
+            ],
+            "half": [
+              0.07,
+              0.045,
+              0.45
+            ],
+            "friction": [
+              0.75,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.4,
+              0.29,
+              0.18,
+              1
+            ]
+          },
+          {
+            "name": "wh_pallet_block_m",
+            "shape": "box",
+            "pos": [
+              0.65,
+              0.045,
+              0.85
+            ],
+            "half": [
+              0.07,
+              0.045,
+              0.45
+            ],
+            "friction": [
+              0.75,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.4,
+              0.29,
+              0.18,
+              1
+            ]
+          },
+          {
+            "name": "wh_pallet_block_r",
+            "shape": "box",
+            "pos": [
+              1.12,
+              0.045,
+              0.85
+            ],
+            "half": [
+              0.07,
+              0.045,
+              0.45
+            ],
+            "friction": [
+              0.75,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.4,
+              0.29,
+              0.18,
+              1
+            ]
+          },
+          {
+            "name": "wh_shelf_collider",
+            "shape": "box",
+            "pos": [
+              -0.25,
+              1.07,
+              -2.2
+            ],
+            "half": [
+              0.55,
+              1.07,
+              0.25
+            ],
+            "rot_y_deg": -12,
+            "friction": [
+              0.75,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.2,
+              0.22,
+              0.25,
+              1
+            ]
+          },
+          {
+            "name": "wh_barrel_collider",
+            "shape": "cylinder",
+            "pos": [
+              2.55,
+              0.44,
+              0.72
+            ],
+            "radius": 0.28,
+            "half_height": 0.44,
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.25,
+              0.22,
+              0.18,
+              1
+            ]
+          },
+          {
+            "name": "wh_crate_collider",
+            "shape": "box",
+            "pos": [
+              1.15,
+              0.175,
+              -2.35
+            ],
+            "half": [
+              0.41,
+              0.175,
+              0.2
+            ],
+            "rot_y_deg": 18,
+            "friction": [
+              0.75,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.34,
+              0.25,
+              0.15,
+              1
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "carton_a",
+            "kind": "box",
+            "label": "Carton A",
+            "size": [
+              0.42,
+              0.34,
+              0.48
+            ],
+            "mass": 1.2,
+            "position": [
+              0.38,
+              0.44,
+              0.85
+            ],
+            "color": "#c49a6c",
+            "gltf_url": "/assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf",
+            "friction": [
+              0.72,
+              0.02,
+              0.001
+            ]
+          },
+          {
+            "id": "carton_b",
+            "kind": "box",
+            "label": "Carton B",
+            "size": [
+              0.42,
+              0.34,
+              0.48
+            ],
+            "mass": 1.2,
+            "position": [
+              0.92,
+              0.44,
+              0.85
+            ],
+            "color": "#c49a6c",
+            "gltf_url": "/assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf",
+            "friction": [
+              0.72,
+              0.02,
+              0.001
+            ]
+          },
+          {
+            "id": "carton_c",
+            "kind": "box",
+            "label": "Carton C",
+            "size": [
+              0.42,
+              0.34,
+              0.48
+            ],
+            "mass": 0.85,
+            "position": [
+              0.65,
+              0.83,
+              0.85
+            ],
+            "color": "#bd9162",
+            "gltf_url": "/assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf",
+            "friction": [
+              0.72,
+              0.02,
+              0.001
+            ]
+          }
+        ]
+      },
+      "cameras": [
+        {
+          "id": "overview",
+          "label": "Overview",
+          "position": [
+            4.55,
+            2.5,
+            5.0
+          ],
+          "target": [
+            0.35,
+            0.85,
+            0.15
+          ],
+          "fov": 38
+        },
+        {
+          "id": "cargo",
+          "label": "Cargo",
+          "position": [
+            1.05,
+            1.38,
+            3.35
+          ],
+          "target": [
+            0.65,
+            0.7,
+            0.85
+          ],
+          "fov": 36
+        },
+        {
+          "id": "robot",
+          "label": "Robot",
+          "position": [
+            1.05,
+            1.35,
+            2.9
+          ],
+          "target": [
+            -1.05,
+            0.9,
+            0.25
+          ],
+          "fov": 38
+        }
+      ],
+      "attribution": [
+        "Unitree G1 — Menagerie, BSD-3-Clause",
+        "Poly Haven — CC0"
+      ]
+    },
+    "arena": {
+      "index": "03",
+      "title": "Arena Clash",
+      "subtitle": "G1 vs TALOS",
+      "kicker": "DUAL-HUMANOID / CONTACT TEST",
+      "description": "Two different humanoids share one MuJoCo world. Trigger a controlled root-force impulse and watch G1 and TALOS collide through real robot-to-robot contact.",
+      "primary_robot": "g1",
+      "robots": [
+        {
+          "id": "g1",
+          "display_name": "Unitree G1",
+          "model": "assets/robots/unitree_g1/g1.xml",
+          "prefix": "g1/",
+          "position": [
+            -0.8,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0,
+          "controls": [],
+          "wave": false
+        },
+        {
+          "id": "talos",
+          "display_name": "PAL TALOS",
+          "model": "assets/robots/pal_talos/talos_position.xml",
+          "prefix": "talos/",
+          "position": [
+            0.8,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 180.0,
+          "controls": [],
+          "wave": false
+        }
+      ],
+      "features": {
+        "wave": false,
+        "lunge": true,
+        "gravity_probe": false
+      },
+      "lunge": {
+        "force_n": 190.0,
+        "duration_s": 1.0,
+        "window_s": 2.8,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "hdri": "industrial_sunset_02_puresky",
+      "background": "#090b0f",
+      "background_blur": 0.35,
+      "environment_intensity": 0.6,
+      "floor": {
+        "color": "#1d2025",
+        "grid_color": "#5c6470",
+        "grid_opacity": 0.2,
+        "size": [
+          18.0,
+          18.0
+        ]
+      },
+      "environment": [
+        {
+          "instance_id": "ar_barrier",
+          "asset_id": "concrete_road_barrier",
+          "label": "Road barrier",
+          "position": [
+            0.0,
+            0.0,
+            -2.75
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "ar_tyre",
+          "asset_id": "old_tyre",
+          "label": "Tyre",
+          "position": [
+            2.15,
+            0.0,
+            1.45
+          ],
+          "rotation_y": 25,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "ar_barrel",
+          "asset_id": "Barrel_01",
+          "label": "Steel drum",
+          "position": [
+            -2.2,
+            0.0,
+            1.5
+          ],
+          "rotation_y": 20,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "ar_sign",
+          "asset_id": "WetFloorSign_01",
+          "label": "Safety sign",
+          "position": [
+            -2.25,
+            0.0,
+            -1.25
+          ],
+          "rotation_y": 18,
+          "scale": 1.0
+        }
+      ],
+      "auxiliary": [],
+      "physics": {
+        "colliders": [
+          {
+            "name": "ar_barrier_collider",
+            "shape": "box",
+            "pos": [
+              0.0,
+              0.42,
+              -2.75
+            ],
+            "half": [
+              0.77,
+              0.42,
+              0.32
+            ],
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.34,
+              0.35,
+              0.37,
+              1
+            ]
+          },
+          {
+            "name": "ar_tyre_collider",
+            "shape": "cylinder",
+            "pos": [
+              2.15,
+              0.3,
+              1.45
+            ],
+            "radius": 0.3,
+            "half_height": 0.085,
+            "rot_x_deg": 90,
+            "rot_y_deg": 25,
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.08,
+              0.08,
+              0.08,
+              1
+            ]
+          },
+          {
+            "name": "ar_barrel_collider",
+            "shape": "cylinder",
+            "pos": [
+              -2.2,
+              0.44,
+              1.5
+            ],
+            "radius": 0.28,
+            "half_height": 0.44,
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.25,
+              0.22,
+              0.18,
+              1
+            ]
+          }
+        ],
+        "props": []
+      },
+      "cameras": [
+        {
+          "id": "overview",
+          "label": "Overview",
+          "position": [
+            3.85,
+            2.4,
+            4.75
+          ],
+          "target": [
+            0.0,
+            0.82,
+            0.0
+          ],
+          "fov": 38
+        },
+        {
+          "id": "duel",
+          "label": "Duel",
+          "position": [
+            0.0,
+            1.45,
+            4.55
+          ],
+          "target": [
+            0.0,
+            0.9,
+            0.0
+          ],
+          "fov": 35
+        },
+        {
+          "id": "top",
+          "label": "Top",
+          "position": [
+            0.1,
+            5.2,
+            2.45
+          ],
+          "target": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "fov": 40
+        }
+      ],
+      "attribution": [
+        "Unitree G1 — Menagerie, BSD-3-Clause",
+        "PAL TALOS — Menagerie, Apache-2.0",
+        "Poly Haven — CC0"
+      ]
+    },
+    "home_grasp": {
+      "index": "04",
+      "title": "Home Grasp",
+      "subtitle": "P1 Cup Transfer",
+      "kicker": "P1 / REAL GRASP CLOSED LOOP",
+      "description": "PAL TALOS + a project parallel-jaw cup adapter lifts a single Poly Haven porcelain cup from a dining table and places it on a marked target pad. Real contacts, real arm joints, 20+ reset trials.",
+      "primary_robot": "talos",
+      "robots": [
+        {
+          "id": "talos",
+          "display_name": "PAL TALOS · P1 cup adapter",
+          "model": "assets/robots/pal_talos/scene_position.xml",
+          "prefix": "",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0,
+          "controls": [],
+          "wave": false
+        }
+      ],
+      "features": {
+        "wave": false,
+        "lunge": false,
+        "gravity_probe": false,
+        "grasp_task": true,
+        "single_step": true,
+        "gripper_test": true,
+        "fixed_base": true,
+        "project_adapter": true
+      },
+      "hdri": "studio_small_03",
+      "background": "#0b0e13",
+      "background_blur": 0.45,
+      "environment_intensity": 0.72,
+      "floor": {
+        "color": "#2a2521",
+        "grid_color": "#6a5745",
+        "grid_opacity": 0.16,
+        "size": [
+          18.0,
+          18.0
+        ]
+      },
+      "environment": [
+        {
+          "instance_id": "p1_table",
+          "asset_id": "dining_table",
+          "label": "Dining table",
+          "position": [
+            0.4,
+            0.0,
+            0.895
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_chair",
+          "asset_id": "dining_chair_02",
+          "label": "Dining chair",
+          "position": [
+            1.05,
+            0.0,
+            1.82
+          ],
+          "rotation_y": 180,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_cabinet",
+          "asset_id": "modern_wooden_cabinet",
+          "label": "Sideboard",
+          "position": [
+            -1.35,
+            0.0,
+            -2.55
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_sofa",
+          "asset_id": "Sofa_01",
+          "label": "Sofa",
+          "position": [
+            -2.75,
+            0.0,
+            -1.45
+          ],
+          "rotation_y": 12,
+          "scale": 1.0
+        }
+      ],
+      "auxiliary": [
+        {
+          "instance_id": "p1_target_marker",
+          "kind": "target",
+          "label": "Placement target zone",
+          "position": [
+            0.6,
+            0.8812,
+            -0.273
+          ],
+          "size": [
+            0.11,
+            0.0008,
+            0.11
+          ],
+          "color": "#0f8a7e"
+        }
+      ],
+      "physics": {
+        "colliders": [
+          {
+            "name": "p1_table_top",
+            "shape": "box",
+            "pos": [
+              0.4,
+              0.857,
+              0.895
+            ],
+            "half": [
+              1.128,
+              0.02,
+              0.695
+            ],
+            "friction": [
+              0.85,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.3,
+              0.25,
+              1
+            ]
+          },
+          {
+            "name": "p1_cabinet",
+            "shape": "box",
+            "pos": [
+              -1.35,
+              0.34,
+              -2.55
+            ],
+            "half": [
+              1.22,
+              0.34,
+              0.26
+            ],
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.25,
+              0.2,
+              0.16,
+              1
+            ]
+          },
+          {
+            "name": "p1_sofa",
+            "shape": "box",
+            "pos": [
+              -2.75,
+              0.4,
+              -1.45
+            ],
+            "half": [
+              0.78,
+              0.4,
+              0.33
+            ],
+            "rot_y_deg": 12,
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.31,
+              0.28,
+              1
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "cup",
+            "kind": "cup",
+            "label": "Porcelain cup — Poly Haven tea_set_01 single-cup derivative (CC0)",
+            "color": "#efe6d6",
+            "gltf_url": "/assets/p1/cup_single/cup_single.gltf",
+            "origin_offset": [
+              0.0,
+              -0.0303,
+              0.0
+            ],
+            "mass": 0.22,
+            "friction": [
+              1.5,
+              0.02,
+              0.02
+            ],
+            "position": [
+              0.5,
+              0.9073,
+              0.346
+            ]
+          }
+        ]
+      },
+      "cameras": [
+        {
+          "id": "overview",
+          "label": "Overview",
+          "position": [
+            3.35,
+            2.05,
+            2.75
+          ],
+          "target": [
+            0.48,
+            0.9,
+            0.38
+          ],
+          "fov": 38
+        },
+        {
+          "id": "grasp",
+          "label": "Grasp close-up",
+          "position": [
+            1.28,
+            1.14,
+            1.04
+          ],
+          "target": [
+            0.52,
+            0.905,
+            0.36
+          ],
+          "fov": 33
+        },
+        {
+          "id": "side",
+          "label": "Table side",
+          "position": [
+            0.22,
+            1.22,
+            2.25
+          ],
+          "target": [
+            0.54,
+            0.9,
+            0.36
+          ],
+          "fov": 36
+        },
+        {
+          "id": "target",
+          "label": "Target pad",
+          "position": [
+            1.45,
+            1.05,
+            0.95
+          ],
+          "target": [
+            0.64,
+            0.905,
+            0.28
+          ],
+          "fov": 34
+        }
+      ],
+      "attribution": [
+        "PAL TALOS — MuJoCo Menagerie, Apache-2.0",
+        "Poly Haven tea_set_01 (single cup) & dining environment — CC0-1.0",
+        "P1 parallel-jaw cup adapter & target marker — project-generated, not TALOS original"
+      ]
+    },
+    "home_adaptive": {
+      "index": "05",
+      "title": "Home Adaptive",
+      "subtitle": "P2 Perceive · Adapt · Place",
+      "kicker": "P2 / VISUAL · CLOSED-LOOP · CONTACT",
+      "description": "PAL TALOS + project parallel-jaw cup adapter perceives the cup, target and obstacle from a simulated RGB-D camera, plans with IK, tracks the end effector in closed loop and adapts grasp/lift/carry/place using contact feedback. Variable cup pose, target and parameters.",
+      "primary_robot": "talos",
+      "robots": [
+        {
+          "id": "talos",
+          "display_name": "PAL TALOS · P2 adaptive",
+          "model": "assets/robots/pal_talos/scene_position.xml",
+          "prefix": "",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0,
+          "controls": [],
+          "wave": false
+        }
+      ],
+      "features": {
+        "wave": false,
+        "lunge": false,
+        "gravity_probe": false,
+        "grasp_task": false,
+        "adaptive_task": true,
+        "single_step": true,
+        "gripper_test": true,
+        "fixed_base": true,
+        "project_adapter": true,
+        "perception": true,
+        "target_selection": true,
+        "debug_perception": true
+      },
+      "hdri": "studio_small_03",
+      "background": "#0b0e13",
+      "background_blur": 0.45,
+      "environment_intensity": 0.72,
+      "floor": {
+        "color": "#2a2521",
+        "grid_color": "#6a5745",
+        "grid_opacity": 0.16,
+        "size": [
+          18.0,
+          18.0
+        ]
+      },
+      "environment": [
+        {
+          "instance_id": "p1_table",
+          "asset_id": "dining_table",
+          "label": "Dining table",
+          "position": [
+            0.4,
+            0.0,
+            0.895
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_chair",
+          "asset_id": "dining_chair_02",
+          "label": "Dining chair",
+          "position": [
+            1.05,
+            0.0,
+            1.82
+          ],
+          "rotation_y": 180,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_cabinet",
+          "asset_id": "modern_wooden_cabinet",
+          "label": "Sideboard",
+          "position": [
+            -1.35,
+            0.0,
+            -2.55
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_sofa",
+          "asset_id": "Sofa_01",
+          "label": "Sofa",
+          "position": [
+            -2.75,
+            0.0,
+            -1.45
+          ],
+          "rotation_y": 12,
+          "scale": 1.0
+        }
+      ],
+      "auxiliary": [
+        {
+          "instance_id": "p2_target_marker",
+          "kind": "target",
+          "label": "Placement target zone (perceived)",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            0.11,
+            0.0008,
+            0.11
+          ],
+          "color": "#0f8a7e",
+          "dynamic": true
+        },
+        {
+          "instance_id": "p2_obstacle",
+          "kind": "obstacle",
+          "label": "Table obstacle (project)",
+          "position": [
+            0.6,
+            0.877,
+            0.505
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.07
+          ],
+          "color": "#9a3a28"
+        }
+      ],
+      "physics": {
+        "colliders": [
+          {
+            "name": "p1_table_top",
+            "shape": "box",
+            "pos": [
+              0.4,
+              0.857,
+              0.895
+            ],
+            "half": [
+              1.128,
+              0.02,
+              0.695
+            ],
+            "friction": [
+              0.85,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.3,
+              0.25,
+              1
+            ]
+          },
+          {
+            "name": "p1_cabinet",
+            "shape": "box",
+            "pos": [
+              -1.35,
+              0.34,
+              -2.55
+            ],
+            "half": [
+              1.22,
+              0.34,
+              0.26
+            ],
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.25,
+              0.2,
+              0.16,
+              1
+            ]
+          },
+          {
+            "name": "p1_sofa",
+            "shape": "box",
+            "pos": [
+              -2.75,
+              0.4,
+              -1.45
+            ],
+            "half": [
+              0.78,
+              0.4,
+              0.33
+            ],
+            "rot_y_deg": 12,
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.31,
+              0.28,
+              1
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "cup",
+            "kind": "cup",
+            "label": "Porcelain cup — Poly Haven tea_set_01 single-cup derivative (CC0)",
+            "color": "#efe6d6",
+            "gltf_url": "/assets/p1/cup_single/cup_single.gltf",
+            "origin_offset": [
+              0.0,
+              -0.0303,
+              0.0
+            ],
+            "mass": 0.22,
+            "friction": [
+              1.5,
+              0.02,
+              0.02
+            ],
+            "position": [
+              0.5,
+              0.9073,
+              0.345
+            ]
+          }
+        ]
+      },
+      "cameras": [
+        {
+          "id": "overview",
+          "label": "Overview",
+          "position": [
+            3.35,
+            2.05,
+            2.75
+          ],
+          "target": [
+            0.48,
+            0.9,
+            0.38
+          ],
+          "fov": 38
+        },
+        {
+          "id": "grasp",
+          "label": "Grasp close-up",
+          "position": [
+            1.28,
+            1.14,
+            1.04
+          ],
+          "target": [
+            0.52,
+            0.905,
+            0.36
+          ],
+          "fov": 33
+        },
+        {
+          "id": "side",
+          "label": "Table side",
+          "position": [
+            0.22,
+            1.22,
+            2.25
+          ],
+          "target": [
+            0.54,
+            0.9,
+            0.36
+          ],
+          "fov": 36
+        },
+        {
+          "id": "target",
+          "label": "Target pad",
+          "position": [
+            1.45,
+            1.05,
+            0.95
+          ],
+          "target": [
+            0.64,
+            0.905,
+            0.28
+          ],
+          "fov": 34
+        }
+      ],
+      "attribution": [
+        {
+          "label": "TALOS · MuJoCo Menagerie",
+          "url": "https://github.com/google-deepmind/mujoco_menagerie",
+          "note": "Apache-2.0 / BSD-3-Clause"
+        },
+        {
+          "label": "Poly Haven · CC0",
+          "url": "https://polyhaven.com/",
+          "note": "dining set + derived single cup"
+        },
+        {
+          "label": "P2 perception, adapter & obstacle · project-generated",
+          "url": "",
+          "note": "P2_ASSET_LICENSES.md"
+        }
+      ]
+    },
+    "home_generalist": {
+      "index": "06",
+      "title": "Home Generalist",
+      "subtitle": "P3 Generalize · Align · Recover",
+      "kicker": "P3 / MULTI-CUP · YAW · RECOVERY",
+      "description": "PAL TALOS + project parallel-jaw adapter handles three cup types (mug, espresso, tall tumbler) with real handle collision, RGB-D cup/handle estimation, yaw-actuated grasping, in-hand-offset closed-loop placement, failure recovery and Web diagnostics.",
+      "primary_robot": "talos",
+      "robots": [
+        {
+          "id": "talos",
+          "display_name": "PAL TALOS · P3 generalist",
+          "model": "assets/robots/pal_talos/scene_position.xml",
+          "prefix": "",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0,
+          "controls": [],
+          "wave": false
+        }
+      ],
+      "features": {
+        "wave": false,
+        "lunge": false,
+        "gravity_probe": false,
+        "grasp_task": false,
+        "adaptive_task": true,
+        "p3_task": true,
+        "single_step": true,
+        "gripper_test": false,
+        "fixed_base": true,
+        "project_adapter": true,
+        "perception": true,
+        "target_selection": true,
+        "debug_perception": true,
+        "recovery": true
+      },
+      "hdri": "studio_small_03",
+      "background": "#0b0e13",
+      "background_blur": 0.45,
+      "environment_intensity": 0.72,
+      "floor": {
+        "color": "#2a2521",
+        "grid_color": "#6a5745",
+        "grid_opacity": 0.16,
+        "size": [
+          18.0,
+          18.0
+        ]
+      },
+      "environment": [
+        {
+          "instance_id": "p1_table",
+          "asset_id": "dining_table",
+          "label": "Dining table",
+          "position": [
+            0.4,
+            0.0,
+            0.895
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_chair",
+          "asset_id": "dining_chair_02",
+          "label": "Dining chair",
+          "position": [
+            1.05,
+            0.0,
+            1.82
+          ],
+          "rotation_y": 180,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_cabinet",
+          "asset_id": "modern_wooden_cabinet",
+          "label": "Sideboard",
+          "position": [
+            -1.35,
+            0.0,
+            -2.55
+          ],
+          "rotation_y": 0,
+          "scale": 1.0
+        },
+        {
+          "instance_id": "p1_sofa",
+          "asset_id": "Sofa_01",
+          "label": "Sofa",
+          "position": [
+            -2.75,
+            0.0,
+            -1.45
+          ],
+          "rotation_y": 12,
+          "scale": 1.0
+        }
+      ],
+      "auxiliary": [
+        {
+          "instance_id": "p3_target_marker",
+          "kind": "target",
+          "label": "Placement target zone (perceived)",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            0.14,
+            0.0008,
+            0.14
+          ],
+          "color": "#0f8a7e",
+          "dynamic": true
+        },
+        {
+          "instance_id": "p3_obstacle",
+          "kind": "obstacle",
+          "label": "Table obstacle (project)",
+          "position": [
+            0.6,
+            0.877,
+            0.505
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.07
+          ],
+          "color": "#9a3a28"
+        }
+      ],
+      "physics": {
+        "colliders": [
+          {
+            "name": "p1_table_top",
+            "shape": "box",
+            "pos": [
+              0.4,
+              0.857,
+              0.895
+            ],
+            "half": [
+              1.128,
+              0.02,
+              0.695
+            ],
+            "friction": [
+              0.85,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.3,
+              0.25,
+              1
+            ]
+          },
+          {
+            "name": "p1_cabinet",
+            "shape": "box",
+            "pos": [
+              -1.35,
+              0.34,
+              -2.55
+            ],
+            "half": [
+              1.22,
+              0.34,
+              0.26
+            ],
+            "friction": [
+              0.7,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.25,
+              0.2,
+              0.16,
+              1
+            ]
+          },
+          {
+            "name": "p1_sofa",
+            "shape": "box",
+            "pos": [
+              -2.75,
+              0.4,
+              -1.45
+            ],
+            "half": [
+              0.78,
+              0.4,
+              0.33
+            ],
+            "rot_y_deg": 12,
+            "friction": [
+              0.8,
+              0.02,
+              0.001
+            ],
+            "rgba": [
+              0.35,
+              0.31,
+              0.28,
+              1
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "cup_mug",
+            "kind": "cup",
+            "label": "Porcelain mug (P1 cup, CC0, handled)",
+            "color": "#efe6d6",
+            "gltf_url": "/assets/p1/cup_single/cup_single.gltf",
+            "origin_offset": [
+              0.0,
+              -0.0303,
+              0.0
+            ],
+            "mass": 0.22,
+            "position": [
+              0.5,
+              0.9073,
+              0.345
+            ]
+          },
+          {
+            "id": "cup_espresso",
+            "kind": "cup",
+            "label": "Espresso cup (CC0 cup scaled 0.80, handled)",
+            "color": "#efe6d6",
+            "gltf_url": "/assets/p3/cups/espresso/cup.gltf",
+            "origin_offset": [
+              0.0,
+              -0.02425,
+              0.0
+            ],
+            "mass": 0.13,
+            "position": [
+              0.5,
+              0.9073,
+              0.345
+            ]
+          },
+          {
+            "id": "cup_tumbler",
+            "kind": "cup",
+            "label": "Tall tumbler (no handle, CC0 cup-derived, xy 0.80 / z 1.57)",
+            "color": "#efe6d6",
+            "gltf_url": "/assets/p3/cups/tumbler/cup.glb",
+            "origin_offset": [
+              0.0,
+              -0.0475,
+              0.0
+            ],
+            "mass": 0.24,
+            "position": [
+              0.5,
+              0.9073,
+              0.345
+            ]
+          }
+        ]
+      },
+      "cameras": [
+        {
+          "id": "overview",
+          "label": "Overview",
+          "position": [
+            3.35,
+            2.05,
+            2.75
+          ],
+          "target": [
+            0.48,
+            0.9,
+            0.38
+          ],
+          "fov": 38
+        },
+        {
+          "id": "grasp",
+          "label": "Grasp close-up",
+          "position": [
+            1.28,
+            1.14,
+            1.04
+          ],
+          "target": [
+            0.52,
+            0.905,
+            0.36
+          ],
+          "fov": 33
+        },
+        {
+          "id": "side",
+          "label": "Table side",
+          "position": [
+            0.22,
+            1.22,
+            2.25
+          ],
+          "target": [
+            0.54,
+            0.9,
+            0.36
+          ],
+          "fov": 36
+        },
+        {
+          "id": "target",
+          "label": "Target pad",
+          "position": [
+            1.45,
+            1.05,
+            0.95
+          ],
+          "target": [
+            0.64,
+            0.905,
+            0.28
+          ],
+          "fov": 34
+        }
+      ],
+      "attribution": [
+        {
+          "label": "TALOS · MuJoCo Menagerie",
+          "url": "https://github.com/google-deepmind/mujoco_menagerie",
+          "note": "Apache-2.0 / BSD-3-Clause"
+        },
+        {
+          "label": "Poly Haven · CC0",
+          "url": "https://polyhaven.com/",
+          "note": "dining set + derived single cup"
+        },
+        {
+          "label": "P2 perception, adapter & obstacle · project-generated",
+          "url": "",
+          "note": "P2_ASSET_LICENSES.md"
+        }
+      ]
+    }
+  }
+}

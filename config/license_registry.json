@@ -1,0 +1,82 @@
+{
+  "schema": "er-sim.license-registry/v1",
+  "generated_at_utc": "2026-12-23T12:11:32Z",
+  "licenses": {
+    "CC0-1.0": {
+      "name": "Creative Commons CC0 1.0 Universal (Public Domain Dedication)",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstream_license_page": "https://polyhaven.com/license",
+      "evidence": "assets/licenses/polyhaven/PolyHaven-LICENSE.html",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution_required": false,
+      "obligations": "No attribution or share-alike required. Poly Haven requests credit as good practice; asset authors are recorded in the registry.",
+      "notes": "Poly Haven license page states all HDRIs, textures and 3D models are licensed as CC0."
+    },
+    "BSD-3-Clause": {
+      "name": "BSD 3-Clause 'New' or 'Revised' License",
+      "url": "https://opensource.org/license/bsd-3-clause",
+      "evidence": "assets/licenses/menagerie/unitree_g1-LICENSE.txt; assets/licenses/menagerie/unitree_h1-LICENSE.txt",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution_required": true,
+      "obligations": "Retain copyright notice, list of conditions and disclaimer; do not use the copyright holder's name to endorse derived products without permission.",
+      "notes": "Applies to the Unitree G1 and H1 MJCF meshes/descriptions. Original copyright notice is preserved in each model directory and in assets/licenses/menagerie/."
+    },
+    "Apache-2.0": {
+      "name": "Apache License 2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "evidence": "assets/licenses/menagerie/pal_talos-LICENSE.txt; assets/licenses/menagerie/booster_t1-LICENSE.txt",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution_required": true,
+      "obligations": "Provide a copy of the License, retain notices and NOTICE content if present, state significant changes, include a patent grant.",
+      "notes": "Applies to PAL TALOS and Booster T1 MJCF models. See each bundled LICENSE text for the full terms."
+    },
+    "MIT": {
+      "name": "MIT License",
+      "url": "https://opensource.org/license/mit",
+      "evidence": "assets/licenses/robocasa/robocasa-LICENSE.txt",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution_required": true,
+      "obligations": "Retain copyright notice and permission notice for redistributed RoboCasa code.",
+      "notes": "RoboCasa code is MIT; RoboCasa assets/datasets are CC BY 4.0. No RoboCasa code or assets are bundled in P0."
+    },
+    "CC-BY-4.0": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "evidence": "https://github.com/robocasa/robocasa#license (README); commit pinned in reports/env_audit.json",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution_required": true,
+      "obligations": "Credit the RoboCasa Team, link to the license and indicate changes; asset-level upstream attribution may also be required.",
+      "notes": "RoboCasa assets and datasets (README). Not downloaded or bundled in P0 (approx. 10 GB + RoboSuite dependencies)."
+    }
+  },
+  "third_party_components_not_bundled_as_assets": [
+    {
+      "name": "MuJoCo",
+      "version": "4.2.0",
+      "license": "Apache-2.0",
+      "use": "Physics engine Python wheel in local .venv; not vendored in demo repo"
+    },
+    {
+      "name": "mujoco-menagerie PyPI package",
+      "version": "2026.12.10",
+      "license": "Apache-2.0",
+      "use": "Download/verification tooling only; model archives fetched from official Menagerie release URLs and verify against the registry"
+    },
+    {
+      "name": "RoboCasa",
+      "version": "main as audited (see reports/env_audit.json)",
+      "license": "MIT (code) / CC BY 4.0 (assets+datasets)",
+      "use": "Audited only, not downloaded or bundled in P0"
+    }
+  ]
+}

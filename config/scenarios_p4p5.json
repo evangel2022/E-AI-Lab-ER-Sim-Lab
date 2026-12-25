@@ -1,0 +1,540 @@
+{
+  "warehouse_logistics": {
+    "index": 7,
+    "title": "WAREHOUSE LOGISTICS",
+    "subtitle": "P4 · shelf-to-pallet multi-carton handling",
+    "kicker": "P4 WAREHOUSE LOGISTICS",
+    "description": "TALOS fixed-base warehouse cell: RGB-D carton recognition, shelf-to-pallet picking, continuous two-carton transfer and pallet stability checks. All motion comes from MuJoCo contacts.",
+    "primary_robot": "talos",
+    "robots": [
+      {
+        "id": "talos",
+        "display_name": "PAL TALOS · P3 generalist",
+        "model": "assets/robots/pal_talos/scene_position.xml",
+        "prefix": "",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "yaw_deg": 0,
+        "controls": [],
+        "wave": false
+      }
+    ],
+    "features": {
+      "wave": false,
+      "lunge": false,
+      "gravity_probe": false,
+      "grasp_task": false,
+      "adaptive_task": false,
+      "p3_task": false,
+      "single_step": true,
+      "gripper_test": false,
+      "fixed_base": true,
+      "project_adapter": true,
+      "perception": true,
+      "target_selection": false,
+      "debug_perception": true,
+      "recovery": true,
+      "p4_task": true,
+      "p5_task": false
+    },
+    "hdri": "industrial_sunset_02_puresky",
+    "background": "#0b0e13",
+    "background_blur": 0.45,
+    "environment_intensity": 0.72,
+    "floor": {
+      "color": "#2a2521",
+      "grid_color": "#6a5745",
+      "grid_opacity": 0.16,
+      "size": [
+        18.0,
+        18.0
+      ]
+    },
+    "environment": [
+      {
+        "instance_id": "p1_table",
+        "asset_id": "dining_table",
+        "label": "Dining table",
+        "position": [
+          0.4,
+          0.0,
+          0.895
+        ],
+        "rotation_y": 0,
+        "scale": 1.0
+      },
+      {
+        "instance_id": "p1_cabinet",
+        "asset_id": "modern_wooden_cabinet",
+        "label": "Sideboard",
+        "position": [
+          -1.35,
+          0.0,
+          -2.55
+        ],
+        "rotation_y": 0,
+        "scale": 1.0
+      }
+    ],
+    "auxiliary": [
+      {
+        "instance_id": "p4_shelf_board",
+        "kind": "box",
+        "label": "Shelf board",
+        "position": [
+          0.53,
+          0.89,
+          0.34
+        ],
+        "size": [
+          0.15,
+          0.02,
+          0.36
+        ],
+        "color": "#b58a57",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_shelf_post_0",
+        "kind": "box",
+        "label": "Shelf post",
+        "position": [
+          0.455,
+          0.975,
+          0.52
+        ],
+        "size": [
+          0.02,
+          0.17,
+          0.016
+        ],
+        "color": "#8a6a45",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_shelf_post_1",
+        "kind": "box",
+        "label": "Shelf post",
+        "position": [
+          0.455,
+          0.975,
+          0.16
+        ],
+        "size": [
+          0.02,
+          0.17,
+          0.016
+        ],
+        "color": "#8a6a45",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_shelf_post_2",
+        "kind": "box",
+        "label": "Shelf post",
+        "position": [
+          0.605,
+          0.975,
+          0.52
+        ],
+        "size": [
+          0.02,
+          0.17,
+          0.016
+        ],
+        "color": "#8a6a45",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_shelf_post_3",
+        "kind": "box",
+        "label": "Shelf post",
+        "position": [
+          0.605,
+          0.975,
+          0.16
+        ],
+        "size": [
+          0.02,
+          0.17,
+          0.016
+        ],
+        "color": "#8a6a45",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_pallet_base",
+        "kind": "box",
+        "label": "Pallet base",
+        "position": [
+          0.675,
+          0.889,
+          0.35
+        ],
+        "size": [
+          0.17,
+          0.024,
+          0.29
+        ],
+        "color": "#9a7445",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_slot_A",
+        "kind": "box",
+        "label": "Pallet slot A",
+        "position": [
+          0.675,
+          0.9025,
+          0.25
+        ],
+        "size": [
+          0.06,
+          0.002,
+          0.06
+        ],
+        "color": "#d946ef",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_slot_B",
+        "kind": "box",
+        "label": "Pallet slot B",
+        "position": [
+          0.675,
+          0.9025,
+          0.35
+        ],
+        "size": [
+          0.06,
+          0.002,
+          0.06
+        ],
+        "color": "#d946ef",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p4_slot_C",
+        "kind": "box",
+        "label": "Pallet slot C",
+        "position": [
+          0.675,
+          0.9025,
+          0.45
+        ],
+        "size": [
+          0.06,
+          0.002,
+          0.06
+        ],
+        "color": "#d946ef",
+        "dynamic": false
+      }
+    ],
+    "physics": {
+      "colliders": [],
+      "props": [
+        {
+          "id": "c0",
+          "kind": "box",
+          "label": "Small carton (carton_s)",
+          "color": "#2f80ed",
+          "size": [
+            0.068,
+            0.09,
+            0.056
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "box",
+          "label": "Medium carton (carton_m)",
+          "color": "#f2c94c",
+          "size": [
+            0.076,
+            0.11,
+            0.056
+          ]
+        }
+      ]
+    },
+    "cameras": [
+      {
+        "id": "overview",
+        "label": "Warehouse overview",
+        "position": [
+          2.85,
+          1.95,
+          2.75
+        ],
+        "target": [
+          0.55,
+          0.92,
+          0.38
+        ],
+        "fov": 38
+      },
+      {
+        "id": "grasp",
+        "label": "Shelf close-up",
+        "position": [
+          1.45,
+          1.28,
+          0.92
+        ],
+        "target": [
+          0.56,
+          0.96,
+          0.4
+        ],
+        "fov": 36
+      },
+      {
+        "id": "pallet",
+        "label": "Pallet",
+        "position": [
+          1.55,
+          1.15,
+          0.92
+        ],
+        "target": [
+          0.67,
+          0.94,
+          0.3
+        ],
+        "fov": 34
+      }
+    ],
+    "attribution": "TALOS: PAL Robotics / MuJoCo Menagerie (Apache-2.0); P4 shelf, pallet, cartons, slot mats and RGB-D perception: project-generated procedural assets; Environments & HDRI: Poly Haven (CC0; industrial_sunset_02_puresky, dining_table, modern_wooden_cabinet, concrete_road_barrier, old_tyre, Barrel_01, WetFloorSign_01)."
+  },
+  "multi_robot": {
+    "index": 8,
+    "title": "MULTI-ROBOT ARENA",
+    "subtitle": "P5 · two TALOS arms, real contact, avoid / block / attack-defence (simulation only)",
+    "kicker": "P5 MULTI-ROBOT INTERACTION",
+    "description": "Two independently controlled TALOS manipulators share one MuJoCo world. Real tool-tool contact, approach/avoid/block/attack-defence state machines, interruption recovery and numeric guard. Simulation-only research; no real-world attack capability.",
+    "primary_robot": "talos_a",
+    "robots": [
+      {
+        "id": "talos_a",
+        "display_name": "PAL TALOS · A",
+        "model": "assets/robots/pal_talos/talos_position.xml",
+        "prefix": "talos_a/",
+        "position": [
+          0.28,
+          0.0,
+          0.0
+        ],
+        "yaw_deg": 0.0,
+        "controls": [],
+        "wave": false
+      },
+      {
+        "id": "talos_b",
+        "display_name": "PAL TALOS · B",
+        "model": "assets/robots/pal_talos/talos_position.xml",
+        "prefix": "talos_b/",
+        "position": [
+          0.84,
+          0.0,
+          0.0
+        ],
+        "yaw_deg": 180.0,
+        "controls": [],
+        "wave": false
+      }
+    ],
+    "features": {
+      "wave": false,
+      "lunge": false,
+      "gravity_probe": false,
+      "grasp_task": false,
+      "adaptive_task": false,
+      "p3_task": false,
+      "p4_task": false,
+      "p5_task": true,
+      "simulation_only": true,
+      "fixed_base": true,
+      "multi_robot": true
+    },
+    "lunge": {
+      "force_n": 190.0,
+      "duration_s": 1.0,
+      "window_s": 2.8,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "hdri": "industrial_sunset_02_puresky",
+    "background": "#090b0f",
+    "background_blur": 0.35,
+    "environment_intensity": 0.6,
+    "floor": {
+      "color": "#1d2025",
+      "grid_color": "#5c6470",
+      "grid_opacity": 0.2,
+      "size": [
+        18.0,
+        18.0
+      ]
+    },
+    "environment": [
+      {
+        "instance_id": "ar_barrier",
+        "asset_id": "concrete_road_barrier",
+        "label": "Road barrier",
+        "position": [
+          0.0,
+          0.0,
+          -2.75
+        ],
+        "rotation_y": 0,
+        "scale": 1.0
+      },
+      {
+        "instance_id": "ar_tyre",
+        "asset_id": "old_tyre",
+        "label": "Tyre",
+        "position": [
+          2.15,
+          0.0,
+          1.45
+        ],
+        "rotation_y": 25,
+        "scale": 1.0
+      },
+      {
+        "instance_id": "ar_barrel",
+        "asset_id": "Barrel_01",
+        "label": "Steel drum",
+        "position": [
+          -2.2,
+          0.0,
+          1.5
+        ],
+        "rotation_y": 20,
+        "scale": 1.0
+      },
+      {
+        "instance_id": "ar_sign",
+        "asset_id": "WetFloorSign_01",
+        "label": "Safety sign",
+        "position": [
+          -2.25,
+          0.0,
+          -1.25
+        ],
+        "rotation_y": 18,
+        "scale": 1.0
+      }
+    ],
+    "auxiliary": [
+      {
+        "instance_id": "p5_table",
+        "kind": "box",
+        "label": "Interaction table",
+        "position": [
+          0.56,
+          0.805,
+          0.33
+        ],
+        "size": [
+          0.78,
+          0.04,
+          0.5
+        ],
+        "color": "#6b5b48",
+        "dynamic": false
+      },
+      {
+        "instance_id": "p5_center_marker",
+        "kind": "box",
+        "label": "Interaction centre",
+        "position": [
+          0.56,
+          0.995,
+          0.33
+        ],
+        "size": [
+          0.18,
+          0.003,
+          0.18
+        ],
+        "color": "#2b6cb0",
+        "dynamic": false
+      }
+    ],
+    "physics": {
+      "colliders": [],
+      "props": [
+        {
+          "id": "tool_A",
+          "kind": "sphere",
+          "label": "Robot A end-effector tool",
+          "radius": 0.028,
+          "color": "#ea4c1e"
+        },
+        {
+          "id": "tool_B",
+          "kind": "sphere",
+          "label": "Robot B end-effector tool",
+          "radius": 0.028,
+          "color": "#298cf2"
+        }
+      ]
+    },
+    "cameras": [
+      {
+        "id": "overview",
+        "label": "Arena overview",
+        "position": [
+          2.65,
+          1.65,
+          2.65
+        ],
+        "target": [
+          0.56,
+          1.0,
+          0.33
+        ],
+        "fov": 38
+      },
+      {
+        "id": "duel",
+        "label": "Duel close-up",
+        "position": [
+          1.45,
+          1.22,
+          2.65
+        ],
+        "target": [
+          0.56,
+          1.0,
+          0.33
+        ],
+        "fov": 34
+      },
+      {
+        "id": "top",
+        "label": "Top",
+        "position": [
+          1.56,
+          3.5,
+          2.3
+        ],
+        "target": [
+          0.56,
+          0.9,
+          0.33
+        ],
+        "fov": 40
+      }
+    ],
+    "attribution": "Two TALOS manipulators: PAL Robotics / MuJoCo Menagerie (Apache-2.0); P5 tools, markers and interaction table: project-generated; Environments & HDRI: Poly Haven (CC0; industrial_sunset_02_puresky, dining_table, modern_wooden_cabinet, concrete_road_barrier, old_tyre, Barrel_01, WetFloorSign_01). Simulation-only research."
+  }
+}

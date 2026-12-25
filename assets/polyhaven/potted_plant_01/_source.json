@@ -1,0 +1,83 @@
+{
+  "id": "potted_plant_01",
+  "name": "Potted Plant 01",
+  "authors": [
+    "Rico Cilliers"
+  ],
+  "category": "Nature/Plants/Potted Plants",
+  "polycount": 96030,
+  "dimensions_mm": [
+    588.9185070991516,
+    636.6117596626282,
+    1350.7787585258484
+  ],
+  "files_hash": "9fa70d49cb125b1b74e3aeddef22253ba2db060b",
+  "published": 1626872095,
+  "description": "Free 8K model of a medium potted plant with lush scalloped green leaves in a weathered terracotta pedestal pot, detailed trunk and gravel-filled soil.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/potted_plant_01",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/potted_plant_01/potted_plant_01_2k.gltf",
+  "scenario": "home",
+  "role": "decorative plant",
+  "downloaded_bytes": 9049704,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/potted_plant_01/potted_plant_01_2k.gltf",
+      "bytes": 7969,
+      "md5": "a3afe93c4e0ba15a6b825a5d23ba46a8",
+      "sha256": "41357028b8a7861c596cadc51c8793448c18c42e8d84d834ebe7993b5b30c924",
+      "path": "assets/polyhaven/potted_plant_01/potted_plant_01_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_pot_diff_2k.jpg",
+      "bytes": 745276,
+      "md5": "f07bd660652fc0d579bb8375b05c91c3",
+      "sha256": "5c85fa6020e1b5a84ea1e6da84261e4fb6f0a94bf48cd6d56fa603de234336fa",
+      "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_pot_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_leaves_rough_2k.jpg",
+      "bytes": 348164,
+      "md5": "3059d00068cef46642d51ff26ef9f88d",
+      "sha256": "77c990375720dcdfd801592c9f0546bc5a2ec99a825879945225080ba291d694",
+      "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_leaves_rough_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_01/potted_plant_01.bin",
+      "bytes": 5345188,
+      "md5": "18377bd8d99b20a8d5fc5cf03cbf94b2",
+      "sha256": "a8dd1f7ce75f50dc25bbedc20809da02ee4193815c155b883a329925fa5548f7",
+      "path": "assets/polyhaven/potted_plant_01/potted_plant_01.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_leaves_diff_2k.jpg",
+      "bytes": 400273,
+      "md5": "fe8618f20339a0f697b0f7eba42899b7",
+      "sha256": "6ff5a44117b77a0ad570a333aea71f04ee735ed9cab9668936f8775da1614c6b",
+      "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_leaves_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_pot_nor_gl_2k.jpg",
+      "bytes": 827724,
+      "md5": "4ba29a8fc922311e005845702f692bb3",
+      "sha256": "22792283d310a057553e7428739be073720a492c2a288440ab690124462de1e3",
+      "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_pot_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_leaves_nor_gl_2k.jpg",
+      "bytes": 764246,
+      "md5": "aa4609083ad82a635004cd3efad1c0b9",
+      "sha256": "8cde55f644e9092bcaa7976b005c6df1b452714f1e1c57ede8abb8b7c8bb4a1a",
+      "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_leaves_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_pot_rough_2k.jpg",
+      "bytes": 610864,
+      "md5": "1c9cab62500fd1c0f298182e23b76e93",
+      "sha256": "95154a5693f70802d36691cc284e378e173c56d416506c187725c08a96260503",
+      "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_pot_rough_2k.jpg"
+    }
+  ]
+}

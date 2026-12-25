@@ -1,0 +1,62 @@
+{
+  "id": "Sofa_01",
+  "name": "Sofa 01",
+  "authors": [
+    "Kirill Sannikov"
+  ],
+  "category": "Furniture/Seating/Sofas & Couches",
+  "polycount": 4101,
+  "dimensions_mm": [
+    1571.4675784111023,
+    658.0145359039307,
+    796.515051391907
+  ],
+  "files_hash": "06d253c13e53259a35bd5291b921bf959c4a025a",
+  "published": 1585605600,
+  "description": "Free 4K vintage Victorian wooden sofa - decorative gothic-style upholstered couch with carved frame, elegant seating prop for period interiors.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/Sofa_01",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/Sofa_01/Sofa_01_2k.gltf",
+  "scenario": "home",
+  "role": "living-room seating",
+  "downloaded_bytes": 2218745,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/Sofa_01/Sofa_01_2k.gltf",
+      "bytes": 2636,
+      "md5": "6cdc36ddebe16bba081dc183a02da586",
+      "sha256": "39e6636301434142bc29b9ca78fdc810e5b38435e9afd3fedb73fe95654dbb7f",
+      "path": "assets/polyhaven/Sofa_01/Sofa_01_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Sofa_01/Sofa_01_nor_gl_2k.jpg",
+      "bytes": 806816,
+      "md5": "1b0e3fab23e81f728ac74f72d469294f",
+      "sha256": "b839996bf4acc6dde60a0773d28060c5c7a247ae51aa3072dafebf07050e4768",
+      "path": "assets/polyhaven/Sofa_01/textures/Sofa_01_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Sofa_01/Sofa_01_arm_2k.jpg",
+      "bytes": 503668,
+      "md5": "cf930ece8fafae01feb6ff8c6a7fb928",
+      "sha256": "b852654ed4b8dea85b37505023d9187ec115edd14b0f2dcc00230a4698b300b1",
+      "path": "assets/polyhaven/Sofa_01/textures/Sofa_01_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Sofa_01/Sofa_01.bin",
+      "bytes": 111264,
+      "md5": "77b6d42bd17eed825d5d65c769c71f0c",
+      "sha256": "c8af86de6db09a6d49703e0e51cf8acafa23fb2ee945e66a48225dced3a154e1",
+      "path": "assets/polyhaven/Sofa_01/Sofa_01.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Sofa_01/Sofa_01_diff_2k.jpg",
+      "bytes": 794361,
+      "md5": "631ff6d44448bee33d6af79d8d59ea01",
+      "sha256": "e830521f68141feddb828d95d16c6e860992c3c8373247c23f1f046c86abaecd",
+      "path": "assets/polyhaven/Sofa_01/textures/Sofa_01_diff_2k.jpg"
+    }
+  ]
+}

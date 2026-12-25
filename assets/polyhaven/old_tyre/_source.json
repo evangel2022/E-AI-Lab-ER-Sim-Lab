@@ -1,0 +1,62 @@
+{
+  "id": "old_tyre",
+  "name": "Old Tyre",
+  "authors": [
+    "MP"
+  ],
+  "category": "Vehicles & Transport/Parts & Accessories/Wheels & Tyres",
+  "polycount": 2880,
+  "dimensions_mm": [
+    600.0000238418579,
+    164.99999910593033,
+    600.0000238418579
+  ],
+  "files_hash": "8b7362724dd9d54081fe99703e32f434f75d1f0e",
+  "published": 1698624000,
+  "description": "Free 4K model of an old tyre with worn tread, scuffs, dirt and realistic rubber sidewall detail, stamped markings and gritty, abandoned-junkyard character.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/old_tyre",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/old_tyre/old_tyre_2k.gltf",
+  "scenario": "arena",
+  "role": "arena tyre obstacle",
+  "downloaded_bytes": 8670863,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/old_tyre/old_tyre_2k.gltf",
+      "bytes": 2734,
+      "md5": "a32316312ea33bb85d668ea2e6872ef3",
+      "sha256": "718887df6f9c3870e83c37a599204bb6b1503e659c5ba4964fffc72a8183927a",
+      "path": "assets/polyhaven/old_tyre/old_tyre_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/old_tyre/old_tyre_nor_gl_2k.jpg",
+      "bytes": 2969610,
+      "md5": "7136939bf732cdbb192d7dd0f5470703",
+      "sha256": "46b54580adcc86af76d80c1e524c268e36fa7a46dade269fafb1109bf56a6df1",
+      "path": "assets/polyhaven/old_tyre/textures/old_tyre_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/old_tyre/old_tyre.bin",
+      "bytes": 84160,
+      "md5": "e29bd9703ad64da8883d8389b0cfb797",
+      "sha256": "659e7982c2de92ca1d13194c97bf112b6dec22d91daecc88e3912d37ce1b7252",
+      "path": "assets/polyhaven/old_tyre/old_tyre.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/old_tyre/old_tyre_arm_2k.jpg",
+      "bytes": 3056768,
+      "md5": "a0a5c2bc4d35ff510c1a9f460651693c",
+      "sha256": "2a5bcb0b7a9f447de60bbf6f492dc01059dcbbfe94cf67eee8c5e1b2892ff5eb",
+      "path": "assets/polyhaven/old_tyre/textures/old_tyre_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/old_tyre/old_tyre_diff_2k.jpg",
+      "bytes": 2557591,
+      "md5": "d8ce2ae13fba7a55f9a7773ff3fc2b16",
+      "sha256": "fc84489da73f20898deb28c85a6a392e1d752a6f57be0f45be55edfa088b48c9",
+      "path": "assets/polyhaven/old_tyre/textures/old_tyre_diff_2k.jpg"
+    }
+  ]
+}

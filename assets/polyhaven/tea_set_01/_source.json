@@ -1,0 +1,64 @@
+{
+  "id": "tea_set_01",
+  "name": "Tea Set 01",
+  "authors": [
+    "James Ray Cock",
+    "Rico Cilliers",
+    "Jurita Burger"
+  ],
+  "category": "Food & Kitchen/Tableware/Tea & Coffee Sets",
+  "polycount": 40296,
+  "dimensions_mm": [
+    918.4822738170624,
+    483.876571059227,
+    164.99304870376363
+  ],
+  "files_hash": "56e8ed17e683a9335871e8e8ad9a444ba44e6c1c",
+  "published": 1636070400,
+  "description": "Free 8K model of an antique Victorian English ceramic tea set with ornate floral decals, gold trim, teapot, cups, saucers, perfect as decorative props and dishes.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/tea_set_01",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/tea_set_01/tea_set_01_2k.gltf",
+  "scenario": "home",
+  "role": "representative cup / tableware",
+  "downloaded_bytes": 5181241,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/tea_set_01/tea_set_01_2k.gltf",
+      "bytes": 15836,
+      "md5": "57728b8f9b0a9fbf46b4f07ef49255d2",
+      "sha256": "c75b639cc1327c9bf44fee11b1e50ac7fd1c4ea8b56eb0ff98c5bc93d9d76c26",
+      "path": "assets/polyhaven/tea_set_01/tea_set_01_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tea_set_01/tea_set_01.bin",
+      "bytes": 941776,
+      "md5": "9f26672d452e5d155da484951b6277ae",
+      "sha256": "5ddd90f031a71832842f9030c2f7f0aa07b2c96f3d3cc4aa5cfaa5dbb14aa7b0",
+      "path": "assets/polyhaven/tea_set_01/tea_set_01.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tea_set_01/tea_set_01_arm_2k.jpg",
+      "bytes": 1741151,
+      "md5": "3a61bf7581a4abc90be65741fd49f7f8",
+      "sha256": "f74ea16141becbcea8ab9aad02dd7e077c8acab307d126ff73750cf127e62bc7",
+      "path": "assets/polyhaven/tea_set_01/textures/tea_set_01_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tea_set_01/tea_set_01_diff_2k.jpg",
+      "bytes": 1677311,
+      "md5": "2f62fae5df67eab5733f5bd62a81f61e",
+      "sha256": "3ee0b64baddfe9fe19883a323629785a4914d64313a0b9eb4375058f4786fcc4",
+      "path": "assets/polyhaven/tea_set_01/textures/tea_set_01_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tea_set_01/tea_set_01_nor_gl_2k.jpg",
+      "bytes": 805167,
+      "md5": "fd5102090119134edf3f86ff058dab3f",
+      "sha256": "79aa99b7e50d47cc2854f57ca57979722d110b998d126d5b058239ae61a85bef",
+      "path": "assets/polyhaven/tea_set_01/textures/tea_set_01_nor_gl_2k.jpg"
+    }
+  ]
+}

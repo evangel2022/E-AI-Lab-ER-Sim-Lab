@@ -1,0 +1,62 @@
+{
+  "id": "steel_frame_shelves_01",
+  "name": "Steel Frame Shelves 01",
+  "authors": [
+    "James Ray Cock"
+  ],
+  "category": "Furniture/Storage Furniture/Shelving & Bookcases",
+  "polycount": 4348,
+  "dimensions_mm": [
+    1097.4148511886597,
+    502.1176338195801,
+    2140.5010361922905
+  ],
+  "files_hash": "07b34991c01f75c3bfe85923ba649bc40de1dd17",
+  "published": 1623767642,
+  "description": "Free 8K model of a modern industrial steel-frame shelf with five wooden planks, sturdy metal frame and clean lines, ideal for commercial or home interiors.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/steel_frame_shelves_01",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf",
+  "scenario": "warehouse",
+  "role": "storage rack",
+  "downloaded_bytes": 5568913,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf",
+      "bytes": 2766,
+      "md5": "75cffab01808b3218eef160fe5a64f55",
+      "sha256": "42c992b86966deace163e701fb45df82743d42716eefbedb533e550bcc879b6b",
+      "path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/steel_frame_shelves_01/steel_frame_shelves_01_diff_2k.jpg",
+      "bytes": 1679686,
+      "md5": "fe1269a8e9cdbe3bd7359269c5f56510",
+      "sha256": "f13b689662757c99dce62503fa98baa54d5c8aec1597fce1ab7c5b8d5a77f721",
+      "path": "assets/polyhaven/steel_frame_shelves_01/textures/steel_frame_shelves_01_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/steel_frame_shelves_01/steel_frame_shelves_01_nor_gl_2k.jpg",
+      "bytes": 1350248,
+      "md5": "120ff0ce33e1c82f08a8810996033472",
+      "sha256": "bb5db1bdc40938b7f949d773ffdf4c7d2d8319b285ab291173676114ddb91c7b",
+      "path": "assets/polyhaven/steel_frame_shelves_01/textures/steel_frame_shelves_01_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/steel_frame_shelves_01/steel_frame_shelves_01.bin",
+      "bytes": 142312,
+      "md5": "5728ceb7ff0d9b0b5ba5e7ef970aced9",
+      "sha256": "306d7e72d12a5d3047b8a189f8d0add51075eaf7f51f935286fda4e1c16dd066",
+      "path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/steel_frame_shelves_01/steel_frame_shelves_01_arm_2k.jpg",
+      "bytes": 2393901,
+      "md5": "08fb268ae9d50baac81cd5e90cc89c3e",
+      "sha256": "6aeca77df7c022bec768212cba95011ce4fc67555c5e039e22542db171492a4f",
+      "path": "assets/polyhaven/steel_frame_shelves_01/textures/steel_frame_shelves_01_arm_2k.jpg"
+    }
+  ]
+}

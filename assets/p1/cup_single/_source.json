@@ -1,0 +1,52 @@
+{
+  "schema": "er-sim.p1-asset-source/v1",
+  "id": "p1_cup_single",
+  "name": "Porcelain teacup (single cup, extracted from Poly Haven Tea Set 01)",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/tea_set_01",
+  "source_asset": "tea_set_01",
+  "source_authors": [
+    "James Ray Cock",
+    "Rico Cilliers",
+    "Jurita Burger"
+  ],
+  "source_commit_or_files_hash": "56e8ed17e683a9335871e8e8ad9a444ba44e6c1c",
+  "upstream_source_file": "assets/polyhaven/tea_set_01/tea_set_01_2k.gltf",
+  "upstream_source_files_sha256": {
+    "gltf": "c75b639cc1327c9bf44fee11b1e50ac7fd1c4ea8b56eb0ff98c5bc93d9d76c26",
+    "bin": "5ddd90f031a71832842f9030c2f7f0aa07b2c96f3d3cc4aa5cfaa5dbb14aa7b0",
+    "textures/tea_set_01_nor_gl_2k.jpg": "79aa99b7e50d47cc2854f57ca57979722d110b998d126d5b058239ae61a85bef",
+    "textures/tea_set_01_diff_2k.jpg": "3ee0b64baddfe9fe19883a323629785a4914d64313a0b9eb4375058f4786fcc4",
+    "textures/tea_set_01_arm_2k.jpg": "f74ea16141becbcea8ab9aad02dd7e077c8acab307d126ff73750cf127e62bc7"
+  },
+  "derivation": "Isolated glTF node `tea_set_01_cup_small_01` (mesh, PBR material, 3 textures) into a standalone glTF; node recentered (XZ centre, bottom y=0) and uniformly scaled 0.90. Visual geometry/UV/normal/texture data unchanged; no DSH-generated art.",
+  "scale": 0.9,
+  "visual_bounds_m": {
+    "min": [
+      -0.04811,
+      0.0,
+      -0.05983
+    ],
+    "max": [
+      0.04811,
+      0.06062,
+      0.05983
+    ]
+  },
+  "nominal_height_m": 0.0606,
+  "nominal_bowl_diameter_m": 0.0962,
+  "collision_binding": {
+    "type": "analytic cylinder (MuJoCo geom)",
+    "radius_m": 0.043,
+    "half_height_m": 0.0303,
+    "mass_kg": 0.22,
+    "friction": [
+      1.0,
+      0.01,
+      0.001
+    ],
+    "note": "Collision proxy is independent of the visual mesh; sized to the porcelain bowl, not the handle. Handle is visual-only and not a collision body (documented P1 limitation)."
+  },
+  "generated_at_utc": "2026-12-23T12:20:54Z"
+}

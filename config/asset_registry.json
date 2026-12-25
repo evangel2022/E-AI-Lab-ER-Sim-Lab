@@ -1,0 +1,500 @@
+{
+  "schema": "er-sim.asset-registry/v1",
+  "generated_at_utc": "2026-12-23T12:11:32Z",
+  "project": "ER-Sim Lab P0.1",
+  "assets": [
+    {
+      "id": "unitree_g1",
+      "type": "robot",
+      "name": "Unitree G1",
+      "license": "BSD-3-Clause",
+      "license_evidence": "assets/licenses/menagerie/unitree_g1-LICENSE.txt",
+      "license_url": "https://opensource.org/license/bsd-3-clause",
+      "source_url": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_g1",
+      "version": "Menagerie 0b8773ab17a2472e819ac366cd9f73d4df352435 via mujoco-menagerie==2026.12.10",
+      "local_path": "assets/robots/unitree_g1",
+      "archive_sha256": "1fce1e0f31924b6e07b110847109203c95fc3d47327673e50d6f2af478a0a975",
+      "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/unitree_g1-b1954d9b3940949d.tar.xz",
+      "installed_bytes": 36072828,
+      "file_count": 61,
+      "scenarios": [
+        "home",
+        "warehouse",
+        "arena"
+      ],
+      "role": "Primary humanoid candidate (29 DoF, position actuators)",
+      "attribution": "Unitree G1 MJCF by Unitree Robotics, distributed in MuJoCo Menagerie under BSD-3-Clause.",
+      "metadata_file": "reports/asset_file_hashes.json"
+    },
+    {
+      "id": "unitree_h1",
+      "type": "robot",
+      "name": "Unitree H1",
+      "license": "BSD-3-Clause",
+      "license_evidence": "assets/licenses/menagerie/unitree_h1-LICENSE.txt",
+      "license_url": "https://opensource.org/license/bsd-3-clause",
+      "source_url": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_h1",
+      "version": "Menagerie 0b8773ab17a2472e819ac366cd9f73d4df352435 via mujoco-menagerie==2026.12.10",
+      "local_path": "assets/robots/unitree_h1",
+      "archive_sha256": "99e6d59db4e19dc275abca5989d0f6ec014dba5ee93e53f657ae63a3bc605698",
+      "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/unitree_h1-e685b75a5f6333f9.tar.xz",
+      "installed_bytes": 14340699,
+      "file_count": 26,
+      "scenarios": [],
+      "role": "Lightweight candidate audited; no in-app scene (torque motors need a balance controller)",
+      "attribution": "Unitree H1 MJCF by Unitree Robotics, distributed in MuJoCo Menagerie under BSD-3-Clause.",
+      "metadata_file": "reports/asset_file_hashes.json"
+    },
+    {
+      "id": "pal_talos",
+      "type": "robot",
+      "name": "TALOS",
+      "license": "Apache-2.0",
+      "license_evidence": "assets/licenses/menagerie/pal_talos-LICENSE.txt",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "source_url": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/talos",
+      "version": "Menagerie 0b8773ab17a2472e819ac366cd9f73d4df352435 via mujoco-menagerie==2026.12.10",
+      "local_path": "assets/robots/pal_talos",
+      "archive_sha256": "12f1f2e1de5aed81744eaf4f83737aeba74e9eb9e10392d8a6481a84bbdd643c",
+      "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/pal_talos-a90a829a27225daa.tar.xz",
+      "installed_bytes": 7992544,
+      "file_count": 56,
+      "scenarios": [
+        "arena"
+      ],
+      "role": "Second humanoid in arena; stable position-controlled stance with two-finger grippers",
+      "attribution": "TALOS description from PAL Robotics talos_robot; MuJoCo Menagerie model under Apache-2.0.",
+      "metadata_file": "reports/asset_file_hashes.json"
+    },
+    {
+      "id": "booster_t1",
+      "type": "robot",
+      "name": "Booster T1",
+      "license": "Apache-2.0",
+      "license_evidence": "assets/licenses/menagerie/booster_t1-LICENSE.txt",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "source_url": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/booster_t1",
+      "version": "Menagerie 0b8773ab17a2472e819ac366cd9f73d4df352435 via mujoco-menagerie==2026.12.10",
+      "local_path": "assets/robots/booster_t1",
+      "archive_sha256": "340eaf97fc3ce7dae0e7c04b4da651e37859b0c2368bb980e5dced2966837bb1",
+      "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/booster_t1-7a6f2c731acf043e.tar.xz",
+      "installed_bytes": 8459294,
+      "file_count": 29,
+      "scenarios": [],
+      "role": "Candidate audited; static hand links, no articulated fingers; default stance unstable",
+      "attribution": "Booster T1 MJCF distributed in MuJoCo Menagerie under Apache-2.0.",
+      "metadata_file": "reports/asset_file_hashes.json"
+    },
+    {
+      "id": "dining_table",
+      "type": "environment_model",
+      "name": "Dining Table",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/dining_table",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/dining_table",
+      "gltf_path": "assets/polyhaven/dining_table/dining_table_2k.gltf",
+      "authors": [
+        "Aron Łyczek"
+      ],
+      "polycount": 1048,
+      "dimensions_mm": [
+        2255.895972251892,
+        1390.2360200881958,
+        876.989221200347
+      ],
+      "downloaded_bytes": 8993550,
+      "scenarios": [
+        "home"
+      ],
+      "role": "Dining table anchor (with tablecloth); physics collider approximates tabletop",
+      "attribution": "Poly Haven — CC0; authors: Aron Łyczek",
+      "metadata_file": "assets/polyhaven/dining_table/_source.json"
+    },
+    {
+      "id": "dining_chair_02",
+      "type": "environment_model",
+      "name": "Dining Chair 02",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/dining_chair_02",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/dining_chair_02",
+      "gltf_path": "assets/polyhaven/dining_chair_02/dining_chair_02_2k.gltf",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "polycount": 22013,
+      "dimensions_mm": [
+        433.5707724094391,
+        576.4201134443283,
+        973.3776897192001
+      ],
+      "downloaded_bytes": 1918698,
+      "scenarios": [
+        "home"
+      ],
+      "role": "Dining chair (two instances)",
+      "attribution": "Poly Haven — CC0; authors: James Ray Cock",
+      "metadata_file": "assets/polyhaven/dining_chair_02/_source.json"
+    },
+    {
+      "id": "tea_set_01",
+      "type": "environment_model",
+      "name": "Tea Set 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/tea_set_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/tea_set_01",
+      "gltf_path": "assets/polyhaven/tea_set_01/tea_set_01_2k.gltf",
+      "authors": [
+        "James Ray Cock",
+        "Rico Cilliers",
+        "Jurita Burger"
+      ],
+      "polycount": 40296,
+      "dimensions_mm": [
+        918.4822738170624,
+        483.876571059227,
+        164.99304870376363
+      ],
+      "downloaded_bytes": 5181241,
+      "scenarios": [
+        "home"
+      ],
+      "role": "Representative cup / tableware set",
+      "attribution": "Poly Haven — CC0; authors: James Ray Cock, Rico Cilliers, Jurita Burger",
+      "metadata_file": "assets/polyhaven/tea_set_01/_source.json"
+    },
+    {
+      "id": "modern_wooden_cabinet",
+      "type": "environment_model",
+      "name": "Modern Wooden Cabinet",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/modern_wooden_cabinet",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/modern_wooden_cabinet",
+      "gltf_path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf",
+      "authors": [
+        "Patrik Pangerl"
+      ],
+      "polycount": 24976,
+      "dimensions_mm": [
+        2440.0004148483276,
+        520.0000107288361,
+        680.1425069570541
+      ],
+      "downloaded_bytes": 8220577,
+      "scenarios": [
+        "home"
+      ],
+      "role": "Sideboard / cabinet storage",
+      "attribution": "Poly Haven — CC0; authors: Patrik Pangerl",
+      "metadata_file": "assets/polyhaven/modern_wooden_cabinet/_source.json"
+    },
+    {
+      "id": "potted_plant_01",
+      "type": "environment_model",
+      "name": "Potted Plant 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/potted_plant_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/potted_plant_01",
+      "gltf_path": "assets/polyhaven/potted_plant_01/potted_plant_01_2k.gltf",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "polycount": 96030,
+      "dimensions_mm": [
+        588.9185070991516,
+        636.6117596626282,
+        1350.7787585258484
+      ],
+      "downloaded_bytes": 9049704,
+      "scenarios": [],
+      "role": "Audited; excluded from P0 scene: alphaMode=MASK on RGB JPEG breaks leaf cutout",
+      "attribution": "Poly Haven — CC0; authors: Rico Cilliers",
+      "metadata_file": "assets/polyhaven/potted_plant_01/_source.json"
+    },
+    {
+      "id": "Sofa_01",
+      "type": "environment_model",
+      "name": "Sofa 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/Sofa_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/Sofa_01",
+      "gltf_path": "assets/polyhaven/Sofa_01/Sofa_01_2k.gltf",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "polycount": 4101,
+      "dimensions_mm": [
+        1571.4675784111023,
+        658.0145359039307,
+        796.515051391907
+      ],
+      "downloaded_bytes": 2218745,
+      "scenarios": [
+        "home"
+      ],
+      "role": "Living-room sofa",
+      "attribution": "Poly Haven — CC0; authors: Kirill Sannikov",
+      "metadata_file": "assets/polyhaven/Sofa_01/_source.json"
+    },
+    {
+      "id": "steel_frame_shelves_01",
+      "type": "environment_model",
+      "name": "Steel Frame Shelves 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/steel_frame_shelves_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/steel_frame_shelves_01",
+      "gltf_path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "polycount": 4348,
+      "dimensions_mm": [
+        1097.4148511886597,
+        502.1176338195801,
+        2140.5010361922905
+      ],
+      "downloaded_bytes": 5568913,
+      "scenarios": [
+        "warehouse"
+      ],
+      "role": "Storage rack",
+      "attribution": "Poly Haven — CC0; authors: James Ray Cock",
+      "metadata_file": "assets/polyhaven/steel_frame_shelves_01/_source.json"
+    },
+    {
+      "id": "cardboard_box_01",
+      "type": "environment_model",
+      "name": "Cardboard Box 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/cardboard_box_01",
+      "gltf_path": "assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf",
+      "authors": [
+        "Rahul Chaudhary"
+      ],
+      "polycount": 16952,
+      "dimensions_mm": [
+        387.02359795570374,
+        515.8704221248627,
+        341.7995423078537
+      ],
+      "downloaded_bytes": 6687800,
+      "scenarios": [
+        "warehouse"
+      ],
+      "role": "Cartons A/B/C (visual for dynamic physics boxes)",
+      "attribution": "Poly Haven — CC0; authors: Rahul Chaudhary",
+      "metadata_file": "assets/polyhaven/cardboard_box_01/_source.json"
+    },
+    {
+      "id": "wooden_crate_01",
+      "type": "environment_model",
+      "name": "Wooden Crate 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/wooden_crate_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/wooden_crate_01",
+      "gltf_path": "assets/polyhaven/wooden_crate_01/wooden_crate_01_2k.gltf",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "polycount": 6576,
+      "dimensions_mm": [
+        825.2729177474976,
+        408.9537411928177,
+        349.6182831004262
+      ],
+      "downloaded_bytes": 8285970,
+      "scenarios": [
+        "warehouse"
+      ],
+      "role": "Cargo crate / obstacle",
+      "attribution": "Poly Haven — CC0; authors: James Ray Cock",
+      "metadata_file": "assets/polyhaven/wooden_crate_01/_source.json"
+    },
+    {
+      "id": "Barrel_01",
+      "type": "environment_model",
+      "name": "Barrel_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/Barrel_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/Barrel_01",
+      "gltf_path": "assets/polyhaven/Barrel_01/Barrel_01_2k.gltf",
+      "authors": [
+        "Jorge Camacho"
+      ],
+      "polycount": 2682,
+      "dimensions_mm": [
+        563.0351305007935,
+        563.0352199077606,
+        880.0000050105155
+      ],
+      "downloaded_bytes": 2387211,
+      "scenarios": [
+        "warehouse",
+        "arena"
+      ],
+      "role": "Steel drum obstacle",
+      "attribution": "Poly Haven — CC0; authors: Jorge Camacho",
+      "metadata_file": "assets/polyhaven/Barrel_01/_source.json"
+    },
+    {
+      "id": "WetFloorSign_01",
+      "type": "environment_model",
+      "name": "Wet Floor Sign 01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/WetFloorSign_01",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/WetFloorSign_01",
+      "gltf_path": "assets/polyhaven/WetFloorSign_01/WetFloorSign_01_2k.gltf",
+      "authors": [
+        "Fran Calvente"
+      ],
+      "polycount": 228,
+      "dimensions_mm": [
+        300.0548481941223,
+        358.5093021392822,
+        629.5440040994436
+      ],
+      "downloaded_bytes": 770680,
+      "scenarios": [
+        "warehouse",
+        "arena"
+      ],
+      "role": "Safety sign obstacle",
+      "attribution": "Poly Haven — CC0; authors: Fran Calvente",
+      "metadata_file": "assets/polyhaven/WetFloorSign_01/_source.json"
+    },
+    {
+      "id": "concrete_road_barrier",
+      "type": "environment_model",
+      "name": "Concrete Road Barrier",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/concrete_road_barrier",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/concrete_road_barrier",
+      "gltf_path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier_2k.gltf",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "polycount": 80776,
+      "dimensions_mm": [
+        1545.3570485115051,
+        640.9457623958588,
+        835.279269143939
+      ],
+      "downloaded_bytes": 10970422,
+      "scenarios": [
+        "arena"
+      ],
+      "role": "Arena barrier",
+      "attribution": "Poly Haven — CC0; authors: Amal Kumar",
+      "metadata_file": "assets/polyhaven/concrete_road_barrier/_source.json"
+    },
+    {
+      "id": "old_tyre",
+      "type": "environment_model",
+      "name": "Old Tyre",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/old_tyre",
+      "version": "Poly Haven 2k glTF; files_hash ",
+      "local_path": "assets/polyhaven/old_tyre",
+      "gltf_path": "assets/polyhaven/old_tyre/old_tyre_2k.gltf",
+      "authors": [
+        "MP"
+      ],
+      "polycount": 2880,
+      "dimensions_mm": [
+        600.0000238418579,
+        164.99999910593033,
+        600.0000238418579
+      ],
+      "downloaded_bytes": 8670863,
+      "scenarios": [
+        "warehouse",
+        "arena"
+      ],
+      "role": "Tyre obstacle",
+      "attribution": "Poly Haven — CC0; authors: MP",
+      "metadata_file": "assets/polyhaven/old_tyre/_source.json"
+    },
+    {
+      "id": "studio_small_03",
+      "type": "hdri",
+      "name": "Studio Small 03",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/studio_small_03",
+      "version": "Poly Haven 1k HDR",
+      "local_path": "assets/hdri/studio_small_03_1k.hdr",
+      "authors": [
+        "Greg Zaal"
+      ],
+      "downloaded_bytes": 1686299,
+      "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817",
+      "scenarios": [
+        "home"
+      ],
+      "role": "soft studio interior lighting",
+      "attribution": "Poly Haven — CC0; authors: Greg Zaal"
+    },
+    {
+      "id": "industrial_sunset_02_puresky",
+      "type": "hdri",
+      "name": "Industrial Sunset 02 (Pure Sky)",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/industrial_sunset_02_puresky",
+      "version": "Poly Haven 1k HDR",
+      "local_path": "assets/hdri/industrial_sunset_02_puresky_1k.hdr",
+      "authors": [
+        "Jarod Guest",
+        "Sergej Majboroda"
+      ],
+      "downloaded_bytes": 1075650,
+      "sha256": "0b92b0a2ea3b2489ec9bb7170960c3a10e5e68567d9a3d9622970fd06caf649f",
+      "scenarios": [
+        "warehouse",
+        "arena"
+      ],
+      "role": "industrial sunset sky",
+      "attribution": "Poly Haven — CC0; authors: Jarod Guest, Sergej Majboroda"
+    },
+    {
+      "id": "wh_pallet_aux",
+      "type": "auxiliary_geometry",
+      "name": "Staging pallet (auxiliary geometry)",
+      "license": "Project-generated auxiliary geometry — not a third-party final art asset",
+      "license_url": null,
+      "source_url": null,
+      "version": "P0.1 procedural slats",
+      "local_path": "config/scenarios.json#warehouse.auxiliary",
+      "scenarios": [
+        "warehouse"
+      ],
+      "role": "Validates pallet staging / collider binding; explicitly excluded from final-art asset inventory",
+      "attribution": "ER-Sim Lab P0 auxiliary geometry; not counted as a licensed third-party asset."
+    }
+  ]
+}

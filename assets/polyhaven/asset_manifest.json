@@ -1,0 +1,797 @@
+{
+  "source": "https://polyhaven.com",
+  "license": "CC0-1.0",
+  "fetched_at_utc": "2026-12-23T11:31:13Z",
+  "models": {
+    "dining_table": {
+      "name": "Dining Table",
+      "authors": [
+        "Aron Łyczek"
+      ],
+      "category": "Furniture/Tables/Dining Tables",
+      "polycount": 1048,
+      "dimensions_mm": [
+        2255.895972251892,
+        1390.2360200881958,
+        876.989221200347
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/dining_table",
+      "gltf_path": "assets/polyhaven/dining_table/dining_table_2k.gltf",
+      "scenario": "home",
+      "role": "dining table collision/visual anchor",
+      "downloaded_bytes": 8993550,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/dining_table/dining_table_2k.gltf",
+          "bytes": 4165,
+          "md5": "70fe0dda9320f07452e32d2774cd6fec",
+          "sha256": "694264f7637b0bb68e1f54483a43d95d1ac41c26993b5b8f63ed8a5fc4e9e366",
+          "path": "assets/polyhaven/dining_table/dining_table_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_table/dining_table_nor_gl_2k.jpg",
+          "bytes": 3225592,
+          "md5": "227a4c920376d9ff3da5ebff21e204ac",
+          "sha256": "1c3a85fce0878216bd28e33afaf8305d674489486c0a78396ce0bd3d45c3c74f",
+          "path": "assets/polyhaven/dining_table/textures/dining_table_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_table/dining_table_diff_2k.jpg",
+          "bytes": 3345927,
+          "md5": "dbe81f446c425edceafc4dd09f81cb8a",
+          "sha256": "47dc7c58b5c37193195cbf91068134562bc6becbd0a2ab5da44bed858b841110",
+          "path": "assets/polyhaven/dining_table/textures/dining_table_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_table/dining_table_arm_2k.jpg",
+          "bytes": 2386874,
+          "md5": "82d8cbdfe11603760ffac668c131d0ae",
+          "sha256": "68e05c23755446328d9cb85d017ce55626ad847ec989908dedb4002f74b4404f",
+          "path": "assets/polyhaven/dining_table/textures/dining_table_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dining_table/dining_table.bin",
+          "bytes": 30992,
+          "md5": "13227e80b4c213bd7fee570e0b23fe8c",
+          "sha256": "63a493a0bf2eeea4ecc94e5e4cb90c7780fd6cb79e82feed1d3db89ed2b63305",
+          "path": "assets/polyhaven/dining_table/dining_table.bin"
+        }
+      ]
+    },
+    "dining_chair_02": {
+      "name": "Dining Chair 02",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "category": "Furniture/Seating/Chairs",
+      "polycount": 22013,
+      "dimensions_mm": [
+        433.5707724094391,
+        576.4201134443283,
+        973.3776897192001
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/dining_chair_02",
+      "gltf_path": "assets/polyhaven/dining_chair_02/dining_chair_02_2k.gltf",
+      "scenario": "home",
+      "role": "dining chair",
+      "downloaded_bytes": 1918698,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/dining_chair_02/dining_chair_02_2k.gltf",
+          "bytes": 2723,
+          "md5": "a8f25a5452e75fe1246624bb80f2d7f0",
+          "sha256": "c73342e0930615ea147237e1a640dd64eafa8d43662d1befad8ac896af87b129",
+          "path": "assets/polyhaven/dining_chair_02/dining_chair_02_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_chair_02/dining_chair_02_arm_2k.jpg",
+          "bytes": 587889,
+          "md5": "4df526356157c87076dd3d6e8e3d2fb5",
+          "sha256": "48a766aff4587319218e42ad8b115fbe764b86ae513560d97700af519c424329",
+          "path": "assets/polyhaven/dining_chair_02/textures/dining_chair_02_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dining_chair_02/dining_chair_02.bin",
+          "bytes": 544592,
+          "md5": "b7f8a91c0a5249d02de7885f3b242c4e",
+          "sha256": "c7f1ef858f73815176d2ab304472a69ccf6097e971e5258eb924a75f841d4af5",
+          "path": "assets/polyhaven/dining_chair_02/dining_chair_02.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_chair_02/dining_chair_02_diff_2k.jpg",
+          "bytes": 332586,
+          "md5": "be041803606b5bf7869f08ab58a1581f",
+          "sha256": "823eeddb981acc8afbf3a04c8b8fd9152c2b1f776d14786e97116494aceabab8",
+          "path": "assets/polyhaven/dining_chair_02/textures/dining_chair_02_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_chair_02/dining_chair_02_nor_gl_2k.jpg",
+          "bytes": 450908,
+          "md5": "359ae52672c4c1277ff9f7cc780e1ca0",
+          "sha256": "ded8fb83951b189b43448746f34e4bfd6ab63d7cc9fb03c281d3eff4bcb5dfa1",
+          "path": "assets/polyhaven/dining_chair_02/textures/dining_chair_02_nor_gl_2k.jpg"
+        }
+      ]
+    },
+    "tea_set_01": {
+      "name": "Tea Set 01",
+      "authors": [
+        "James Ray Cock",
+        "Rico Cilliers",
+        "Jurita Burger"
+      ],
+      "category": "Food & Kitchen/Tableware/Tea & Coffee Sets",
+      "polycount": 40296,
+      "dimensions_mm": [
+        918.4822738170624,
+        483.876571059227,
+        164.99304870376363
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/tea_set_01",
+      "gltf_path": "assets/polyhaven/tea_set_01/tea_set_01_2k.gltf",
+      "scenario": "home",
+      "role": "representative cup / tableware",
+      "downloaded_bytes": 5181241,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/tea_set_01/tea_set_01_2k.gltf",
+          "bytes": 15836,
+          "md5": "57728b8f9b0a9fbf46b4f07ef49255d2",
+          "sha256": "c75b639cc1327c9bf44fee11b1e50ac7fd1c4ea8b56eb0ff98c5bc93d9d76c26",
+          "path": "assets/polyhaven/tea_set_01/tea_set_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tea_set_01/tea_set_01.bin",
+          "bytes": 941776,
+          "md5": "9f26672d452e5d155da484951b6277ae",
+          "sha256": "5ddd90f031a71832842f9030c2f7f0aa07b2c96f3d3cc4aa5cfaa5dbb14aa7b0",
+          "path": "assets/polyhaven/tea_set_01/tea_set_01.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tea_set_01/tea_set_01_arm_2k.jpg",
+          "bytes": 1741151,
+          "md5": "3a61bf7581a4abc90be65741fd49f7f8",
+          "sha256": "f74ea16141becbcea8ab9aad02dd7e077c8acab307d126ff73750cf127e62bc7",
+          "path": "assets/polyhaven/tea_set_01/textures/tea_set_01_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tea_set_01/tea_set_01_diff_2k.jpg",
+          "bytes": 1677311,
+          "md5": "2f62fae5df67eab5733f5bd62a81f61e",
+          "sha256": "3ee0b64baddfe9fe19883a323629785a4914d64313a0b9eb4375058f4786fcc4",
+          "path": "assets/polyhaven/tea_set_01/textures/tea_set_01_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tea_set_01/tea_set_01_nor_gl_2k.jpg",
+          "bytes": 805167,
+          "md5": "fd5102090119134edf3f86ff058dab3f",
+          "sha256": "79aa99b7e50d47cc2854f57ca57979722d110b998d126d5b058239ae61a85bef",
+          "path": "assets/polyhaven/tea_set_01/textures/tea_set_01_nor_gl_2k.jpg"
+        }
+      ]
+    },
+    "modern_wooden_cabinet": {
+      "name": "Modern Wooden Cabinet",
+      "authors": [
+        "Patrik Pangerl"
+      ],
+      "category": "Furniture/Storage Furniture/Cabinets & Cupboards",
+      "polycount": 24976,
+      "dimensions_mm": [
+        2440.0004148483276,
+        520.0000107288361,
+        680.1425069570541
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/modern_wooden_cabinet",
+      "gltf_path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf",
+      "scenario": "home",
+      "role": "cabinet / kitchen storage",
+      "downloaded_bytes": 8220577,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf",
+          "bytes": 10960,
+          "md5": "b247d5f6401d67eb70d07feee3021dc6",
+          "sha256": "7ecfeb5162c669c937f9b3e85534fc5237bce6ba5e8e3ed4e1666fa721e2e91b",
+          "path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modern_wooden_cabinet/modern_wooden_cabinet_arm_2k.jpg",
+          "bytes": 2250188,
+          "md5": "d4eefc096b2e9c8c367b0d305fac7c4a",
+          "sha256": "a47934495149aa079eaaa3cef18f751e4d9e4a4931461bd8e67c181609acbf32",
+          "path": "assets/polyhaven/modern_wooden_cabinet/textures/modern_wooden_cabinet_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_wooden_cabinet/modern_wooden_cabinet.bin",
+          "bytes": 1170136,
+          "md5": "0a619e6311e6b04b92e9f226f3d0978d",
+          "sha256": "04e664a95f52c48d0caa8c3148ab7e4ad4a0554b37a2a5c0e39dc6ed6c46cafe",
+          "path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modern_wooden_cabinet/modern_wooden_cabinet_diff_2k.jpg",
+          "bytes": 2750362,
+          "md5": "56ff732ed0f359711f87b27bffbb1146",
+          "sha256": "27fbd19573bdb8ab8587c63eddd9d350824f28a2f847796d63bd5f4813d45f0c",
+          "path": "assets/polyhaven/modern_wooden_cabinet/textures/modern_wooden_cabinet_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modern_wooden_cabinet/modern_wooden_cabinet_nor_gl_2k.jpg",
+          "bytes": 2038931,
+          "md5": "4c91c010871ab3cf8316013a4eb57d15",
+          "sha256": "f6d328f1fe3dd8e0ca89d7b107edc7b3ed779f5e0c6f566a87685af7a910ccdd",
+          "path": "assets/polyhaven/modern_wooden_cabinet/textures/modern_wooden_cabinet_nor_gl_2k.jpg"
+        }
+      ]
+    },
+    "potted_plant_01": {
+      "name": "Potted Plant 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "category": "Nature/Plants/Potted Plants",
+      "polycount": 96030,
+      "dimensions_mm": [
+        588.9185070991516,
+        636.6117596626282,
+        1350.7787585258484
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/potted_plant_01",
+      "gltf_path": "assets/polyhaven/potted_plant_01/potted_plant_01_2k.gltf",
+      "scenario": "home",
+      "role": "decorative plant",
+      "downloaded_bytes": 9049704,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/potted_plant_01/potted_plant_01_2k.gltf",
+          "bytes": 7969,
+          "md5": "a3afe93c4e0ba15a6b825a5d23ba46a8",
+          "sha256": "41357028b8a7861c596cadc51c8793448c18c42e8d84d834ebe7993b5b30c924",
+          "path": "assets/polyhaven/potted_plant_01/potted_plant_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_pot_diff_2k.jpg",
+          "bytes": 745276,
+          "md5": "f07bd660652fc0d579bb8375b05c91c3",
+          "sha256": "5c85fa6020e1b5a84ea1e6da84261e4fb6f0a94bf48cd6d56fa603de234336fa",
+          "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_pot_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_leaves_rough_2k.jpg",
+          "bytes": 348164,
+          "md5": "3059d00068cef46642d51ff26ef9f88d",
+          "sha256": "77c990375720dcdfd801592c9f0546bc5a2ec99a825879945225080ba291d694",
+          "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_leaves_rough_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_01/potted_plant_01.bin",
+          "bytes": 5345188,
+          "md5": "18377bd8d99b20a8d5fc5cf03cbf94b2",
+          "sha256": "a8dd1f7ce75f50dc25bbedc20809da02ee4193815c155b883a329925fa5548f7",
+          "path": "assets/polyhaven/potted_plant_01/potted_plant_01.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_leaves_diff_2k.jpg",
+          "bytes": 400273,
+          "md5": "fe8618f20339a0f697b0f7eba42899b7",
+          "sha256": "6ff5a44117b77a0ad570a333aea71f04ee735ed9cab9668936f8775da1614c6b",
+          "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_leaves_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_pot_nor_gl_2k.jpg",
+          "bytes": 827724,
+          "md5": "4ba29a8fc922311e005845702f692bb3",
+          "sha256": "22792283d310a057553e7428739be073720a492c2a288440ab690124462de1e3",
+          "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_pot_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_leaves_nor_gl_2k.jpg",
+          "bytes": 764246,
+          "md5": "aa4609083ad82a635004cd3efad1c0b9",
+          "sha256": "8cde55f644e9092bcaa7976b005c6df1b452714f1e1c57ede8abb8b7c8bb4a1a",
+          "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_leaves_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_01/potted_plant_01_pot_rough_2k.jpg",
+          "bytes": 610864,
+          "md5": "1c9cab62500fd1c0f298182e23b76e93",
+          "sha256": "95154a5693f70802d36691cc284e378e173c56d416506c187725c08a96260503",
+          "path": "assets/polyhaven/potted_plant_01/textures/potted_plant_01_pot_rough_2k.jpg"
+        }
+      ]
+    },
+    "Sofa_01": {
+      "name": "Sofa 01",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "category": "Furniture/Seating/Sofas & Couches",
+      "polycount": 4101,
+      "dimensions_mm": [
+        1571.4675784111023,
+        658.0145359039307,
+        796.515051391907
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/Sofa_01",
+      "gltf_path": "assets/polyhaven/Sofa_01/Sofa_01_2k.gltf",
+      "scenario": "home",
+      "role": "living-room seating",
+      "downloaded_bytes": 2218745,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/Sofa_01/Sofa_01_2k.gltf",
+          "bytes": 2636,
+          "md5": "6cdc36ddebe16bba081dc183a02da586",
+          "sha256": "39e6636301434142bc29b9ca78fdc810e5b38435e9afd3fedb73fe95654dbb7f",
+          "path": "assets/polyhaven/Sofa_01/Sofa_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Sofa_01/Sofa_01_nor_gl_2k.jpg",
+          "bytes": 806816,
+          "md5": "1b0e3fab23e81f728ac74f72d469294f",
+          "sha256": "b839996bf4acc6dde60a0773d28060c5c7a247ae51aa3072dafebf07050e4768",
+          "path": "assets/polyhaven/Sofa_01/textures/Sofa_01_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Sofa_01/Sofa_01_arm_2k.jpg",
+          "bytes": 503668,
+          "md5": "cf930ece8fafae01feb6ff8c6a7fb928",
+          "sha256": "b852654ed4b8dea85b37505023d9187ec115edd14b0f2dcc00230a4698b300b1",
+          "path": "assets/polyhaven/Sofa_01/textures/Sofa_01_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Sofa_01/Sofa_01.bin",
+          "bytes": 111264,
+          "md5": "77b6d42bd17eed825d5d65c769c71f0c",
+          "sha256": "c8af86de6db09a6d49703e0e51cf8acafa23fb2ee945e66a48225dced3a154e1",
+          "path": "assets/polyhaven/Sofa_01/Sofa_01.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Sofa_01/Sofa_01_diff_2k.jpg",
+          "bytes": 794361,
+          "md5": "631ff6d44448bee33d6af79d8d59ea01",
+          "sha256": "e830521f68141feddb828d95d16c6e860992c3c8373247c23f1f046c86abaecd",
+          "path": "assets/polyhaven/Sofa_01/textures/Sofa_01_diff_2k.jpg"
+        }
+      ]
+    },
+    "steel_frame_shelves_01": {
+      "name": "Steel Frame Shelves 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "category": "Furniture/Storage Furniture/Shelving & Bookcases",
+      "polycount": 4348,
+      "dimensions_mm": [
+        1097.4148511886597,
+        502.1176338195801,
+        2140.5010361922905
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/steel_frame_shelves_01",
+      "gltf_path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf",
+      "scenario": "warehouse",
+      "role": "storage rack",
+      "downloaded_bytes": 5568913,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf",
+          "bytes": 2766,
+          "md5": "75cffab01808b3218eef160fe5a64f55",
+          "sha256": "42c992b86966deace163e701fb45df82743d42716eefbedb533e550bcc879b6b",
+          "path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/steel_frame_shelves_01/steel_frame_shelves_01_diff_2k.jpg",
+          "bytes": 1679686,
+          "md5": "fe1269a8e9cdbe3bd7359269c5f56510",
+          "sha256": "f13b689662757c99dce62503fa98baa54d5c8aec1597fce1ab7c5b8d5a77f721",
+          "path": "assets/polyhaven/steel_frame_shelves_01/textures/steel_frame_shelves_01_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/steel_frame_shelves_01/steel_frame_shelves_01_nor_gl_2k.jpg",
+          "bytes": 1350248,
+          "md5": "120ff0ce33e1c82f08a8810996033472",
+          "sha256": "bb5db1bdc40938b7f949d773ffdf4c7d2d8319b285ab291173676114ddb91c7b",
+          "path": "assets/polyhaven/steel_frame_shelves_01/textures/steel_frame_shelves_01_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/steel_frame_shelves_01/steel_frame_shelves_01.bin",
+          "bytes": 142312,
+          "md5": "5728ceb7ff0d9b0b5ba5e7ef970aced9",
+          "sha256": "306d7e72d12a5d3047b8a189f8d0add51075eaf7f51f935286fda4e1c16dd066",
+          "path": "assets/polyhaven/steel_frame_shelves_01/steel_frame_shelves_01.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/steel_frame_shelves_01/steel_frame_shelves_01_arm_2k.jpg",
+          "bytes": 2393901,
+          "md5": "08fb268ae9d50baac81cd5e90cc89c3e",
+          "sha256": "6aeca77df7c022bec768212cba95011ce4fc67555c5e039e22542db171492a4f",
+          "path": "assets/polyhaven/steel_frame_shelves_01/textures/steel_frame_shelves_01_arm_2k.jpg"
+        }
+      ]
+    },
+    "cardboard_box_01": {
+      "name": "Cardboard Box 01",
+      "authors": [
+        "Rahul Chaudhary"
+      ],
+      "category": "Containers & Storage/Boxes & Crates/Cardboard Boxes",
+      "polycount": 16952,
+      "dimensions_mm": [
+        387.02359795570374,
+        515.8704221248627,
+        341.7995423078537
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "gltf_path": "assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf",
+      "scenario": "warehouse",
+      "role": "cardboard carton (visual for physics boxes)",
+      "downloaded_bytes": 6687800,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cardboard_box_01/cardboard_box_01_2k.gltf",
+          "bytes": 2903,
+          "md5": "3a6c41cabb9dcd03b9a50aeab03edc04",
+          "sha256": "feb1b53fa2edaae3708dc7d4f9f014d13a63e811b8bba334c36d86e75f61a002",
+          "path": "assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_diff_2k.jpg",
+          "bytes": 1987615,
+          "md5": "40a2ca17b3a7fb225798fe4d88868417",
+          "sha256": "5cdf1f747ba3f2fe656ed3258c2b74086f5ad727cbce58a821f34d0940c08053",
+          "path": "assets/polyhaven/cardboard_box_01/textures/cardboard_box_01_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_nor_gl_2k.jpg",
+          "bytes": 3005768,
+          "md5": "ddb48558effc348622d70b06550ca9a5",
+          "sha256": "b3d77c012e93be72547b9476ef83341b8f617e2c9b5ea9c82c9e8ea1132ea8a2",
+          "path": "assets/polyhaven/cardboard_box_01/textures/cardboard_box_01_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_arm_2k.jpg",
+          "bytes": 1309578,
+          "md5": "8ce163ffd6f1ed59e0504ff45326b95c",
+          "sha256": "fefb333764dbf17a6679ecd0e04fbe45ae5eb312813796bdb373cb12eb1ffcdd",
+          "path": "assets/polyhaven/cardboard_box_01/textures/cardboard_box_01_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+          "bytes": 381936,
+          "md5": "64bea3a77434981017b8a06da4ccb0df",
+          "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+          "path": "assets/polyhaven/cardboard_box_01/cardboard_box_01.bin"
+        }
+      ]
+    },
+    "wooden_crate_01": {
+      "name": "Wooden Crate 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "category": "Containers & Storage/Boxes & Crates/Wooden Crates",
+      "polycount": 6576,
+      "dimensions_mm": [
+        825.2729177474976,
+        408.9537411928177,
+        349.6182831004262
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/wooden_crate_01",
+      "gltf_path": "assets/polyhaven/wooden_crate_01/wooden_crate_01_2k.gltf",
+      "scenario": "warehouse",
+      "role": "wooden crate / staging cargo",
+      "downloaded_bytes": 8285970,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_crate_01/wooden_crate_01_2k.gltf",
+          "bytes": 5612,
+          "md5": "0fcc2eefac2c31d293152daf68667afe",
+          "sha256": "747c26810ddcca99454ccd27fa0079b3718edda34c75d2a792b2c9bd28772a20",
+          "path": "assets/polyhaven/wooden_crate_01/wooden_crate_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+          "bytes": 189408,
+          "md5": "8318f76b0c24b5538ce23051dbcb79a0",
+          "sha256": "85f381f8035f7a6f2f3b848640894c6d3333b261946dd8a338c0fe19e0bea21e",
+          "path": "assets/polyhaven/wooden_crate_01/wooden_crate_01.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_arm_2k.jpg",
+          "bytes": 2808807,
+          "md5": "cab0dc371ff6d90a091737d4b6f92d0f",
+          "sha256": "00568882a62e4870a3ca9bbaad72606381bf3da857f0cb7a71b004edde39653c",
+          "path": "assets/polyhaven/wooden_crate_01/textures/wooden_crate_01_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_nor_gl_2k.jpg",
+          "bytes": 2553649,
+          "md5": "2d693bd47dd55fc02c2ff8b6195a9181",
+          "sha256": "d163fac0801aa15a6153a8b19de898442b849f82bd720ce1418e300fee9f2c75",
+          "path": "assets/polyhaven/wooden_crate_01/textures/wooden_crate_01_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_diff_2k.jpg",
+          "bytes": 2728494,
+          "md5": "d4e0552359a0e8fddcb15827f9781cef",
+          "sha256": "0ba1a7745837c7b5495b6a90051ddb92b25224476526ebd19418286afc3d429b",
+          "path": "assets/polyhaven/wooden_crate_01/textures/wooden_crate_01_diff_2k.jpg"
+        }
+      ]
+    },
+    "Barrel_01": {
+      "name": "Barrel_01",
+      "authors": [
+        "Jorge Camacho"
+      ],
+      "category": "Containers & Storage/Barrels & Drums/Metal Drums",
+      "polycount": 2682,
+      "dimensions_mm": [
+        563.0351305007935,
+        563.0352199077606,
+        880.0000050105155
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/Barrel_01",
+      "gltf_path": "assets/polyhaven/Barrel_01/Barrel_01_2k.gltf",
+      "scenario": "warehouse+arena",
+      "role": "obstacle barrel",
+      "downloaded_bytes": 2387211,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/Barrel_01/Barrel_01_2k.gltf",
+          "bytes": 2711,
+          "md5": "b590284768d2c7bf92a96e759ca9e9d8",
+          "sha256": "1b9f9774879a071146045bb0d3557b06a97f4f9c360e3c57664cfe723e1c55e9",
+          "path": "assets/polyhaven/Barrel_01/Barrel_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/Barrel_01/Barrel_01.bin",
+          "bytes": 81756,
+          "md5": "e9f1036a183a1747aea6d40c556d7410",
+          "sha256": "fe8369c1ac796059b62a091c0db7367dc420aa2cee212672e48f991f4208da98",
+          "path": "assets/polyhaven/Barrel_01/Barrel_01.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Barrel_01/Barrel_01_explosive_arm_2k.jpg",
+          "bytes": 814101,
+          "md5": "5aaba73164df1518bbc417efb7782d67",
+          "sha256": "3f6fdb68391e4369e551d90f8577b0899c30589b532ebd416e996170279cd852",
+          "path": "assets/polyhaven/Barrel_01/textures/Barrel_01_explosive_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Barrel_01/Barrel_01_explosive_diff_2k.jpg",
+          "bytes": 613078,
+          "md5": "c8914e7197e19feb37436c3035f1b3cd",
+          "sha256": "09da9d519d87d34c0318da3bb293296071ce2e09c78415befe1157949a644b8b",
+          "path": "assets/polyhaven/Barrel_01/textures/Barrel_01_explosive_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Barrel_01/Barrel_01_explosive_nor_gl_2k.jpg",
+          "bytes": 875565,
+          "md5": "8018e6790829cbbe453de4f25f314362",
+          "sha256": "050d5dfcf86b37172708637d1c1939010dd1837ed503b7e5561b5b1e67cb0379",
+          "path": "assets/polyhaven/Barrel_01/textures/Barrel_01_explosive_nor_gl_2k.jpg"
+        }
+      ]
+    },
+    "WetFloorSign_01": {
+      "name": "Wet Floor Sign 01",
+      "authors": [
+        "Fran Calvente"
+      ],
+      "category": "Industrial & Infrastructure/Traffic & Safety/Signs",
+      "polycount": 228,
+      "dimensions_mm": [
+        300.0548481941223,
+        358.5093021392822,
+        629.5440040994436
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/WetFloorSign_01",
+      "gltf_path": "assets/polyhaven/WetFloorSign_01/WetFloorSign_01_2k.gltf",
+      "scenario": "warehouse+arena",
+      "role": "obstacle / safety sign",
+      "downloaded_bytes": 770680,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/WetFloorSign_01/WetFloorSign_01_2k.gltf",
+          "bytes": 2688,
+          "md5": "619ec550dec6370b9d06d4134e086dec",
+          "sha256": "8bb1e1d7099e2592f0778b8eaa4d8a2cd5cb52137069db9d83f81dae6486c097",
+          "path": "assets/polyhaven/WetFloorSign_01/WetFloorSign_01_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/WetFloorSign_01/WetFloorSign_01_nor_gl_2k.jpg",
+          "bytes": 234546,
+          "md5": "b38b4575c1e95e74a6a1fa9544ee57c0",
+          "sha256": "9f1d068237273aae2a76b4b1cfb9fc79269b0b8c265ce0859e8daff21e22440f",
+          "path": "assets/polyhaven/WetFloorSign_01/textures/WetFloorSign_01_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/WetFloorSign_01/WetFloorSign_01_diff_2k.jpg",
+          "bytes": 115837,
+          "md5": "cfe3f031a0ee80754338dfc41fd22912",
+          "sha256": "f2cc0de3faa39fa922c878ecdb84935f444a0d9276afe7e993e7e59e28f75b49",
+          "path": "assets/polyhaven/WetFloorSign_01/textures/WetFloorSign_01_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/WetFloorSign_01/WetFloorSign_01_arm_2k.jpg",
+          "bytes": 408113,
+          "md5": "bf8c0ae45879a3d10c75b6473a55200a",
+          "sha256": "dfe8b7eaa199845ba5e0049d73407c5fae8567803c7c22bdd7cf6c16c05e750d",
+          "path": "assets/polyhaven/WetFloorSign_01/textures/WetFloorSign_01_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WetFloorSign_01/WetFloorSign_01.bin",
+          "bytes": 9496,
+          "md5": "2a027a15ce3f42cbc2e9392361fd180b",
+          "sha256": "d23cdec8975ac452d64ae97b08f1eecd22e38f052bd5d588d352dbc0f0373af0",
+          "path": "assets/polyhaven/WetFloorSign_01/WetFloorSign_01.bin"
+        }
+      ]
+    },
+    "concrete_road_barrier": {
+      "name": "Concrete Road Barrier",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "category": "Industrial & Infrastructure/Traffic & Safety/Road Barriers",
+      "polycount": 80776,
+      "dimensions_mm": [
+        1545.3570485115051,
+        640.9457623958588,
+        835.279269143939
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/concrete_road_barrier",
+      "gltf_path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier_2k.gltf",
+      "scenario": "arena",
+      "role": "arena barrier",
+      "downloaded_bytes": 10970422,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/concrete_road_barrier/concrete_road_barrier_2k.gltf",
+          "bytes": 2868,
+          "md5": "2e769dcaa61d9bf95e655d49c4abeafb",
+          "sha256": "9189168735eaf2e91a7d8b9d250f4644f984bf5353a2cc844f8ccef270d743dd",
+          "path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_arm_2k.jpg",
+          "bytes": 2515448,
+          "md5": "ffad687f9d20a42036b6fbc61be26d82",
+          "sha256": "8c17f77897138a5ee0f80d0b5d194fd00554371e33b9f62f6d7b6a4e640094d6",
+          "path": "assets/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_diff_2k.jpg",
+          "bytes": 3189621,
+          "md5": "5d91066d8c6fc417a4090110839c282e",
+          "sha256": "51832691e0769a04246b61222e5df1ce7dc22e9c7162f786a314409ac76d643c",
+          "path": "assets/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_diff_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_nor_gl_2k.jpg",
+          "bytes": 3888469,
+          "md5": "e9837d7752eda58f46a01145538e3e22",
+          "sha256": "8e48a287ae58a53030635c585d57a2da72660531a907a8e6cd04836bc60bf3a3",
+          "path": "assets/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier/concrete_road_barrier.bin",
+          "bytes": 1374016,
+          "md5": "f256cb4d2bd9e5623b062502605dfcf2",
+          "sha256": "64a4f9bc6e4af64d714a252c3c13428c430a60569deba3d52ca6b7dd3aa70d8c",
+          "path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier.bin"
+        }
+      ]
+    },
+    "old_tyre": {
+      "name": "Old Tyre",
+      "authors": [
+        "MP"
+      ],
+      "category": "Vehicles & Transport/Parts & Accessories/Wheels & Tyres",
+      "polycount": 2880,
+      "dimensions_mm": [
+        600.0000238418579,
+        164.99999910593033,
+        600.0000238418579
+      ],
+      "license": "CC0-1.0",
+      "source_url": "https://polyhaven.com/a/old_tyre",
+      "gltf_path": "assets/polyhaven/old_tyre/old_tyre_2k.gltf",
+      "scenario": "arena",
+      "role": "arena tyre obstacle",
+      "downloaded_bytes": 8670863,
+      "files": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/old_tyre/old_tyre_2k.gltf",
+          "bytes": 2734,
+          "md5": "a32316312ea33bb85d668ea2e6872ef3",
+          "sha256": "718887df6f9c3870e83c37a599204bb6b1503e659c5ba4964fffc72a8183927a",
+          "path": "assets/polyhaven/old_tyre/old_tyre_2k.gltf"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/old_tyre/old_tyre_nor_gl_2k.jpg",
+          "bytes": 2969610,
+          "md5": "7136939bf732cdbb192d7dd0f5470703",
+          "sha256": "46b54580adcc86af76d80c1e524c268e36fa7a46dade269fafb1109bf56a6df1",
+          "path": "assets/polyhaven/old_tyre/textures/old_tyre_nor_gl_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/old_tyre/old_tyre.bin",
+          "bytes": 84160,
+          "md5": "e29bd9703ad64da8883d8389b0cfb797",
+          "sha256": "659e7982c2de92ca1d13194c97bf112b6dec22d91daecc88e3912d37ce1b7252",
+          "path": "assets/polyhaven/old_tyre/old_tyre.bin"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/old_tyre/old_tyre_arm_2k.jpg",
+          "bytes": 3056768,
+          "md5": "a0a5c2bc4d35ff510c1a9f460651693c",
+          "sha256": "2a5bcb0b7a9f447de60bbf6f492dc01059dcbbfe94cf67eee8c5e1b2892ff5eb",
+          "path": "assets/polyhaven/old_tyre/textures/old_tyre_arm_2k.jpg"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/old_tyre/old_tyre_diff_2k.jpg",
+          "bytes": 2557591,
+          "md5": "d8ce2ae13fba7a55f9a7773ff3fc2b16",
+          "sha256": "fc84489da73f20898deb28c85a6a392e1d752a6f57be0f45be55edfa088b48c9",
+          "path": "assets/polyhaven/old_tyre/textures/old_tyre_diff_2k.jpg"
+        }
+      ]
+    }
+  },
+  "hdris": {
+    "studio_small_03": {
+      "id": "studio_small_03",
+      "name": "Studio Small 03",
+      "authors": [
+        "Greg Zaal"
+      ],
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/studio_small_03",
+      "resolution": "1k",
+      "scenario": "home",
+      "role": "soft studio interior lighting",
+      "path": "assets/hdri/studio_small_03_1k.hdr",
+      "bytes": 1686299,
+      "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817",
+      "md5": "74e6ef69ea9024c2cc25b3a7de8ec2f7",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_03_1k.hdr"
+    },
+    "industrial_sunset_02_puresky": {
+      "id": "industrial_sunset_02_puresky",
+      "name": "Industrial Sunset 02 (Pure Sky)",
+      "authors": [
+        "Jarod Guest",
+        "Sergej Majboroda"
+      ],
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/industrial_sunset_02_puresky",
+      "resolution": "1k",
+      "scenario": "warehouse+arena",
+      "role": "industrial sunset sky",
+      "path": "assets/hdri/industrial_sunset_02_puresky_1k.hdr",
+      "bytes": 1075650,
+      "sha256": "0b92b0a2ea3b2489ec9bb7170960c3a10e5e68567d9a3d9622970fd06caf649f",
+      "md5": "cd08a2898d4ad890e5f17d94214a6dd7",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/industrial_sunset_02_puresky_1k.hdr"
+    }
+  }
+}

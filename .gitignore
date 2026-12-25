@@ -1,0 +1,13 @@
+# Local environments / caches (not part of the delivered P0 snapshot)
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+web/node_modules/
+web/.vite/
+third_party/menagerie_cache/
+third_party/mujoco_menagerie/
+# OS junk
+Thumbs.db
+.DS_Store

@@ -1,0 +1,27 @@
+# ER-Sim Lab P6 release candidate - direct Python dependencies.
+# Target: Windows 11, CPython 3.14.4, MuJoCo 4.2.0. Versions are pinned to the
+# packages actually installed and exercised in the project .venv (2026-12-24).
+# Install:  .venv\Scripts\python.exe -m pip install -r requirements.txt
+# Exact transitive closure (45+ pinned packages): requirements.lock.txt
+# Regenerate the lock (from an installed environment): scripts\p6_requirements_lock.py
+
+# --- Runtime: FastAPI backend + MuJoCo simulation ---
+mujoco==4.2.0
+mujoco-menagerie==2026.12.10
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==16.0
+numpy==2.4.2
+pillow==12.2.0
+trimesh==5.2.6
+opencv-python-headless==5.1.0.95
+
+# --- Tests (pytest suite, FastAPI TestClient) ---
+pytest==9.1.1
+pytest-asyncio==1.4.0
+httpx==0.28.1
+
+# --- Optional tooling: E2E scripts (Playwright drives locally installed Chrome),
+#     performance plots / reports (matplotlib), asset audits. Not needed to serve the app. ---
+matplotlib==3.10.9
+playwright==1.58.0

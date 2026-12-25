@@ -1,0 +1,62 @@
+{
+  "id": "concrete_road_barrier",
+  "name": "Concrete Road Barrier",
+  "authors": [
+    "Amal Kumar"
+  ],
+  "category": "Industrial & Infrastructure/Traffic & Safety/Road Barriers",
+  "polycount": 80776,
+  "dimensions_mm": [
+    1545.3570485115051,
+    640.9457623958588,
+    835.279269143939
+  ],
+  "files_hash": "bc3dfafc1abfc83dfa19710745d6f0beba9d2368",
+  "published": 1692316800,
+  "description": "Free 8K model, weathered concrete road barrier with chipped black-and-white checker paint, dirt streaks, eroded rough edges and rusted metal lifting loops.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/concrete_road_barrier",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier_2k.gltf",
+  "scenario": "arena",
+  "role": "arena barrier",
+  "downloaded_bytes": 10970422,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/concrete_road_barrier/concrete_road_barrier_2k.gltf",
+      "bytes": 2868,
+      "md5": "2e769dcaa61d9bf95e655d49c4abeafb",
+      "sha256": "9189168735eaf2e91a7d8b9d250f4644f984bf5353a2cc844f8ccef270d743dd",
+      "path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_arm_2k.jpg",
+      "bytes": 2515448,
+      "md5": "ffad687f9d20a42036b6fbc61be26d82",
+      "sha256": "8c17f77897138a5ee0f80d0b5d194fd00554371e33b9f62f6d7b6a4e640094d6",
+      "path": "assets/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_diff_2k.jpg",
+      "bytes": 3189621,
+      "md5": "5d91066d8c6fc417a4090110839c282e",
+      "sha256": "51832691e0769a04246b61222e5df1ce7dc22e9c7162f786a314409ac76d643c",
+      "path": "assets/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/concrete_road_barrier/concrete_road_barrier_nor_gl_2k.jpg",
+      "bytes": 3888469,
+      "md5": "e9837d7752eda58f46a01145538e3e22",
+      "sha256": "8e48a287ae58a53030635c585d57a2da72660531a907a8e6cd04836bc60bf3a3",
+      "path": "assets/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier/concrete_road_barrier.bin",
+      "bytes": 1374016,
+      "md5": "f256cb4d2bd9e5623b062502605dfcf2",
+      "sha256": "64a4f9bc6e4af64d714a252c3c13428c430a60569deba3d52ca6b7dd3aa70d8c",
+      "path": "assets/polyhaven/concrete_road_barrier/concrete_road_barrier.bin"
+    }
+  ]
+}

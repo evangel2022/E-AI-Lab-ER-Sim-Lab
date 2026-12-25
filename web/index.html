@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#070a0f" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="ER-Sim Lab P0.1 — live MuJoCo physics field validation. Real robot poses streamed over WebSocket into a Three.js lab console."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>ER-Sim Lab — P0.1 Field Validation</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #070a0f;
+        color: #f1ede4;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      .boot-static {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(ellipse at 55% 46%, rgba(255, 122, 26, 0.07), transparent 46%),
+          #070a0f;
+        font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+        letter-spacing: 0.16em;
+        font-size: 12px;
+        text-transform: uppercase;
+        color: #9aa4af;
+      }
+      .boot-static b {
+        color: #f1ede4;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        display: block;
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+      .boot-static i {
+        display: inline-block;
+        width: 26px;
+        height: 2px;
+        background: #ff7a1a;
+        margin-right: 10px;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-static">
+        <div>
+          <b><i></i>ER-SIM / LAB</b>
+          Booting field console…
+        </div>
+      </div>
+    </div>
+    <noscript>ER-Sim Lab requires JavaScript and WebGL to run the live physics console.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

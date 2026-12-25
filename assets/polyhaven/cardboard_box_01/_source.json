@@ -1,0 +1,62 @@
+{
+  "id": "cardboard_box_01",
+  "name": "Cardboard Box 01",
+  "authors": [
+    "Rahul Chaudhary"
+  ],
+  "category": "Containers & Storage/Boxes & Crates/Cardboard Boxes",
+  "polycount": 16952,
+  "dimensions_mm": [
+    387.02359795570374,
+    515.8704221248627,
+    341.7995423078537
+  ],
+  "files_hash": "2a37ded0aeebc15100db0e1d285ad36cf40b8f42",
+  "published": 1671148800,
+  "description": "Free 4K model of a worn, creased cardboard box with torn flaps, taped seams and a weathered strap - aged, dented paper texture and realistic damage.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/cardboard_box_01",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf",
+  "scenario": "warehouse",
+  "role": "cardboard carton (visual for physics boxes)",
+  "downloaded_bytes": 6687800,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cardboard_box_01/cardboard_box_01_2k.gltf",
+      "bytes": 2903,
+      "md5": "3a6c41cabb9dcd03b9a50aeab03edc04",
+      "sha256": "feb1b53fa2edaae3708dc7d4f9f014d13a63e811b8bba334c36d86e75f61a002",
+      "path": "assets/polyhaven/cardboard_box_01/cardboard_box_01_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_diff_2k.jpg",
+      "bytes": 1987615,
+      "md5": "40a2ca17b3a7fb225798fe4d88868417",
+      "sha256": "5cdf1f747ba3f2fe656ed3258c2b74086f5ad727cbce58a821f34d0940c08053",
+      "path": "assets/polyhaven/cardboard_box_01/textures/cardboard_box_01_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_nor_gl_2k.jpg",
+      "bytes": 3005768,
+      "md5": "ddb48558effc348622d70b06550ca9a5",
+      "sha256": "b3d77c012e93be72547b9476ef83341b8f617e2c9b5ea9c82c9e8ea1132ea8a2",
+      "path": "assets/polyhaven/cardboard_box_01/textures/cardboard_box_01_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_arm_2k.jpg",
+      "bytes": 1309578,
+      "md5": "8ce163ffd6f1ed59e0504ff45326b95c",
+      "sha256": "fefb333764dbf17a6679ecd0e04fbe45ae5eb312813796bdb373cb12eb1ffcdd",
+      "path": "assets/polyhaven/cardboard_box_01/textures/cardboard_box_01_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+      "bytes": 381936,
+      "md5": "64bea3a77434981017b8a06da4ccb0df",
+      "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+      "path": "assets/polyhaven/cardboard_box_01/cardboard_box_01.bin"
+    }
+  ]
+}

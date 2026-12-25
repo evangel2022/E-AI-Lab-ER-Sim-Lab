@@ -1,0 +1,62 @@
+{
+  "id": "dining_table",
+  "name": "Dining Table",
+  "authors": [
+    "Aron Łyczek"
+  ],
+  "category": "Furniture/Tables/Dining Tables",
+  "polycount": 1048,
+  "dimensions_mm": [
+    2255.895972251892,
+    1390.2360200881958,
+    876.989221200347
+  ],
+  "files_hash": "5f5acd9c8cbacbe596526023f25f04155fa3f67a",
+  "published": 1783036800,
+  "description": "Free 8K rustic wooden dining table with worn grain and tapered legs, draped in a blue-beige gingham cloth with realistic folds and subtle frays.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/dining_table",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/dining_table/dining_table_2k.gltf",
+  "scenario": "home",
+  "role": "dining table collision/visual anchor",
+  "downloaded_bytes": 8993550,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/dining_table/dining_table_2k.gltf",
+      "bytes": 4165,
+      "md5": "70fe0dda9320f07452e32d2774cd6fec",
+      "sha256": "694264f7637b0bb68e1f54483a43d95d1ac41c26993b5b8f63ed8a5fc4e9e366",
+      "path": "assets/polyhaven/dining_table/dining_table_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_table/dining_table_nor_gl_2k.jpg",
+      "bytes": 3225592,
+      "md5": "227a4c920376d9ff3da5ebff21e204ac",
+      "sha256": "1c3a85fce0878216bd28e33afaf8305d674489486c0a78396ce0bd3d45c3c74f",
+      "path": "assets/polyhaven/dining_table/textures/dining_table_nor_gl_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_table/dining_table_diff_2k.jpg",
+      "bytes": 3345927,
+      "md5": "dbe81f446c425edceafc4dd09f81cb8a",
+      "sha256": "47dc7c58b5c37193195cbf91068134562bc6becbd0a2ab5da44bed858b841110",
+      "path": "assets/polyhaven/dining_table/textures/dining_table_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dining_table/dining_table_arm_2k.jpg",
+      "bytes": 2386874,
+      "md5": "82d8cbdfe11603760ffac668c131d0ae",
+      "sha256": "68e05c23755446328d9cb85d017ce55626ad847ec989908dedb4002f74b4404f",
+      "path": "assets/polyhaven/dining_table/textures/dining_table_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dining_table/dining_table.bin",
+      "bytes": 30992,
+      "md5": "13227e80b4c213bd7fee570e0b23fe8c",
+      "sha256": "63a493a0bf2eeea4ecc94e5e4cb90c7780fd6cb79e82feed1d3db89ed2b63305",
+      "path": "assets/polyhaven/dining_table/dining_table.bin"
+    }
+  ]
+}

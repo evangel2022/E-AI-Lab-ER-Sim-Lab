@@ -1,0 +1,2292 @@
+{
+  "schema": "er-sim.derived-robot-visual/v1",
+  "generated_at_utc": "2026-12-23T11:51:43Z",
+  "engine": "MuJoCo 4.2.0",
+  "purpose": "Coordinate adapter: compiled MuJoCo visual meshes (mesh_vert/mesh_face) exported to STL so Three.js reproduces MuJoCo's rendered geometry. Not new art; same upstream model licenses.",
+  "robots": {
+    "unitree_g1": {
+      "source_xml": "assets/robots/unitree_g1/g1.xml",
+      "model_xml": "assets/robots/unitree_g1/g1.xml",
+      "mesh_count": 35,
+      "visual_geom_count": 35,
+      "meshes": [
+        {
+          "mesh_id": 0,
+          "mesh_name": "pelvis",
+          "file": "assets/derived/robot_visual/unitree_g1/m000_pelvis.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m000_pelvis.stl",
+          "vertices": 10620,
+          "triangles": 21216,
+          "sha256": "458f7f6ec46ca0fafc60a80ba4d5e7811ef810d594d647d56ee5d4da1178e4cb",
+          "bytes": 1060884,
+          "source_file": "assets/robots/unitree_g1/assets/pelvis.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            0
+          ]
+        },
+        {
+          "mesh_id": 1,
+          "mesh_name": "pelvis_contour_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m001_pelvis_contour_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m001_pelvis_contour_link.stl",
+          "vertices": 18055,
+          "triangles": 36102,
+          "sha256": "ef259ebd69cb70bb7dc9fe6a2e0504fcce58c6d4ecc62c50403b44a7cc2c859b",
+          "bytes": 1805184,
+          "source_file": "assets/robots/unitree_g1/assets/pelvis_contour_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            1
+          ]
+        },
+        {
+          "mesh_id": 2,
+          "mesh_name": "left_hip_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m002_left_hip_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m002_left_hip_pitch_link.stl",
+          "vertices": 1811,
+          "triangles": 3632,
+          "sha256": "a3aaa327fadfa04ff53de6a6a348d0ef852fd8a5b90932f3c0ebab70e8980fba",
+          "bytes": 181684,
+          "source_file": "assets/robots/unitree_g1/assets/left_hip_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            3
+          ]
+        },
+        {
+          "mesh_id": 3,
+          "mesh_name": "left_hip_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m003_left_hip_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m003_left_hip_roll_link.stl",
+          "vertices": 1925,
+          "triangles": 3842,
+          "sha256": "5887185d6ffb2e0a4dd701e1d8333a545492ea3a5abfbecc715b1c7dd3c4c009",
+          "bytes": 192184,
+          "source_file": "assets/robots/unitree_g1/assets/left_hip_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            5
+          ]
+        },
+        {
+          "mesh_id": 4,
+          "mesh_name": "left_hip_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m004_left_hip_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m004_left_hip_yaw_link.stl",
+          "vertices": 2987,
+          "triangles": 5924,
+          "sha256": "9ec02c824ae7adec9de753140ce40e0c3cf005f364cd6d03f60285cc1ef2c39f",
+          "bytes": 296284,
+          "source_file": "assets/robots/unitree_g1/assets/left_hip_yaw_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            7
+          ]
+        },
+        {
+          "mesh_id": 5,
+          "mesh_name": "left_knee_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m005_left_knee_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m005_left_knee_link.stl",
+          "vertices": 8558,
+          "triangles": 17096,
+          "sha256": "de664141ef4e078ef9283fa6cc6799e877b79da4c8de0bdd7478388878d2d905",
+          "bytes": 854884,
+          "source_file": "assets/robots/unitree_g1/assets/left_knee_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            9
+          ]
+        },
+        {
+          "mesh_id": 6,
+          "mesh_name": "left_ankle_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m006_left_ankle_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m006_left_ankle_pitch_link.stl",
+          "vertices": 714,
+          "triangles": 1422,
+          "sha256": "7b43b01b6a01d257823e07b03677a6ed2c3ca4c3b4fc97c0c4ec8d044556b8de",
+          "bytes": 71184,
+          "source_file": "assets/robots/unitree_g1/assets/left_ankle_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            11
+          ]
+        },
+        {
+          "mesh_id": 7,
+          "mesh_name": "left_ankle_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m007_left_ankle_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m007_left_ankle_roll_link.stl",
+          "vertices": 6543,
+          "triangles": 13066,
+          "sha256": "2f6b29a0ed36878b8b84acf84ead063e524906109e1dc9acf14583b4d6dad10e",
+          "bytes": 653384,
+          "source_file": "assets/robots/unitree_g1/assets/left_ankle_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            13
+          ]
+        },
+        {
+          "mesh_id": 8,
+          "mesh_name": "right_hip_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m008_right_hip_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m008_right_hip_pitch_link.stl",
+          "vertices": 1807,
+          "triangles": 3624,
+          "sha256": "ca5b110bc53bc471e44a7de8f9f633d882a409493ccb4ccce22fecb1a45bea97",
+          "bytes": 181284,
+          "source_file": "assets/robots/unitree_g1/assets/right_hip_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            18
+          ]
+        },
+        {
+          "mesh_id": 9,
+          "mesh_name": "right_hip_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m009_right_hip_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m009_right_hip_roll_link.stl",
+          "vertices": 1930,
+          "triangles": 3852,
+          "sha256": "f985994425a2a1f5a2509d67486195d122d8f05a49fd3ceca68b7bbeb24fcb19",
+          "bytes": 192684,
+          "source_file": "assets/robots/unitree_g1/assets/right_hip_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            20
+          ]
+        },
+        {
+          "mesh_id": 10,
+          "mesh_name": "right_hip_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m010_right_hip_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m010_right_hip_yaw_link.stl",
+          "vertices": 2987,
+          "triangles": 5924,
+          "sha256": "5342de20b6ca6cf35a7655b26e45169e7d865b2a9aa60d9e91f2652ba2d17a73",
+          "bytes": 296284,
+          "source_file": "assets/robots/unitree_g1/assets/right_hip_yaw_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            22
+          ]
+        },
+        {
+          "mesh_id": 11,
+          "mesh_name": "right_knee_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m011_right_knee_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m011_right_knee_link.stl",
+          "vertices": 8532,
+          "triangles": 17044,
+          "sha256": "1105c8b45ab737417ce12bd804e040b0c96311958ef35b642525ce48b0e9bb77",
+          "bytes": 852284,
+          "source_file": "assets/robots/unitree_g1/assets/right_knee_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            24
+          ]
+        },
+        {
+          "mesh_id": 12,
+          "mesh_name": "right_ankle_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m012_right_ankle_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m012_right_ankle_pitch_link.stl",
+          "vertices": 714,
+          "triangles": 1422,
+          "sha256": "c2913f687027d472198cc74a0ffbc0e588b254f406584393fb97102e929d972b",
+          "bytes": 71184,
+          "source_file": "assets/robots/unitree_g1/assets/right_ankle_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            26
+          ]
+        },
+        {
+          "mesh_id": 13,
+          "mesh_name": "right_ankle_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m013_right_ankle_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m013_right_ankle_roll_link.stl",
+          "vertices": 6547,
+          "triangles": 13074,
+          "sha256": "fa202cb9604af1293dfb88ce204f49db7ac4f04a194ec56ac6db560390cce0d4",
+          "bytes": 653784,
+          "source_file": "assets/robots/unitree_g1/assets/right_ankle_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            28
+          ]
+        },
+        {
+          "mesh_id": 14,
+          "mesh_name": "waist_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m014_waist_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m014_waist_yaw_link.stl",
+          "vertices": 6100,
+          "triangles": 12398,
+          "sha256": "bce31a982932712986448f5aa533f1d37d4e4dc1e1f229d5f6bad059aefc3d64",
+          "bytes": 619984,
+          "source_file": "assets/robots/unitree_g1/assets/waist_yaw_link_rev_1_0.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            33
+          ]
+        },
+        {
+          "mesh_id": 15,
+          "mesh_name": "waist_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m015_waist_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m015_waist_roll_link.stl",
+          "vertices": 858,
+          "triangles": 1716,
+          "sha256": "159fe64b36cdfb53ae78a378779471ee845043803466dc02a0b6e8c360af78e0",
+          "bytes": 85884,
+          "source_file": "assets/robots/unitree_g1/assets/waist_roll_link_rev_1_0.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            34
+          ]
+        },
+        {
+          "mesh_id": 16,
+          "mesh_name": "torso_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m016_torso_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m016_torso_link.stl",
+          "vertices": 25663,
+          "triangles": 51410,
+          "sha256": "a05cdfd8e35eae4dbaca3c6900364fc0220c57893a9c62eaa746f4370cb7447b",
+          "bytes": 2570584,
+          "source_file": "assets/robots/unitree_g1/assets/torso_link_rev_1_0.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            35
+          ]
+        },
+        {
+          "mesh_id": 17,
+          "mesh_name": "logo_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m017_logo_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m017_logo_link.stl",
+          "vertices": 2462,
+          "triangles": 4866,
+          "sha256": "6e6c10c66d44ae6d329157cb40e7222bc74dc6784693105053fa40b5ecf5a823",
+          "bytes": 243384,
+          "source_file": "assets/robots/unitree_g1/assets/logo_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            37
+          ]
+        },
+        {
+          "mesh_id": 18,
+          "mesh_name": "head_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m018_head_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m018_head_link.stl",
+          "vertices": 9327,
+          "triangles": 18654,
+          "sha256": "e69d95e292b0254ec176ebd5ef812f8ba6e59ad2515d214be5f61646def19b6a",
+          "bytes": 932784,
+          "source_file": "assets/robots/unitree_g1/assets/head_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            39
+          ]
+        },
+        {
+          "mesh_id": 19,
+          "mesh_name": "left_shoulder_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m019_left_shoulder_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m019_left_shoulder_pitch_link.stl",
+          "vertices": 1770,
+          "triangles": 3534,
+          "sha256": "b7eeb6508c1fd1fd28e38209d110809a6ef98fded206fd3b8158224660b3d31e",
+          "bytes": 176784,
+          "source_file": "assets/robots/unitree_g1/assets/left_shoulder_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            41
+          ]
+        },
+        {
+          "mesh_id": 20,
+          "mesh_name": "left_shoulder_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m020_left_shoulder_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m020_left_shoulder_roll_link.stl",
+          "vertices": 4004,
+          "triangles": 8004,
+          "sha256": "37fbd5675671b193337d8ac043a70c665c593f8239ba90c9216034a085e7cfa0",
+          "bytes": 400284,
+          "source_file": "assets/robots/unitree_g1/assets/left_shoulder_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            43
+          ]
+        },
+        {
+          "mesh_id": 21,
+          "mesh_name": "left_shoulder_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m021_left_shoulder_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m021_left_shoulder_yaw_link.stl",
+          "vertices": 2493,
+          "triangles": 4982,
+          "sha256": "214a39e49600797debabc6a035c78c407fdb2dea72e094d5c813cb3c8f779138",
+          "bytes": 249184,
+          "source_file": "assets/robots/unitree_g1/assets/left_shoulder_yaw_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            45
+          ]
+        },
+        {
+          "mesh_id": 22,
+          "mesh_name": "left_elbow_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m022_left_elbow_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m022_left_elbow_link.stl",
+          "vertices": 905,
+          "triangles": 1774,
+          "sha256": "fdad5d2c38b2ee36e2d4ed012e63a1107c7b1f9d973a07c5504238a2f3d4240b",
+          "bytes": 88784,
+          "source_file": "assets/robots/unitree_g1/assets/left_elbow_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            47
+          ]
+        },
+        {
+          "mesh_id": 23,
+          "mesh_name": "left_wrist_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m023_left_wrist_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m023_left_wrist_roll_link.stl",
+          "vertices": 3563,
+          "triangles": 7122,
+          "sha256": "b8bb579474bc792e10200ab6a0a4e62c55461ba6938d3b5b2e1264a2f61f74f3",
+          "bytes": 356184,
+          "source_file": "assets/robots/unitree_g1/assets/left_wrist_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            49
+          ]
+        },
+        {
+          "mesh_id": 24,
+          "mesh_name": "left_wrist_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m024_left_wrist_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m024_left_wrist_pitch_link.stl",
+          "vertices": 861,
+          "triangles": 1718,
+          "sha256": "113ddee6b0fe4e815bbd71416ad5c5ea950bb1ae2a3376666a1514969d350266",
+          "bytes": 85984,
+          "source_file": "assets/robots/unitree_g1/assets/left_wrist_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            51
+          ]
+        },
+        {
+          "mesh_id": 25,
+          "mesh_name": "left_wrist_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m025_left_wrist_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m025_left_wrist_yaw_link.stl",
+          "vertices": 3188,
+          "triangles": 6372,
+          "sha256": "1cc164f9db847ff8306459ee5207be25e691937e7554ec9c8f9ca7abb45f3a0a",
+          "bytes": 318684,
+          "source_file": "assets/robots/unitree_g1/assets/left_wrist_yaw_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            53
+          ]
+        },
+        {
+          "mesh_id": 26,
+          "mesh_name": "left_rubber_hand",
+          "file": "assets/derived/robot_visual/unitree_g1/m026_left_rubber_hand.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m026_left_rubber_hand.stl",
+          "vertices": 22876,
+          "triangles": 45748,
+          "sha256": "675c56b3d81ea923cc451690be30fa7cef14a6214645b3d903b70b68da8278f3",
+          "bytes": 2287484,
+          "source_file": "assets/robots/unitree_g1/assets/left_rubber_hand.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            55
+          ]
+        },
+        {
+          "mesh_id": 27,
+          "mesh_name": "right_shoulder_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m027_right_shoulder_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m027_right_shoulder_pitch_link.stl",
+          "vertices": 1770,
+          "triangles": 3534,
+          "sha256": "65293a31c0cdf1903249befe23eaab13adcbd50186c825b7f543fcfedae30b59",
+          "bytes": 176784,
+          "source_file": "assets/robots/unitree_g1/assets/right_shoulder_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            56
+          ]
+        },
+        {
+          "mesh_id": 28,
+          "mesh_name": "right_shoulder_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m028_right_shoulder_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m028_right_shoulder_roll_link.stl",
+          "vertices": 4020,
+          "triangles": 8036,
+          "sha256": "e02f2f210f0ad9b466cbfdd9637aea6e94f5b4f0a8caf2a7cb376db64d1f24e1",
+          "bytes": 401884,
+          "source_file": "assets/robots/unitree_g1/assets/right_shoulder_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            58
+          ]
+        },
+        {
+          "mesh_id": 29,
+          "mesh_name": "right_shoulder_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m029_right_shoulder_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m029_right_shoulder_yaw_link.stl",
+          "vertices": 2501,
+          "triangles": 4998,
+          "sha256": "84c6aaa6e893e835b542f2bfa2bfdcce567d7986de0c7fb5b752b41f5d9b9744",
+          "bytes": 249984,
+          "source_file": "assets/robots/unitree_g1/assets/right_shoulder_yaw_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            60
+          ]
+        },
+        {
+          "mesh_id": 30,
+          "mesh_name": "right_elbow_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m030_right_elbow_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m030_right_elbow_link.stl",
+          "vertices": 889,
+          "triangles": 1774,
+          "sha256": "c1d1703ea1d039993a424dd7e13b32c5fa6fc38cd28e0f6b38b89b26fb0ab226",
+          "bytes": 88784,
+          "source_file": "assets/robots/unitree_g1/assets/right_elbow_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            62
+          ]
+        },
+        {
+          "mesh_id": 31,
+          "mesh_name": "right_wrist_roll_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m031_right_wrist_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m031_right_wrist_roll_link.stl",
+          "vertices": 3562,
+          "triangles": 7120,
+          "sha256": "82b7ff6da5397c06c8943a89fda0862363730d146407d3d006db8c30d3b01e47",
+          "bytes": 356084,
+          "source_file": "assets/robots/unitree_g1/assets/right_wrist_roll_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            64
+          ]
+        },
+        {
+          "mesh_id": 32,
+          "mesh_name": "right_wrist_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m032_right_wrist_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m032_right_wrist_pitch_link.stl",
+          "vertices": 797,
+          "triangles": 1590,
+          "sha256": "a4d385d4f1551c6438567e9aa57e6b686c4c51c128bba72fe4afd7ba731c21b0",
+          "bytes": 79584,
+          "source_file": "assets/robots/unitree_g1/assets/right_wrist_pitch_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            66
+          ]
+        },
+        {
+          "mesh_id": 33,
+          "mesh_name": "right_wrist_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_g1/m033_right_wrist_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m033_right_wrist_yaw_link.stl",
+          "vertices": 3425,
+          "triangles": 6828,
+          "sha256": "4735a868ee7beb53b71eff280f47ee9c3f84509a077d2469bbc70b0193e625a9",
+          "bytes": 341484,
+          "source_file": "assets/robots/unitree_g1/assets/right_wrist_yaw_link.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            68
+          ]
+        },
+        {
+          "mesh_id": 34,
+          "mesh_name": "right_rubber_hand",
+          "file": "assets/derived/robot_visual/unitree_g1/m034_right_rubber_hand.stl",
+          "url": "/assets/derived/robot_visual/unitree_g1/m034_right_rubber_hand.stl",
+          "vertices": 21928,
+          "triangles": 43852,
+          "sha256": "71d24b00c3dda31ab7d9597be64f6963188f6bbcdcc51b19ec31f072d2b5cb7f",
+          "bytes": 2192684,
+          "source_file": "assets/robots/unitree_g1/assets/right_rubber_hand.STL",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            70
+          ]
+        }
+      ]
+    },
+    "unitree_h1": {
+      "source_xml": "assets/robots/unitree_h1/h1.xml",
+      "model_xml": "assets/robots/unitree_h1/h1.xml",
+      "mesh_count": 21,
+      "visual_geom_count": 21,
+      "meshes": [
+        {
+          "mesh_id": 0,
+          "mesh_name": "pelvis",
+          "file": "assets/derived/robot_visual/unitree_h1/m000_pelvis.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m000_pelvis.stl",
+          "vertices": 6730,
+          "triangles": 13456,
+          "sha256": "1e2d642d5cdaeea429edc0ac6dc7378a97641dbd752b1d15479642dfc2a0649b",
+          "bytes": 672884,
+          "source_file": "assets/robots/unitree_h1/assets/pelvis.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            0
+          ]
+        },
+        {
+          "mesh_id": 1,
+          "mesh_name": "left_hip_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m001_left_hip_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m001_left_hip_yaw_link.stl",
+          "vertices": 8862,
+          "triangles": 17716,
+          "sha256": "52b22e87fd2816992caf168d9388e2340e56d5866fc62cbf511520c21a09b80f",
+          "bytes": 885884,
+          "source_file": "assets/robots/unitree_h1/assets/left_hip_yaw_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            1
+          ]
+        },
+        {
+          "mesh_id": 2,
+          "mesh_name": "left_hip_roll_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m002_left_hip_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m002_left_hip_roll_link.stl",
+          "vertices": 7706,
+          "triangles": 15384,
+          "sha256": "2388b3032bddea89482d5af3476774607c7deb20fe61ed49f8d4968f005d4a27",
+          "bytes": 769284,
+          "source_file": "assets/robots/unitree_h1/assets/left_hip_roll_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            3
+          ]
+        },
+        {
+          "mesh_id": 3,
+          "mesh_name": "left_hip_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m003_left_hip_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m003_left_hip_pitch_link.stl",
+          "vertices": 4517,
+          "triangles": 9046,
+          "sha256": "0c4be5f233ee8521b53fba20ae23ac633365bd71b7b1c70d449374a0fae37289",
+          "bytes": 452384,
+          "source_file": "assets/robots/unitree_h1/assets/left_hip_pitch_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            5
+          ]
+        },
+        {
+          "mesh_id": 4,
+          "mesh_name": "left_knee_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m004_left_knee_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m004_left_knee_link.stl",
+          "vertices": 6615,
+          "triangles": 13206,
+          "sha256": "fc50dac0c85e4420c3161ed2edc8508f6bfb3685a25b55afc1df6359c0f41f9d",
+          "bytes": 660384,
+          "source_file": "assets/robots/unitree_h1/assets/left_knee_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            9
+          ]
+        },
+        {
+          "mesh_id": 5,
+          "mesh_name": "left_ankle_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m005_left_ankle_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m005_left_ankle_link.stl",
+          "vertices": 2170,
+          "triangles": 4332,
+          "sha256": "17d176581f5ab6cfd944a375ba70a49162afef250895e636bab0c8d94f01088e",
+          "bytes": 216684,
+          "source_file": "assets/robots/unitree_h1/assets/left_ankle_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            12
+          ]
+        },
+        {
+          "mesh_id": 6,
+          "mesh_name": "right_hip_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m006_right_hip_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m006_right_hip_yaw_link.stl",
+          "vertices": 8848,
+          "triangles": 17688,
+          "sha256": "32e3e378b186239b316f13206980dad98da56f76004dfa3fbdc378398e28f367",
+          "bytes": 884484,
+          "source_file": "assets/robots/unitree_h1/assets/right_hip_yaw_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            16
+          ]
+        },
+        {
+          "mesh_id": 7,
+          "mesh_name": "right_hip_roll_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m007_right_hip_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m007_right_hip_roll_link.stl",
+          "vertices": 7698,
+          "triangles": 15368,
+          "sha256": "002bf94f6219ab4d8dd844b37da8f4a00ad4335590c9f3317e2686df403f6b94",
+          "bytes": 768484,
+          "source_file": "assets/robots/unitree_h1/assets/right_hip_roll_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            18
+          ]
+        },
+        {
+          "mesh_id": 8,
+          "mesh_name": "right_hip_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m008_right_hip_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m008_right_hip_pitch_link.stl",
+          "vertices": 4517,
+          "triangles": 9046,
+          "sha256": "77d5072dfe25c806b9763a63eb921a72514db97ef23464a03ac5bd193e54b4a4",
+          "bytes": 452384,
+          "source_file": "assets/robots/unitree_h1/assets/right_hip_pitch_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            20
+          ]
+        },
+        {
+          "mesh_id": 9,
+          "mesh_name": "right_knee_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m009_right_knee_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m009_right_knee_link.stl",
+          "vertices": 6633,
+          "triangles": 13242,
+          "sha256": "a9f91ae55936f509d40da4dd620167624e18e5ef37794640a6a745c0c083f0f5",
+          "bytes": 662184,
+          "source_file": "assets/robots/unitree_h1/assets/right_knee_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            24
+          ]
+        },
+        {
+          "mesh_id": 10,
+          "mesh_name": "right_ankle_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m010_right_ankle_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m010_right_ankle_link.stl",
+          "vertices": 2166,
+          "triangles": 4324,
+          "sha256": "33eaeae615d8b039e82fc5c473ee66d71fd59419d94256ad05afe76661ca2572",
+          "bytes": 216284,
+          "source_file": "assets/robots/unitree_h1/assets/right_ankle_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            27
+          ]
+        },
+        {
+          "mesh_id": 11,
+          "mesh_name": "torso_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m011_torso_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m011_torso_link.stl",
+          "vertices": 23351,
+          "triangles": 46786,
+          "sha256": "7794b20efa2eb82e2be21e870c29e3a45d1cee3e289501608e796dd922b0fdaa",
+          "bytes": 2339384,
+          "source_file": "assets/robots/unitree_h1/assets/torso_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            31
+          ]
+        },
+        {
+          "mesh_id": 12,
+          "mesh_name": "left_shoulder_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m012_left_shoulder_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m012_left_shoulder_pitch_link.stl",
+          "vertices": 7834,
+          "triangles": 15748,
+          "sha256": "4813fcc4965c2b771a132d6508a43d585ce3c9ff6e8175ebb9d16c428bffde0f",
+          "bytes": 787484,
+          "source_file": "assets/robots/unitree_h1/assets/left_shoulder_pitch_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            37
+          ]
+        },
+        {
+          "mesh_id": 13,
+          "mesh_name": "left_shoulder_roll_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m013_left_shoulder_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m013_left_shoulder_roll_link.stl",
+          "vertices": 9025,
+          "triangles": 18066,
+          "sha256": "72311970d22e10de1f08f83b855fe3a84800d1a68da03c2a5bceb21457121e20",
+          "bytes": 903384,
+          "source_file": "assets/robots/unitree_h1/assets/left_shoulder_roll_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            38
+          ]
+        },
+        {
+          "mesh_id": 14,
+          "mesh_name": "left_shoulder_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m014_left_shoulder_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m014_left_shoulder_yaw_link.stl",
+          "vertices": 6399,
+          "triangles": 12882,
+          "sha256": "9e65755dbc1b5a9e56ccd5fe51e6b08d18c738131999bcaf0dbea0cb17066d01",
+          "bytes": 644184,
+          "source_file": "assets/robots/unitree_h1/assets/left_shoulder_yaw_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            40
+          ]
+        },
+        {
+          "mesh_id": 15,
+          "mesh_name": "left_elbow_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m015_left_elbow_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m015_left_elbow_link.stl",
+          "vertices": 2579,
+          "triangles": 5172,
+          "sha256": "33337580e7886c677a835ee449ae2d8dcc000f86b67d36c7928126209a257cd2",
+          "bytes": 258684,
+          "source_file": "assets/robots/unitree_h1/assets/left_elbow_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            42
+          ]
+        },
+        {
+          "mesh_id": 16,
+          "mesh_name": "right_shoulder_pitch_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m016_right_shoulder_pitch_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m016_right_shoulder_pitch_link.stl",
+          "vertices": 7844,
+          "triangles": 15768,
+          "sha256": "ecd829c7f5e03dedf9dbf964e2f76a0cf0bcd8388bcc33e3645ea27b95b77f3c",
+          "bytes": 788484,
+          "source_file": "assets/robots/unitree_h1/assets/right_shoulder_pitch_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            45
+          ]
+        },
+        {
+          "mesh_id": 17,
+          "mesh_name": "right_shoulder_roll_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m017_right_shoulder_roll_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m017_right_shoulder_roll_link.stl",
+          "vertices": 9074,
+          "triangles": 18164,
+          "sha256": "d45e7c01fccfba19fa76013d287c102af98dd573fccff3a918ab63828e03ca37",
+          "bytes": 908284,
+          "source_file": "assets/robots/unitree_h1/assets/right_shoulder_roll_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            46
+          ]
+        },
+        {
+          "mesh_id": 18,
+          "mesh_name": "right_shoulder_yaw_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m018_right_shoulder_yaw_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m018_right_shoulder_yaw_link.stl",
+          "vertices": 6426,
+          "triangles": 12936,
+          "sha256": "71d844cdc49dd280be4c0fd5f3a7854022146930c68dec43758b25107811f21c",
+          "bytes": 646884,
+          "source_file": "assets/robots/unitree_h1/assets/right_shoulder_yaw_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            48
+          ]
+        },
+        {
+          "mesh_id": 19,
+          "mesh_name": "right_elbow_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m019_right_elbow_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m019_right_elbow_link.stl",
+          "vertices": 2578,
+          "triangles": 5170,
+          "sha256": "2620fb1a4b403d39028b767e6af78cada60cd0cbac323f489209497356147327",
+          "bytes": 258584,
+          "source_file": "assets/robots/unitree_h1/assets/right_elbow_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            50
+          ]
+        },
+        {
+          "mesh_id": 20,
+          "mesh_name": "logo_link",
+          "file": "assets/derived/robot_visual/unitree_h1/m020_logo_link.stl",
+          "url": "/assets/derived/robot_visual/unitree_h1/m020_logo_link.stl",
+          "vertices": 1486,
+          "triangles": 2908,
+          "sha256": "968bf2e18f64d63b15ad29c926eb073b56fed79b4ed7991f7f6b5ab9858cd957",
+          "bytes": 145484,
+          "source_file": "assets/robots/unitree_h1/assets/logo_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            32
+          ]
+        }
+      ]
+    },
+    "pal_talos": {
+      "source_xml": "assets/robots/pal_talos/talos_position.xml",
+      "model_xml": "assets/robots/pal_talos/talos_position.xml",
+      "mesh_count": 38,
+      "visual_geom_count": 48,
+      "meshes": [
+        {
+          "mesh_id": 0,
+          "mesh_name": "torso_1",
+          "file": "assets/derived/robot_visual/pal_talos/m000_torso_1.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m000_torso_1.stl",
+          "vertices": 1552,
+          "triangles": 3106,
+          "sha256": "1f4e76aaa85f67a47b161f8df57c511763cf9cabebafaf3edc42fd7ef10cd982",
+          "bytes": 155384,
+          "source_file": "assets/robots/pal_talos/assets/torso/torso_1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            2
+          ]
+        },
+        {
+          "mesh_id": 1,
+          "mesh_name": "torso_2",
+          "file": "assets/derived/robot_visual/pal_talos/m001_torso_2.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m001_torso_2.stl",
+          "vertices": 13105,
+          "triangles": 24072,
+          "sha256": "371b289452a0048b9366ae3cd749cebb77e952278562fe115e9917af87bf372c",
+          "bytes": 1203684,
+          "source_file": "assets/robots/pal_talos/assets/torso/torso_2.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            4
+          ]
+        },
+        {
+          "mesh_id": 3,
+          "mesh_name": "base_link",
+          "file": "assets/derived/robot_visual/pal_talos/m003_base_link.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m003_base_link.stl",
+          "vertices": 3140,
+          "triangles": 6562,
+          "sha256": "d4edfe0c68540f1e11a9036b7da3ed57964b64591e7f7e14fb8a209cf74a2e6b",
+          "bytes": 328184,
+          "source_file": "assets/robots/pal_talos/assets/torso/base_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            0
+          ]
+        },
+        {
+          "mesh_id": 5,
+          "mesh_name": "head_1",
+          "file": "assets/derived/robot_visual/pal_talos/m005_head_1.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m005_head_1.stl",
+          "vertices": 1003,
+          "triangles": 2006,
+          "sha256": "86ac3686ebbfdc57db7a4c7390794501de4d74ead6692c321d33c05cc7504a3a",
+          "bytes": 100384,
+          "source_file": "assets/robots/pal_talos/assets/head/head_1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            7
+          ]
+        },
+        {
+          "mesh_id": 7,
+          "mesh_name": "head_2_default",
+          "file": "assets/derived/robot_visual/pal_talos/m007_head_2_default.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m007_head_2_default.stl",
+          "vertices": 3590,
+          "triangles": 7359,
+          "sha256": "8ee93dc455039a88e5c3ca7627f2ceb63cd3412665302d308fb44f3496489135",
+          "bytes": 368034,
+          "source_file": "assets/robots/pal_talos/assets/head/head_2_default.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            9
+          ]
+        },
+        {
+          "mesh_id": 9,
+          "mesh_name": "orbbec",
+          "file": "assets/derived/robot_visual/pal_talos/m009_orbbec.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m009_orbbec.stl",
+          "vertices": 11783,
+          "triangles": 24042,
+          "sha256": "dbfe085c81ba4efdeceb24447557826ded11b0051722328f4952aff823dc54ff",
+          "bytes": 1202184,
+          "source_file": "assets/robots/pal_talos/assets/sensors/orbbec/orbbec.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            11
+          ]
+        },
+        {
+          "mesh_id": 10,
+          "mesh_name": "l_arm_1",
+          "file": "assets/derived/robot_visual/pal_talos/m010_l_arm_1.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m010_l_arm_1.stl",
+          "vertices": 2091,
+          "triangles": 4178,
+          "sha256": "0323f848585afa732d0f523c766d7bee5d671750fe10a3e58ad90389f0d64cd3",
+          "bytes": 208984,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            12
+          ]
+        },
+        {
+          "mesh_id": 12,
+          "mesh_name": "l_arm_2",
+          "file": "assets/derived/robot_visual/pal_talos/m012_l_arm_2.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m012_l_arm_2.stl",
+          "vertices": 2158,
+          "triangles": 4352,
+          "sha256": "29115c4af1bccb85edad2d3cd16aec3fe310df8dc22e7a481479ab0f4d32f365",
+          "bytes": 217684,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_2.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            14
+          ]
+        },
+        {
+          "mesh_id": 14,
+          "mesh_name": "l_arm_3",
+          "file": "assets/derived/robot_visual/pal_talos/m014_l_arm_3.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m014_l_arm_3.stl",
+          "vertices": 1896,
+          "triangles": 3788,
+          "sha256": "347593975dc3c4788d86fa88d91eeea5fb9910dced8a20c75c92182760931512",
+          "bytes": 189484,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_3.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            16
+          ]
+        },
+        {
+          "mesh_id": 16,
+          "mesh_name": "l_arm_4",
+          "file": "assets/derived/robot_visual/pal_talos/m016_l_arm_4.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m016_l_arm_4.stl",
+          "vertices": 1086,
+          "triangles": 2143,
+          "sha256": "30e81799afc4a92fbdda5a9ac70b913a1f444038a258d29e175bfb34ab1aabcf",
+          "bytes": 107234,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_4.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            18
+          ]
+        },
+        {
+          "mesh_id": 18,
+          "mesh_name": "l_arm_5",
+          "file": "assets/derived/robot_visual/pal_talos/m018_l_arm_5.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m018_l_arm_5.stl",
+          "vertices": 4017,
+          "triangles": 8716,
+          "sha256": "e8d563fbf53f862fff344567e99a318b63e5c7a9862bff6ca74ae4e0d61dc261",
+          "bytes": 435884,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_5.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            20
+          ]
+        },
+        {
+          "mesh_id": 20,
+          "mesh_name": "l_arm_6",
+          "file": "assets/derived/robot_visual/pal_talos/m020_l_arm_6.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m020_l_arm_6.stl",
+          "vertices": 816,
+          "triangles": 1656,
+          "sha256": "90ad4766aba530890a588cdaff4430a3ec7eef3f6e86ff4b106e0a23dbc8af32",
+          "bytes": 82884,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_6.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            22
+          ]
+        },
+        {
+          "mesh_id": 22,
+          "mesh_name": "l_arm_7",
+          "file": "assets/derived/robot_visual/pal_talos/m022_l_arm_7.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m022_l_arm_7.stl",
+          "vertices": 1883,
+          "triangles": 3909,
+          "sha256": "fa196985b3bf377a46fd5117baeeeee3dae47030f26140b2801d59262e5c77eb",
+          "bytes": 195534,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_7.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            24
+          ]
+        },
+        {
+          "mesh_id": 24,
+          "mesh_name": "r_arm_1",
+          "file": "assets/derived/robot_visual/pal_talos/m024_r_arm_1.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m024_r_arm_1.stl",
+          "vertices": 2091,
+          "triangles": 4178,
+          "sha256": "255539667939076157f19cdfa307ea8d0862c7e197410e30c52d092fb30aa51a",
+          "bytes": 208984,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            46
+          ]
+        },
+        {
+          "mesh_id": 26,
+          "mesh_name": "r_arm_2",
+          "file": "assets/derived/robot_visual/pal_talos/m026_r_arm_2.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m026_r_arm_2.stl",
+          "vertices": 2158,
+          "triangles": 4352,
+          "sha256": "1d5b6e5c4f5b87ba6798f2814fbf902cb4b3aef850916071095498ffc6337a7d",
+          "bytes": 217684,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_2.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            48
+          ]
+        },
+        {
+          "mesh_id": 28,
+          "mesh_name": "r_arm_3",
+          "file": "assets/derived/robot_visual/pal_talos/m028_r_arm_3.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m028_r_arm_3.stl",
+          "vertices": 1896,
+          "triangles": 3788,
+          "sha256": "d64212fb5f4753570de0b53a1fe5a5ec945a5df0e884fb628be2555f83e40925",
+          "bytes": 189484,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_3.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            50
+          ]
+        },
+        {
+          "mesh_id": 30,
+          "mesh_name": "r_arm_4",
+          "file": "assets/derived/robot_visual/pal_talos/m030_r_arm_4.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m030_r_arm_4.stl",
+          "vertices": 1086,
+          "triangles": 2143,
+          "sha256": "ddad88157f42976c72ecd10b9ce6910ab980f05727814beb6f94e06059188692",
+          "bytes": 107234,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_4.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            52
+          ]
+        },
+        {
+          "mesh_id": 32,
+          "mesh_name": "r_arm_5",
+          "file": "assets/derived/robot_visual/pal_talos/m032_r_arm_5.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m032_r_arm_5.stl",
+          "vertices": 4017,
+          "triangles": 8716,
+          "sha256": "4079f76bd24bd93e46c441e66188f3592b78fdc6d4ff9099f183b1a09fdabefc",
+          "bytes": 435884,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_5.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            54
+          ]
+        },
+        {
+          "mesh_id": 34,
+          "mesh_name": "r_arm_6",
+          "file": "assets/derived/robot_visual/pal_talos/m034_r_arm_6.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m034_r_arm_6.stl",
+          "vertices": 816,
+          "triangles": 1656,
+          "sha256": "cf157d9dd6e2343ce5c5e23f31d8da655c0eeb33362bdd0dd123f22e831c2e8e",
+          "bytes": 82884,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_6.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            56
+          ]
+        },
+        {
+          "mesh_id": 36,
+          "mesh_name": "r_arm_7",
+          "file": "assets/derived/robot_visual/pal_talos/m036_r_arm_7.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m036_r_arm_7.stl",
+          "vertices": 1883,
+          "triangles": 3909,
+          "sha256": "6c59032fc48fa55622e49dcd94d787ebb752180b84be2dff6625b2ca600aa2e8",
+          "bytes": 195534,
+          "source_file": "assets/robots/pal_talos/assets/arm/arm_7.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            58
+          ]
+        },
+        {
+          "mesh_id": 38,
+          "mesh_name": "gripper_base_link",
+          "file": "assets/derived/robot_visual/pal_talos/m038_gripper_base_link.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m038_gripper_base_link.stl",
+          "vertices": 2925,
+          "triangles": 6282,
+          "sha256": "8b167ad49eb793fb435d4dfce370676188b6f3c394f24b6420ec2f7d07f188a2",
+          "bytes": 314184,
+          "source_file": "assets/robots/pal_talos/assets/gripper/base_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            30,
+            64
+          ]
+        },
+        {
+          "mesh_id": 40,
+          "mesh_name": "fingertip",
+          "file": "assets/derived/robot_visual/pal_talos/m040_fingertip.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m040_fingertip.stl",
+          "vertices": 204,
+          "triangles": 428,
+          "sha256": "e7096ed15ef71fc88cdb8fd877eb05a54b040c3b5da3b6566e0485e39af7ddc7",
+          "bytes": 21484,
+          "source_file": "assets/robots/pal_talos/assets/gripper/fingertip.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            36,
+            38,
+            44,
+            70,
+            72,
+            78
+          ]
+        },
+        {
+          "mesh_id": 42,
+          "mesh_name": "gripper_motor_double",
+          "file": "assets/derived/robot_visual/pal_talos/m042_gripper_motor_double.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m042_gripper_motor_double.stl",
+          "vertices": 1760,
+          "triangles": 3584,
+          "sha256": "b7d64d613b1776b034ba6147f932cfecf507cf4451d26f78b36040748b445860",
+          "bytes": 179284,
+          "source_file": "assets/robots/pal_talos/assets/gripper/gripper_motor_double.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            32,
+            66
+          ]
+        },
+        {
+          "mesh_id": 44,
+          "mesh_name": "gripper_motor_single",
+          "file": "assets/derived/robot_visual/pal_talos/m044_gripper_motor_single.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m044_gripper_motor_single.stl",
+          "vertices": 1570,
+          "triangles": 3196,
+          "sha256": "4ecd9af5e6bb92c336b94ba1a8e11483c3d90a647ec642dafcefa83b08e9b750",
+          "bytes": 159884,
+          "source_file": "assets/robots/pal_talos/assets/gripper/gripper_motor_single.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            40,
+            74
+          ]
+        },
+        {
+          "mesh_id": 46,
+          "mesh_name": "inner_double",
+          "file": "assets/derived/robot_visual/pal_talos/m046_inner_double.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m046_inner_double.stl",
+          "vertices": 544,
+          "triangles": 1084,
+          "sha256": "28f307e007bd7a7cedca25fe70d1b128fd7b84a0c39b3c8cb582f12e6033868e",
+          "bytes": 54284,
+          "source_file": "assets/robots/pal_talos/assets/gripper/inner_double.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            34,
+            68
+          ]
+        },
+        {
+          "mesh_id": 48,
+          "mesh_name": "inner_single",
+          "file": "assets/derived/robot_visual/pal_talos/m048_inner_single.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m048_inner_single.stl",
+          "vertices": 545,
+          "triangles": 1087,
+          "sha256": "2590b86b5e95ba0270c8ca6f607a84fbbd8b8f2bd50cebe15d7ed2b014d824a5",
+          "bytes": 54434,
+          "source_file": "assets/robots/pal_talos/assets/gripper/inner_single.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            42,
+            76
+          ]
+        },
+        {
+          "mesh_id": 50,
+          "mesh_name": "l_hip_z_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m050_l_hip_z_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m050_l_hip_z_lo_res.stl",
+          "vertices": 8384,
+          "triangles": 13242,
+          "sha256": "4a595dc4b3e7d3e90e725f1c22143ae7ea796884ff22c9d4349116c40f220f9a",
+          "bytes": 662184,
+          "source_file": "assets/robots/pal_talos/assets/v2/hip_z_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            80
+          ]
+        },
+        {
+          "mesh_id": 52,
+          "mesh_name": "l_hip_x_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m052_l_hip_x_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m052_l_hip_x_lo_res.stl",
+          "vertices": 2480,
+          "triangles": 5038,
+          "sha256": "3dc05aa0445b62278e02b34fed1f7300b305699376a0a826e3515fdbaa464d62",
+          "bytes": 251984,
+          "source_file": "assets/robots/pal_talos/assets/v2/hip_x_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            82
+          ]
+        },
+        {
+          "mesh_id": 54,
+          "mesh_name": "l_hip_y_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m054_l_hip_y_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m054_l_hip_y_lo_res.stl",
+          "vertices": 2341,
+          "triangles": 3842,
+          "sha256": "55636e1acc109e1dae8428a6ecef6e6620b9ca7b8c7810900971732741228721",
+          "bytes": 192184,
+          "source_file": "assets/robots/pal_talos/assets/v2/hip_y_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            84
+          ]
+        },
+        {
+          "mesh_id": 56,
+          "mesh_name": "l_knee_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m056_l_knee_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m056_l_knee_lo_res.stl",
+          "vertices": 3498,
+          "triangles": 5872,
+          "sha256": "720b7e6db7ba71b85e765c6a336f5b142aae6e6c5f64e3dbf5a7ad71ca640c00",
+          "bytes": 293684,
+          "source_file": "assets/robots/pal_talos/assets/v2/knee_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            86
+          ]
+        },
+        {
+          "mesh_id": 58,
+          "mesh_name": "l_ankle_Y_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m058_l_ankle_Y_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m058_l_ankle_Y_lo_res.stl",
+          "vertices": 1176,
+          "triangles": 2051,
+          "sha256": "a3409266681d5d241010d855b743354408cb8cb557903ef3999c9a7fedaa3e12",
+          "bytes": 102634,
+          "source_file": "assets/robots/pal_talos/assets/v2/ankle_Y_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            88
+          ]
+        },
+        {
+          "mesh_id": 60,
+          "mesh_name": "l_ankle_X_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m060_l_ankle_X_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m060_l_ankle_X_lo_res.stl",
+          "vertices": 2261,
+          "triangles": 3744,
+          "sha256": "a78298bb06d2b69bf3f7d88d8b46e8bff9025554d1921ac0b1b07eb0587318c2",
+          "bytes": 187284,
+          "source_file": "assets/robots/pal_talos/assets/v2/ankle_X_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            90
+          ]
+        },
+        {
+          "mesh_id": 62,
+          "mesh_name": "r_hip_z_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m062_r_hip_z_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m062_r_hip_z_lo_res.stl",
+          "vertices": 8384,
+          "triangles": 13242,
+          "sha256": "96c4c6aff273c2edf056f5afc74f73143ea82b8e6ea6483cfc128216a5346316",
+          "bytes": 662184,
+          "source_file": "assets/robots/pal_talos/assets/v2/hip_z_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            92
+          ]
+        },
+        {
+          "mesh_id": 64,
+          "mesh_name": "r_hip_x_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m064_r_hip_x_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m064_r_hip_x_lo_res.stl",
+          "vertices": 2480,
+          "triangles": 5038,
+          "sha256": "652d448526de6bf369e64fd7e746c9fa2b5c99c52723e45d8cda34329abd1416",
+          "bytes": 251984,
+          "source_file": "assets/robots/pal_talos/assets/v2/hip_x_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            94
+          ]
+        },
+        {
+          "mesh_id": 66,
+          "mesh_name": "r_hip_y_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m066_r_hip_y_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m066_r_hip_y_lo_res.stl",
+          "vertices": 2341,
+          "triangles": 3842,
+          "sha256": "91bab2c219c156cba7239cd20eb0518a086dbce5738ac32258dd5367ca7121d9",
+          "bytes": 192184,
+          "source_file": "assets/robots/pal_talos/assets/v2/hip_y_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            96
+          ]
+        },
+        {
+          "mesh_id": 68,
+          "mesh_name": "r_knee_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m068_r_knee_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m068_r_knee_lo_res.stl",
+          "vertices": 3498,
+          "triangles": 5872,
+          "sha256": "1dd62b37c698d421383374c940009d0f88c49c003f94c0a61363c5c293e7ae88",
+          "bytes": 293684,
+          "source_file": "assets/robots/pal_talos/assets/v2/knee_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            98
+          ]
+        },
+        {
+          "mesh_id": 70,
+          "mesh_name": "r_ankle_Y_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m070_r_ankle_Y_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m070_r_ankle_Y_lo_res.stl",
+          "vertices": 1176,
+          "triangles": 2051,
+          "sha256": "3be82b659ab60f404da8b3d215562ca68706f1880e2e74a32bc673b83c4f8195",
+          "bytes": 102634,
+          "source_file": "assets/robots/pal_talos/assets/v2/ankle_Y_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            100
+          ]
+        },
+        {
+          "mesh_id": 72,
+          "mesh_name": "r_ankle_X_lo_res",
+          "file": "assets/derived/robot_visual/pal_talos/m072_r_ankle_X_lo_res.stl",
+          "url": "/assets/derived/robot_visual/pal_talos/m072_r_ankle_X_lo_res.stl",
+          "vertices": 2261,
+          "triangles": 3744,
+          "sha256": "d644937da875f0805c4ff794a5fb29fb0c0e272dcfd0e8d29f66652c9a8c6cf9",
+          "bytes": 187284,
+          "source_file": "assets/robots/pal_talos/assets/v2/ankle_X_lo_res.stl",
+          "baked_mesh_scale": [
+            1.0,
+            -1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            102
+          ]
+        }
+      ]
+    },
+    "booster_t1": {
+      "source_xml": "assets/robots/booster_t1/t1.xml",
+      "model_xml": "assets/robots/booster_t1/t1.xml",
+      "mesh_count": 24,
+      "visual_geom_count": 24,
+      "meshes": [
+        {
+          "mesh_id": 0,
+          "mesh_name": "Trunk",
+          "file": "assets/derived/robot_visual/booster_t1/m000_Trunk.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m000_Trunk.stl",
+          "vertices": 3295,
+          "triangles": 6586,
+          "sha256": "8d9433a6a81a4d8a0ce01638dfe4525686fc9a4a6c1d799f7df8dc387cefbd85",
+          "bytes": 329384,
+          "source_file": "assets/robots/booster_t1/assets/Trunk.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            0
+          ]
+        },
+        {
+          "mesh_id": 1,
+          "mesh_name": "H1",
+          "file": "assets/derived/robot_visual/booster_t1/m001_H1.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m001_H1.stl",
+          "vertices": 1292,
+          "triangles": 2580,
+          "sha256": "a203d0d83a77ef5f011d270dfb97d87835181b66e6dee8ff86ef1fb2c3bdc075",
+          "bytes": 129084,
+          "source_file": "assets/robots/booster_t1/assets/H1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            2
+          ]
+        },
+        {
+          "mesh_id": 2,
+          "mesh_name": "H2",
+          "file": "assets/derived/robot_visual/booster_t1/m002_H2.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m002_H2.stl",
+          "vertices": 2373,
+          "triangles": 4742,
+          "sha256": "2c3a7db6a4ea344163a4ca5102c68ab9013c6f26cd918080117d23dc670f30f3",
+          "bytes": 237184,
+          "source_file": "assets/robots/booster_t1/assets/H2.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            3
+          ]
+        },
+        {
+          "mesh_id": 3,
+          "mesh_name": "AL1",
+          "file": "assets/derived/robot_visual/booster_t1/m003_AL1.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m003_AL1.stl",
+          "vertices": 3728,
+          "triangles": 7476,
+          "sha256": "caa9cc0462c77a5d74bb32403aae459b55d959993f5062be5aa69423306dcaa2",
+          "bytes": 373884,
+          "source_file": "assets/robots/booster_t1/assets/AL1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            5
+          ]
+        },
+        {
+          "mesh_id": 4,
+          "mesh_name": "AL2",
+          "file": "assets/derived/robot_visual/booster_t1/m004_AL2.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m004_AL2.stl",
+          "vertices": 3173,
+          "triangles": 6350,
+          "sha256": "4250dd91e1a0a5b4940cfed6ffa2060306acb32598ed08f304d7a5622720e969",
+          "bytes": 317584,
+          "source_file": "assets/robots/booster_t1/assets/AL2.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            6
+          ]
+        },
+        {
+          "mesh_id": 5,
+          "mesh_name": "AL3",
+          "file": "assets/derived/robot_visual/booster_t1/m005_AL3.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m005_AL3.stl",
+          "vertices": 7542,
+          "triangles": 15022,
+          "sha256": "c308a22e28c32a3d68bd285a9b80f180d935c367f9800fa3c81be9b2241f7caf",
+          "bytes": 751184,
+          "source_file": "assets/robots/booster_t1/assets/AL3.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            7
+          ]
+        },
+        {
+          "mesh_id": 6,
+          "mesh_name": "left_hand_link",
+          "file": "assets/derived/robot_visual/booster_t1/m006_left_hand_link.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m006_left_hand_link.stl",
+          "vertices": 4358,
+          "triangles": 8716,
+          "sha256": "7afc52e853f2712f4a4ad802b7211701a13dbf4fa1a0ec5a8aa6d05688a96e00",
+          "bytes": 435884,
+          "source_file": "assets/robots/booster_t1/assets/left_hand_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            9
+          ]
+        },
+        {
+          "mesh_id": 7,
+          "mesh_name": "AR1",
+          "file": "assets/derived/robot_visual/booster_t1/m007_AR1.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m007_AR1.stl",
+          "vertices": 3739,
+          "triangles": 7498,
+          "sha256": "2ab66b7e21607ac3c154e632c1f9048b0946c6017132a1e2770ffc5bf5445fed",
+          "bytes": 374984,
+          "source_file": "assets/robots/booster_t1/assets/AR1.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            11
+          ]
+        },
+        {
+          "mesh_id": 8,
+          "mesh_name": "AR2",
+          "file": "assets/derived/robot_visual/booster_t1/m008_AR2.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m008_AR2.stl",
+          "vertices": 3173,
+          "triangles": 6350,
+          "sha256": "05e4b8343ff9f3c931560ecaf793b9584d13459246f5670e7d704e7e5fb043e9",
+          "bytes": 317584,
+          "source_file": "assets/robots/booster_t1/assets/AR2.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            12
+          ]
+        },
+        {
+          "mesh_id": 9,
+          "mesh_name": "AR3",
+          "file": "assets/derived/robot_visual/booster_t1/m009_AR3.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m009_AR3.stl",
+          "vertices": 7542,
+          "triangles": 15022,
+          "sha256": "b4fa6bcb3cc8f354a303fcc1fd2f4f016436c03428992fa4979057ebfa13f9ba",
+          "bytes": 751184,
+          "source_file": "assets/robots/booster_t1/assets/AR3.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            13
+          ]
+        },
+        {
+          "mesh_id": 10,
+          "mesh_name": "right_hand_link",
+          "file": "assets/derived/robot_visual/booster_t1/m010_right_hand_link.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m010_right_hand_link.stl",
+          "vertices": 4352,
+          "triangles": 8704,
+          "sha256": "44b829aaf021ac4efaa65d67b1e86eca3767076d7661225d50745c2941f9eba5",
+          "bytes": 435284,
+          "source_file": "assets/robots/booster_t1/assets/right_hand_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            15
+          ]
+        },
+        {
+          "mesh_id": 11,
+          "mesh_name": "Waist",
+          "file": "assets/derived/robot_visual/booster_t1/m011_Waist.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m011_Waist.stl",
+          "vertices": 3897,
+          "triangles": 7772,
+          "sha256": "f4c6a7aebe90b73913c55418704a2ed695e8cddd3e84b8758820b2c39d6b2e91",
+          "bytes": 388684,
+          "source_file": "assets/robots/booster_t1/assets/Waist.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            17
+          ]
+        },
+        {
+          "mesh_id": 12,
+          "mesh_name": "Hip_Pitch_Left",
+          "file": "assets/derived/robot_visual/booster_t1/m012_Hip_Pitch_Left.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m012_Hip_Pitch_Left.stl",
+          "vertices": 651,
+          "triangles": 1290,
+          "sha256": "e2b212f080c0df61e9ed957702b210229fb2a182086556a7b4473880cc64995f",
+          "bytes": 64584,
+          "source_file": "assets/robots/booster_t1/assets/Hip_Pitch_Left.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            18
+          ]
+        },
+        {
+          "mesh_id": 13,
+          "mesh_name": "Hip_Roll_Left",
+          "file": "assets/derived/robot_visual/booster_t1/m013_Hip_Roll_Left.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m013_Hip_Roll_Left.stl",
+          "vertices": 582,
+          "triangles": 1154,
+          "sha256": "23ee8bfe6e5f9687a3bc180c7594b426208198b310ee51dad92f73d3f693912f",
+          "bytes": 57784,
+          "source_file": "assets/robots/booster_t1/assets/Hip_Roll_Left.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            19
+          ]
+        },
+        {
+          "mesh_id": 14,
+          "mesh_name": "Hip_Yaw_Left",
+          "file": "assets/derived/robot_visual/booster_t1/m014_Hip_Yaw_Left.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m014_Hip_Yaw_Left.stl",
+          "vertices": 1408,
+          "triangles": 2812,
+          "sha256": "df0c267ab3a35b3d8838f6ba17c49719edb66279855d5db8056ed6981bedb0ae",
+          "bytes": 140684,
+          "source_file": "assets/robots/booster_t1/assets/Hip_Yaw_Left.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            20
+          ]
+        },
+        {
+          "mesh_id": 15,
+          "mesh_name": "Shank_Left",
+          "file": "assets/derived/robot_visual/booster_t1/m015_Shank_Left.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m015_Shank_Left.stl",
+          "vertices": 4914,
+          "triangles": 9852,
+          "sha256": "547cddde3f0ccd38712b9db0bcb9d11a3db5547584494b494fa21f54c4cf11e8",
+          "bytes": 492684,
+          "source_file": "assets/robots/booster_t1/assets/Shank_Left.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            22
+          ]
+        },
+        {
+          "mesh_id": 16,
+          "mesh_name": "Ankle_Cross_Left",
+          "file": "assets/derived/robot_visual/booster_t1/m016_Ankle_Cross_Left.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m016_Ankle_Cross_Left.stl",
+          "vertices": 592,
+          "triangles": 1180,
+          "sha256": "5d70e55bc9dab7d05ef7b92aacbbd9b495f9684a8be60ccd4dcff1b8884dfdc2",
+          "bytes": 59084,
+          "source_file": "assets/robots/booster_t1/assets/Ankle_Cross_Left.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            24
+          ]
+        },
+        {
+          "mesh_id": 17,
+          "mesh_name": "left_foot_link",
+          "file": "assets/derived/robot_visual/booster_t1/m017_left_foot_link.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m017_left_foot_link.stl",
+          "vertices": 9720,
+          "triangles": 19592,
+          "sha256": "aae6b7d1955cd8a7446f54b3bbedac155b09b965a97135fae5f2c96f48ea98d7",
+          "bytes": 979684,
+          "source_file": "assets/robots/booster_t1/assets/left_foot_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            25
+          ]
+        },
+        {
+          "mesh_id": 18,
+          "mesh_name": "Hip_Pitch_Right",
+          "file": "assets/derived/robot_visual/booster_t1/m018_Hip_Pitch_Right.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m018_Hip_Pitch_Right.stl",
+          "vertices": 647,
+          "triangles": 1282,
+          "sha256": "00c0ef5db287a23657f454ad6954b6abcc692170106910b890a0aa2cd792525a",
+          "bytes": 64184,
+          "source_file": "assets/robots/booster_t1/assets/Hip_Pitch_Right.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            27
+          ]
+        },
+        {
+          "mesh_id": 19,
+          "mesh_name": "Hip_Roll_Right",
+          "file": "assets/derived/robot_visual/booster_t1/m019_Hip_Roll_Right.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m019_Hip_Roll_Right.stl",
+          "vertices": 582,
+          "triangles": 1154,
+          "sha256": "9a2b97fe780502b2380e29f41b6931d828e5611f8a42db67aa6c5b8b9ac8b214",
+          "bytes": 57784,
+          "source_file": "assets/robots/booster_t1/assets/Hip_Roll_Right.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            28
+          ]
+        },
+        {
+          "mesh_id": 20,
+          "mesh_name": "Hip_Yaw_Right",
+          "file": "assets/derived/robot_visual/booster_t1/m020_Hip_Yaw_Right.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m020_Hip_Yaw_Right.stl",
+          "vertices": 1408,
+          "triangles": 2812,
+          "sha256": "9702572b22842dc2701addb6c30c8105971a0bc23ca11829e22ea5644255b36e",
+          "bytes": 140684,
+          "source_file": "assets/robots/booster_t1/assets/Hip_Yaw_Right.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            29
+          ]
+        },
+        {
+          "mesh_id": 21,
+          "mesh_name": "Shank_Right",
+          "file": "assets/derived/robot_visual/booster_t1/m021_Shank_Right.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m021_Shank_Right.stl",
+          "vertices": 4920,
+          "triangles": 9864,
+          "sha256": "8e0cdcb31f5e1e53bb2779013dcdc643acad3f073a0a5c42969d38b917695aa2",
+          "bytes": 493284,
+          "source_file": "assets/robots/booster_t1/assets/Shank_Right.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            31
+          ]
+        },
+        {
+          "mesh_id": 22,
+          "mesh_name": "Ankle_Cross_Right",
+          "file": "assets/derived/robot_visual/booster_t1/m022_Ankle_Cross_Right.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m022_Ankle_Cross_Right.stl",
+          "vertices": 592,
+          "triangles": 1180,
+          "sha256": "980d522f4de6be63d5e288e74d7850d40f868c4c94f98a021d0d3563e50fd345",
+          "bytes": 59084,
+          "source_file": "assets/robots/booster_t1/assets/Ankle_Cross_Right.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            33
+          ]
+        },
+        {
+          "mesh_id": 23,
+          "mesh_name": "right_foot_link",
+          "file": "assets/derived/robot_visual/booster_t1/m023_right_foot_link.stl",
+          "url": "/assets/derived/robot_visual/booster_t1/m023_right_foot_link.stl",
+          "vertices": 9722,
+          "triangles": 19592,
+          "sha256": "7005c752dc598ea11903f29a8e149337de9e7b068ee421845ed47e50f89c17e0",
+          "bytes": 979684,
+          "source_file": "assets/robots/booster_t1/assets/right_foot_link.stl",
+          "baked_mesh_scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "used_by_visual_geoms": [
+            34
+          ]
+        }
+      ]
+    }
+  }
+}

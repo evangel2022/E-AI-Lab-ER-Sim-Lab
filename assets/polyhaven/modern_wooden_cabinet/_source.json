@@ -1,0 +1,62 @@
+{
+  "id": "modern_wooden_cabinet",
+  "name": "Modern Wooden Cabinet",
+  "authors": [
+    "Patrik Pangerl"
+  ],
+  "category": "Furniture/Storage Furniture/Cabinets & Cupboards",
+  "polycount": 24976,
+  "dimensions_mm": [
+    2440.0004148483276,
+    520.0000107288361,
+    680.1425069570541
+  ],
+  "files_hash": "ef2d266b0823d230f465b29bb32b110b4c71b3b2",
+  "published": 1690934400,
+  "description": "Free 8K model of a modern wooden cabinet with dark frame, vertical light-wood slatted curved doors on slim metal legs, minimalist contemporary design.",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/modern_wooden_cabinet",
+  "resolution": "2k",
+  "gltf_path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf",
+  "scenario": "home",
+  "role": "cabinet / kitchen storage",
+  "downloaded_bytes": 8220577,
+  "files": [
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf",
+      "bytes": 10960,
+      "md5": "b247d5f6401d67eb70d07feee3021dc6",
+      "sha256": "7ecfeb5162c669c937f9b3e85534fc5237bce6ba5e8e3ed4e1666fa721e2e91b",
+      "path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet_2k.gltf"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modern_wooden_cabinet/modern_wooden_cabinet_arm_2k.jpg",
+      "bytes": 2250188,
+      "md5": "d4eefc096b2e9c8c367b0d305fac7c4a",
+      "sha256": "a47934495149aa079eaaa3cef18f751e4d9e4a4931461bd8e67c181609acbf32",
+      "path": "assets/polyhaven/modern_wooden_cabinet/textures/modern_wooden_cabinet_arm_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_wooden_cabinet/modern_wooden_cabinet.bin",
+      "bytes": 1170136,
+      "md5": "0a619e6311e6b04b92e9f226f3d0978d",
+      "sha256": "04e664a95f52c48d0caa8c3148ab7e4ad4a0554b37a2a5c0e39dc6ed6c46cafe",
+      "path": "assets/polyhaven/modern_wooden_cabinet/modern_wooden_cabinet.bin"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modern_wooden_cabinet/modern_wooden_cabinet_diff_2k.jpg",
+      "bytes": 2750362,
+      "md5": "56ff732ed0f359711f87b27bffbb1146",
+      "sha256": "27fbd19573bdb8ab8587c63eddd9d350824f28a2f847796d63bd5f4813d45f0c",
+      "path": "assets/polyhaven/modern_wooden_cabinet/textures/modern_wooden_cabinet_diff_2k.jpg"
+    },
+    {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modern_wooden_cabinet/modern_wooden_cabinet_nor_gl_2k.jpg",
+      "bytes": 2038931,
+      "md5": "4c91c010871ab3cf8316013a4eb57d15",
+      "sha256": "f6d328f1fe3dd8e0ca89d7b107edc7b3ed779f5e0c6f566a87685af7a910ccdd",
+      "path": "assets/polyhaven/modern_wooden_cabinet/textures/modern_wooden_cabinet_nor_gl_2k.jpg"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "version": "P5.0",
+  "description": "Multi-Robot Interaction: two TALOS manipulators (A/B) in one MuJoCo world with real end-effector contacts, independent control, behaviour state machines, contact/avoid/block/attack-defence and interruption recovery. Simulation-only research.",
+  "robots": {
+    "A": {
+      "id": "talos_a",
+      "model": "assets/robots/pal_talos/talos_position.xml",
+      "prefix": "talos_a/",
+      "base": [
+        0.28,
+        -0.33,
+        1.025
+      ],
+      "yaw_deg": 0.0
+    },
+    "B": {
+      "id": "talos_b",
+      "model": "assets/robots/pal_talos/talos_position.xml",
+      "prefix": "talos_b/",
+      "base": [
+        0.84,
+        -0.33,
+        1.025
+      ],
+      "yaw_deg": 180.0
+    }
+  },
+  "center": [
+    0.56,
+    -0.33,
+    0.995
+  ],
+  "tool": {
+    "radius": 0.028,
+    "mass": 0.05,
+    "offset_x": 0.085,
+    "friction": 1.0,
+    "solref": [
+      0.004,
+      1.0
+    ]
+  },
+  "table": {
+    "center": [
+      0.56,
+      -0.33,
+      0.805
+    ],
+    "half": [
+      0.39,
+      0.25,
+      0.02
+    ]
+  },
+  "behaviors": {
+    "contact": {
+      "label": "Approach & contact",
+      "duration": 4.2,
+      "approach_s": 2.3
+    },
+    "avoid": {
+      "label": "Dynamic avoidance",
+      "duration": 4.2
+    },
+    "block": {
+      "label": "Defensive blocking",
+      "duration": 4.8
+    },
+    "attack_defense": {
+      "label": "Attack / defence push",
+      "duration": 4.2
+    },
+    "interrupt": {
+      "label": "Control interruption & recovery",
+      "duration": 5.0,
+      "interrupt_s": 0.55,
+      "resume_s": 1.15
+    }
+  },
+  "control": {
+    "rate_hz": 60,
+    "substeps": 8,
+    "timestep": 0.001,
+    "arm_kp": 700.0,
+    "arm_kv": 30.0,
+    "max_contact_force_N": 60.0,
+    "unstable_speed_mps": 20.0,
+    "contact_force_threshold_N": 2.0,
+    "goal_tol_mm": 30.0,
+    "min_clearance_mm": 4.0
+  },
+  "formal_matrix": {
+    "contact": [
+      {
+        "y_offset": 0.0
+      },
+      {
+        "y_offset": 0.03
+      },
+      {
+        "y_offset": -0.03
+      },
+      {
+        "y_offset": 0.0,
+        "x_offset": 0.02
+      }
+    ],
+    "avoid": [
+      {
+        "y_offset": 0.0
+      },
+      {
+        "y_offset": 0.03
+      },
+      {
+        "y_offset": -0.03
+      }
+    ],
+    "block": [
+      {
+        "y_offset": 0.0
+      },
+      {
+        "y_offset": 0.03
+      },
+      {
+        "y_offset": -0.03
+      }
+    ],
+    "attack_defense": [
+      {
+        "y_offset": 0.0,
+        "push_mm": 8
+      },
+      {
+        "y_offset": 0.03,
+        "push_mm": 5
+      }
+    ],
+    "interrupt": [
+      {
+        "y_offset": 0.0
+      },
+      {
+        "y_offset": 0.03
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "unitree_g1",
+    "display_name": "Unitree G1",
+    "license_declared": "BSD-3-Clause",
+    "upstream_commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "registry_package": "mujoco-menagerie==2026.12.10",
+    "archive": "unitree_g1-b1954d9b3940949d.tar.xz",
+    "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/unitree_g1-b1954d9b3940949d.tar.xz",
+    "archive_bytes": 10393108,
+    "archive_sha256": "1fce1e0f31924b6e07b110847109203c95fc3d47327673e50d6f2af478a0a975",
+    "installed_bytes": 36072828,
+    "file_count": 61,
+    "extracted_to": "assets/robots/unitree_g1",
+    "downloaded_at_utc": "2026-12-23T11:35:17Z"
+  },
+  {
+    "name": "unitree_h1",
+    "display_name": "Unitree H1",
+    "license_declared": "BSD-3-Clause",
+    "upstream_commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "registry_package": "mujoco-menagerie==2026.12.10",
+    "archive": "unitree_h1-e685b75a5f6333f9.tar.xz",
+    "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/unitree_h1-e685b75a5f6333f9.tar.xz",
+    "archive_bytes": 3727172,
+    "archive_sha256": "99e6d59db4e19dc275abca5989d0f6ec014dba5ee93e53f657ae63a3bc605698",
+    "installed_bytes": 14340699,
+    "file_count": 26,
+    "extracted_to": "assets/robots/unitree_h1",
+    "downloaded_at_utc": "2026-12-23T11:31:51Z"
+  },
+  {
+    "name": "pal_talos",
+    "display_name": "TALOS",
+    "license_declared": "Apache-2.0",
+    "upstream_commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "registry_package": "mujoco-menagerie==2026.12.10",
+    "archive": "pal_talos-a90a829a27225daa.tar.xz",
+    "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/pal_talos-a90a829a27225daa.tar.xz",
+    "archive_bytes": 2614500,
+    "archive_sha256": "12f1f2e1de5aed81744eaf4f83737aeba74e9eb9e10392d8a6481a84bbdd643c",
+    "installed_bytes": 7992544,
+    "file_count": 56,
+    "extracted_to": "assets/robots/pal_talos",
+    "downloaded_at_utc": "2026-12-23T11:31:31Z"
+  },
+  {
+    "name": "booster_t1",
+    "display_name": "Booster T1",
+    "license_declared": "Apache-2.0",
+    "upstream_commit": "0b8773ab17a2472e819ac366cd9f73d4df352435",
+    "registry_package": "mujoco-menagerie==2026.12.10",
+    "archive": "booster_t1-7a6f2c731acf043e.tar.xz",
+    "archive_url": "https://github.com/google-deepmind/mujoco_menagerie/releases/download/assets/booster_t1-7a6f2c731acf043e.tar.xz",
+    "archive_bytes": 1852996,
+    "archive_sha256": "340eaf97fc3ce7dae0e7c04b4da651e37859b0c2368bb980e5dced2966837bb1",
+    "installed_bytes": 8459294,
+    "file_count": 29,
+    "extracted_to": "assets/robots/booster_t1",
+    "downloaded_at_utc": "2026-12-23T11:30:50Z"
+  }
+]
